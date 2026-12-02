@@ -1,0 +1,4088 @@
+{
+"stand": "02.12.2026",
+"dateien": [
+{
+"n": "",
+"nr": "11.12.03.039",
+"d": "04.11.2026",
+"t": "Rent Roll zum 04.11.2026",
+"o": "Datenraum (Teams): 11_Register_und_Auswertungen/11.12_Mietauswertungen/11.12.03_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": [
+5
+],
+"fehlt": true
+},
+{
+"n": "",
+"nr": "03.13.02.025",
+"d": "01.01.2020",
+"t": "Übergabeprotokoll Mietfläche (Scan ohne Textschicht)",
+"o": "Datenraum (Teams): 03_Vermietung/03.13_Uebergabe_und_Rueckgabe/03.13.02_2017_bis_2025",
+"typ": "PDF",
+"s": "",
+"pl": [
+4
+],
+"fehlt": true
+},
+{
+"n": "",
+"nr": "07.24.03.006",
+"d": "15.12.2022",
+"t": "Indexberechnung Meldepfad",
+"o": "Datenraum (Teams): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.03_2022_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": [
+1
+],
+"fehlt": true
+},
+{
+"n": "",
+"nr": "07.24.02.016",
+"d": "16.12.2020",
+"t": "Indexberechnung Raumlot Objektmanagement",
+"o": "Datenraum (Teams): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.02_2019_bis_2021",
+"typ": "PDF",
+"s": "",
+"pl": [
+1
+],
+"fehlt": true
+},
+{
+"n": "00_Start_Person_3.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Person 3",
+"o": "05_Signalsteg_Messtechnik/Person_3",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Ute_Gerstner.docx",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Ute Gerstner",
+"o": "05_Signalsteg_Messtechnik/Person_3/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Ute_Gerstner.pdf",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Ute Gerstner",
+"o": "05_Signalsteg_Messtechnik/Person_3/01_Briefings",
+"typ": "PDF",
+"s": "q_Personenbriefing_Ute_Gerstner.pdf",
+"pl": []
+},
+{
+"n": "A007_Was_ohne_Uebergabe_liegen_geblieben_ist.docx",
+"nr": "",
+"d": "",
+"t": "A007 Was ohne Uebergabe liegen geblieben ist",
+"o": "05_Signalsteg_Messtechnik/Person_3/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A007_Was_ohne_Uebergabe_liegen_geblieben_ist.pdf",
+"nr": "",
+"d": "",
+"t": "A007 Was ohne Uebergabe liegen geblieben ist",
+"o": "05_Signalsteg_Messtechnik/Person_3/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A011_Unsere_Meldungen_an_die_Verwaltung.docx",
+"nr": "",
+"d": "",
+"t": "A011 Unsere Meldungen an die Verwaltung",
+"o": "05_Signalsteg_Messtechnik/Person_3/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A011_Unsere_Meldungen_an_die_Verwaltung.pdf",
+"nr": "",
+"d": "",
+"t": "A011 Unsere Meldungen an die Verwaltung",
+"o": "05_Signalsteg_Messtechnik/Person_3/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "01_Mitteilung_Austritt.eml",
+"nr": "",
+"d": "",
+"t": "01 Mitteilung Austritt",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang",
+"typ": "Mail",
+"s": "q_01_Mitteilung_Austritt.txt",
+"pl": []
+},
+{
+"n": "01_Mitteilung_Austritt.txt",
+"nr": "",
+"d": "",
+"t": "01 Mitteilung Austritt",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang",
+"typ": "Text",
+"s": "q_01_Mitteilung_Austritt.txt",
+"pl": []
+},
+{
+"n": "02_Abwesenheitsnotiz.txt",
+"nr": "",
+"d": "",
+"t": "02 Abwesenheitsnotiz",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang",
+"typ": "Text",
+"s": "q_02_Abwesenheitsnotiz.txt",
+"pl": []
+},
+{
+"n": "03_Notizen_NWe2.txt",
+"nr": "",
+"d": "",
+"t": "03 Notizen NWe2",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang",
+"typ": "Text",
+"s": "q_03_Notizen_NWe2.txt",
+"pl": []
+},
+{
+"n": "Entwurf_1_Tuer_UG_Lager_faellt_nicht_ins_S.docx",
+"nr": "",
+"d": "",
+"t": "Entwurf 1 Tuer UG Lager faellt nicht ins S",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang/06_Entwuerfe",
+"typ": "Word",
+"s": "q_Entwurf_1_Tuer_UG_Lager_faellt_nicht_ins_S.docx",
+"pl": []
+},
+{
+"n": "Entwurf_2_Fassadenfuge_Nord_undicht.docx",
+"nr": "",
+"d": "",
+"t": "Entwurf 2 Fassadenfuge Nord undicht",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Abgang/06_Entwuerfe",
+"typ": "Word",
+"s": "q_Entwurf_2_Fassadenfuge_Nord_undicht.docx",
+"pl": []
+},
+{
+"n": "Ticketjournal_2020.xlsx",
+"nr": "",
+"d": "",
+"t": "Ticketjournal 2020",
+"o": "05_Signalsteg_Messtechnik/Person_3/03_Material/Tickets",
+"typ": "Excel",
+"s": "q_Ticketjournal_2020.xlsx",
+"pl": []
+},
+{
+"n": "00_Ablauf.pdf",
+"nr": "",
+"d": "",
+"t": "00 Ablauf",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Bis_zum_2_12.pdf",
+"nr": "",
+"d": "",
+"t": "00 Bis zum 2 12",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Inhaltsverzeichnis.pdf",
+"nr": "",
+"d": "",
+"t": "00 Inhaltsverzeichnis",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Prüfungsleistung_Signalsteg.pdf",
+"nr": "",
+"d": "",
+"t": "00 Prüfungsleistung Signalsteg",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "q_00_Pruefungsleistung_Signalsteg.pdf",
+"pl": [
+1,
+2,
+3,
+4,
+5
+]
+},
+{
+"n": "00_Start_Gruppe.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Gruppe",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Startfrage.pdf",
+"nr": "",
+"d": "",
+"t": "00 Startfrage",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Firmenbriefing_Signalsteg_Messtechnik.docx",
+"nr": "",
+"d": "",
+"t": "Firmenbriefing Signalsteg Messtechnik",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": [
+3,
+4
+]
+},
+{
+"n": "Firmenbriefing_Signalsteg_Messtechnik.pdf",
+"nr": "",
+"d": "",
+"t": "Firmenbriefing Signalsteg Messtechnik",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/01_Briefings",
+"typ": "PDF",
+"s": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+"pl": [
+3,
+4
+]
+},
+{
+"n": "00_Auszug_Datenraumindex.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Auszug Datenraumindex",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.docx",
+"nr": "03.04.018",
+"d": "18.10.2019",
+"t": "Gewerbemietvertrag Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Word",
+"s": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.docx",
+"pl": [
+1,
+2,
+4,
+5
+]
+},
+{
+"n": "03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+"nr": "03.04.018",
+"d": "18.10.2019",
+"t": "Gewerbemietvertrag Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "PDF",
+"s": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+"pl": [
+1,
+2,
+4,
+5
+]
+},
+{
+"n": "03.10.02.017_2026-11-03_Flaechenspiegel_Raumlot_Objektmanagement.pdf",
+"nr": "03.10.02.017",
+"d": "03.11.2026",
+"t": "Flächenspiegel Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "PDF",
+"s": "q_03.10.02.017_2026-11-03_Flaechenspiegel_Raumlot_Objektmanagement.pdf",
+"pl": []
+},
+{
+"n": "03.11.03.022_2021-01-11_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.03.022",
+"d": "11.01.2021",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.03.022_2021-01-11_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": []
+},
+{
+"n": "03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.04.006",
+"d": "18.01.2022",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": [
+2
+]
+},
+{
+"n": "03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.04.025",
+"d": "25.01.2023",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": [
+2,
+3
+]
+},
+{
+"n": "03.11.05.005_2024-01-16_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.05.005",
+"d": "16.01.2024",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.05.005_2024-01-16_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": []
+},
+{
+"n": "03.11.05.025_2025-01-23_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.05.025",
+"d": "23.01.2025",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.05.025_2025-01-23_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": []
+},
+{
+"n": "03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"nr": "03.11.06.008",
+"d": "12.01.2026",
+"t": "Mietkonto Jahresauszug Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "Excel",
+"s": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+"pl": [
+3
+]
+},
+{
+"n": "03.15.026_2019-12-19_Technische_Stellungnahme_Torwinkel.pdf",
+"nr": "03.15.026",
+"d": "19.12.2019",
+"t": "Technische Stellungnahme Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "PDF",
+"s": "q_03.15.026_2019-12-19_Technische_Stellungnahme_Torwinkel.pdf",
+"pl": []
+},
+{
+"n": "03.15.027_2019-12-26_Ausbauvereinbarung_Raumlot_Objektmanagement.pdf",
+"nr": "03.15.027",
+"d": "26.12.2019",
+"t": "Ausbauvereinbarung Raumlot Objektmanagement GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/03",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "11.13.02.021_2026-10-05_Ansprechpartnerliste_Torwinkel_Gebaeudes.pdf",
+"nr": "11.13.02.021",
+"d": "05.10.2026",
+"t": "Ansprechpartnerliste Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/11",
+"typ": "PDF",
+"s": "q_11.13.02.021_2026-10-05_Ansprechpartnerliste_Torwinkel_Gebaeudes.pdf",
+"pl": []
+},
+{
+"n": "11.13.02.022_2026-11-04_Ansprechpartnerliste_Torwinkel_Gebaeudes.pdf",
+"nr": "11.13.02.022",
+"d": "04.11.2026",
+"t": "Ansprechpartnerliste Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/11",
+"typ": "PDF",
+"s": "q_11.13.02.022_2026-11-04_Ansprechpartnerliste_Torwinkel_Gebaeudes.pdf",
+"pl": []
+},
+{
+"n": "07.01.01.091_2020-01-01_Handelsregisterauszug_aktuell_Signalsteg.pdf",
+"nr": "07.01.01.091",
+"d": "01.01.2020",
+"t": "Handelsregisterauszug aktuell Signalsteg Messtechnik GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.01.01.091_2020-01-01_Handelsregisterauszug_aktuell_Signalsteg.pdf",
+"pl": []
+},
+{
+"n": "07.01.01.136_2024-06-03_Handelsregisterauszug_aktuell_Signalsteg.pdf",
+"nr": "07.01.01.136",
+"d": "03.06.2024",
+"t": "Handelsregisterauszug aktuell Signalsteg Messtechnik GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.01.01.136_2024-06-03_Handelsregisterauszug_aktuell_Signalsteg.pdf",
+"pl": []
+},
+{
+"n": "07.04.02.002_2017-10-11_Firmensteckbrief_Signalsteg_Messtechnik.pdf",
+"nr": "07.04.02.002",
+"d": "11.10.2017",
+"t": "Firmensteckbrief Signalsteg Messtechnik GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.04.02.002_2017-10-11_Firmensteckbrief_Signalsteg_Messtechnik.pdf",
+"pl": []
+},
+{
+"n": "07.20.03.009_2016-07-18_Auftragsschreiben_Schwerdtfeger_Bau.pdf",
+"nr": "07.20.03.009",
+"d": "18.07.2016",
+"t": "Auftragsschreiben Schwerdtfeger Bau GmbH & Co. KG",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.20.03.009_2016-07-18_Auftragsschreiben_Schwerdtfeger_Bau.pdf",
+"pl": []
+},
+{
+"n": "07.22.02.012_2016-11-14_Vermerk_Bauabzugsteuer_Schwerdtfeger_Bau.pdf",
+"nr": "07.22.02.012",
+"d": "14.11.2016",
+"t": "Vermerk Bauabzugsteuer Schwerdtfeger Bau GmbH & Co. KG",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.22.02.012_2016-11-14_Vermerk_Bauabzugsteuer_Schwerdtfeger_Bau.pdf",
+"pl": []
+},
+{
+"n": "07.22.02.017_2016-12-19_Vermerk_Bauabzugsteuer_Schwerdtfeger_Bau.pdf",
+"nr": "07.22.02.017",
+"d": "19.12.2016",
+"t": "Vermerk Bauabzugsteuer Schwerdtfeger Bau GmbH & Co. KG",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/07",
+"typ": "PDF",
+"s": "q_07.22.02.017_2016-12-19_Vermerk_Bauabzugsteuer_Schwerdtfeger_Bau.pdf",
+"pl": []
+},
+{
+"n": "05.02.013_2016-03-21_Planervertrag_Kantbogen_Bestand.pdf",
+"nr": "05.02.013",
+"d": "21.03.2016",
+"t": "Planervertrag Kantbogen Bestand GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/05",
+"typ": "PDF",
+"s": "q_05.02.013_2016-03-21_Planervertrag_Kantbogen_Bestand.pdf",
+"pl": []
+},
+{
+"n": "05.07.01.030_2016-09-08_Protokoll_Koordinationsbesprechung_Techn.pdf",
+"nr": "05.07.01.030",
+"d": "08.09.2016",
+"t": "Protokoll Koordinationsbesprechung Technische Gebäudeausrüstung Nr. 1 Ahlring Brauer Architekten PartGmbB",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/05",
+"typ": "PDF",
+"s": "q_05.07.01.030_2016-09-08_Protokoll_Koordinationsbesprechung_Techn.pdf",
+"pl": []
+},
+{
+"n": "05.07.02.005_2017-01-24_Baubesprechungsprotokoll_Nr._40_Ahlring.pdf",
+"nr": "05.07.02.005",
+"d": "24.01.2017",
+"t": "Baubesprechungsprotokoll Nr. 40 Ahlring Brauer Architekten PartGmbB",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/05",
+"typ": "PDF",
+"s": "q_05.07.02.005_2017-01-24_Baubesprechungsprotokoll_Nr._40_Ahlring.pdf",
+"pl": []
+},
+{
+"n": "05.09.010_2017-03-02_Abnahmeprotokoll_Heizung_und_Sanitaer_Ahlri.pdf",
+"nr": "05.09.010",
+"d": "02.03.2017",
+"t": "Abnahmeprotokoll Heizung und Sanitär Ahlring Brauer Architekten PartGmbB",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/05",
+"typ": "PDF",
+"s": "q_05.09.010_2017-03-02_Abnahmeprotokoll_Heizung_und_Sanitaer_Ahlri.pdf",
+"pl": []
+},
+{
+"n": "04.27.016_2020-11-06_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"nr": "04.27.016",
+"d": "06.11.2020",
+"t": "Technische Mieterbeschwerde Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/04",
+"typ": "PDF",
+"s": "q_04.27.016_2020-11-06_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"pl": []
+},
+{
+"n": "04.27.018_2021-02-15_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"nr": "04.27.018",
+"d": "15.02.2021",
+"t": "Technische Mieterbeschwerde Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/04",
+"typ": "PDF",
+"s": "q_04.27.018_2021-02-15_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"pl": []
+},
+{
+"n": "04.27.020_2022-07-22_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"nr": "04.27.020",
+"d": "22.07.2022",
+"t": "Technische Mieterbeschwerde Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/04",
+"typ": "PDF",
+"s": "q_04.27.020_2022-07-22_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"pl": []
+},
+{
+"n": "04.27.029_2025-07-03_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"nr": "04.27.029",
+"d": "03.07.2025",
+"t": "Technische Mieterbeschwerde Torwinkel Gebäudeservice GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/04",
+"typ": "PDF",
+"s": "q_04.27.029_2025-07-03_Technische_Mieterbeschwerde_Torwinkel.pdf",
+"pl": []
+},
+{
+"n": "06.10.03.011_2016-06-17_Pruefbericht_Foerderwasser_Bauwasserhalt.pdf",
+"nr": "06.10.03.011",
+"d": "17.06.2016",
+"t": "Prüfbericht Förderwasser Bauwasserhaltung Haller Umweltgeologie GmbH",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/04_Datenraum/06",
+"typ": "PDF",
+"s": "q_06.10.03.011_2016-06-17_Pruefbericht_Foerderwasser_Bauwasserhalt.pdf",
+"pl": []
+},
+{
+"n": "A001_Projektmappe_fuer_die_eigene_Firma_anlegen.docx",
+"nr": "",
+"d": "",
+"t": "A001 Projektmappe fuer die eigene Firma anlegen",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A001_Projektmappe_fuer_die_eigene_Firma_anlegen.pdf",
+"nr": "",
+"d": "",
+"t": "A001 Projektmappe fuer die eigene Firma anlegen",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A002_Unsere_Firma_auf_einer_Seite.docx",
+"nr": "",
+"d": "",
+"t": "A002 Unsere Firma auf einer Seite",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A002_Unsere_Firma_auf_einer_Seite.pdf",
+"nr": "",
+"d": "",
+"t": "A002 Unsere Firma auf einer Seite",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A097_Vortrag_Firma_Rollen_Ergebnisse.docx",
+"nr": "",
+"d": "",
+"t": "A097 Vortrag Firma Rollen Ergebnisse",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A097_Vortrag_Firma_Rollen_Ergebnisse.pdf",
+"nr": "",
+"d": "",
+"t": "A097 Vortrag Firma Rollen Ergebnisse",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "04_Meine_Fristen_NWe2.xlsx",
+"nr": "",
+"d": "",
+"t": "04 Meine Fristen NWe2",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Abgang",
+"typ": "Excel",
+"s": "q_04_Meine_Fristen_NWe2.xlsx",
+"pl": []
+},
+{
+"n": "05_Kalender_NWe2.csv",
+"nr": "",
+"d": "",
+"t": "05 Kalender NWe2",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Abgang",
+"typ": "Tabelle",
+"s": "q_05_Kalender_NWe2.csv",
+"pl": []
+},
+{
+"n": "05_Kalender_NWe2.ics",
+"nr": "",
+"d": "",
+"t": "05 Kalender NWe2",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Abgang",
+"typ": "ICS",
+"s": "",
+"pl": []
+},
+{
+"n": "Laufwerk_Export_Signalsteg_Messtechnik.xlsx",
+"nr": "",
+"d": "",
+"t": "Laufwerk Export Signalsteg Messtechnik",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Laufwerk",
+"typ": "Excel",
+"s": "q_Laufwerk_Export_Signalsteg_Messtechnik.xlsx",
+"pl": []
+},
+{
+"n": "00_Mails_als_Text.txt",
+"nr": "",
+"d": "",
+"t": "00 Mails als Text",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Text",
+"s": "q_00_Mails_als_Text.txt",
+"pl": []
+},
+{
+"n": "00_Uebersicht_Mieterpost.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Uebersicht Mieterpost",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Excel",
+"s": "q_00_Uebersicht_Mieterpost.xlsx",
+"pl": []
+},
+{
+"n": "2020-08-26_01_Aufzug_Kern_2_Treppenhaus.eml",
+"nr": "",
+"d": "26.08.2020",
+"t": "2020-08-26 01 Aufzug Kern 2 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2020-08-27_02_AW_Aufzug_Kern_2_Treppenhaus.eml",
+"nr": "",
+"d": "27.08.2020",
+"t": "2020-08-27 02 AW Aufzug Kern 2 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2020-08-27_03_Erledigt_Aufzug_Kern_2_Treppenhaus.eml",
+"nr": "",
+"d": "27.08.2020",
+"t": "2020-08-27 03 Erledigt Aufzug Kern 2 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2020-08-28_04_Raumtemperaturen_Sommer_2020_so_geht_es.eml",
+"nr": "",
+"d": "28.08.2020",
+"t": "2020-08-28 04 Raumtemperaturen Sommer 2020 so geht es",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-09-20_05_Zutritt_OG1_Ost.eml",
+"nr": "",
+"d": "20.09.2021",
+"t": "2021-09-20 05 Zutritt OG1 Ost",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-09-21_06_AW_Zutritt_OG1_Ost.eml",
+"nr": "",
+"d": "21.09.2021",
+"t": "2021-09-21 06 AW Zutritt OG1 Ost",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-09-22_07_Erledigt_Zutritt_OG1_Ost.eml",
+"nr": "",
+"d": "22.09.2021",
+"t": "2021-09-22 07 Erledigt Zutritt OG1 Ost",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-10-01_08_Datennetz_und_Telefon_OG1_West.eml",
+"nr": "",
+"d": "01.10.2021",
+"t": "2021-10-01 08 Datennetz und Telefon OG1 West",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-10-04_09_AW_Datennetz_und_Telefon_OG1_West.eml",
+"nr": "",
+"d": "04.10.2021",
+"t": "2021-10-04 09 AW Datennetz und Telefon OG1 West",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-10-10_10_WG_AW_Datennetz_und_Telefon_OG1_West.eml",
+"nr": "",
+"d": "10.10.2021",
+"t": "2021-10-10 10 WG AW Datennetz und Telefon OG1 West",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2021-10-20_11_Erledigt_Datennetz_und_Telefon_OG1_West.eml",
+"nr": "",
+"d": "20.10.2021",
+"t": "2021-10-20 11 Erledigt Datennetz und Telefon OG1 West",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2022-08-15_12_Heizung_Thermostat_Kern_2_Treppenhaus.eml",
+"nr": "",
+"d": "15.08.2022",
+"t": "2022-08-15 12 Heizung Thermostat Kern 2 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2022-08-16_13_AW_Heizung_Thermostat_Kern_2_Treppenhaus.eml",
+"nr": "",
+"d": "16.08.2022",
+"t": "2022-08-16 13 AW Heizung Thermostat Kern 2 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2022-08-24_14_WG_AW_Heizung_Thermostat_Kern_2_Treppenh.eml",
+"nr": "",
+"d": "24.08.2022",
+"t": "2022-08-24 14 WG AW Heizung Thermostat Kern 2 Treppenh",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2022-09-03_15_Erledigt_Heizung_Thermostat_Kern_2_Trepp.eml",
+"nr": "",
+"d": "03.09.2022",
+"t": "2022-09-03 15 Erledigt Heizung Thermostat Kern 2 Trepp",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2024-10-07_16_Reinigung_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "07.10.2024",
+"t": "2024-10-07 16 Reinigung Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2024-10-08_17_AW_Reinigung_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "08.10.2024",
+"t": "2024-10-08 17 AW Reinigung Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2024-10-16_18_WG_AW_Reinigung_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "16.10.2024",
+"t": "2024-10-16 18 WG AW Reinigung Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2025-05-08_19_Zutritt_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "08.05.2025",
+"t": "2025-05-08 19 Zutritt Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2025-05-09_20_AW_Zutritt_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "09.05.2025",
+"t": "2025-05-09 20 AW Zutritt Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2025-05-12_21_WG_AW_Zutritt_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "12.05.2025",
+"t": "2025-05-12 21 WG AW Zutritt Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "2025-05-14_22_Erledigt_Zutritt_Kern_1_Treppenhaus.eml",
+"nr": "",
+"d": "14.05.2025",
+"t": "2025-05-14 22 Erledigt Zutritt Kern 1 Treppenhaus",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Mieterpost",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "Klimalogger_OG1_West_Juli_2025.xlsx",
+"nr": "",
+"d": "",
+"t": "Klimalogger OG1 West Juli 2025",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Messdaten",
+"typ": "Excel",
+"s": "q_Klimalogger_OG1_West_Juli_2025.xlsx",
+"pl": []
+},
+{
+"n": "00_Index_Zaehlerdaten.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Index Zaehlerdaten",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Zaehlerdaten",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Posteingang_Uebersicht.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Posteingang Uebersicht",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Excel",
+"s": "q_00_Posteingang_Uebersicht.xlsx",
+"pl": []
+},
+{
+"n": "00_Postfach_als_Text.txt",
+"nr": "",
+"d": "",
+"t": "00 Postfach als Text",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Text",
+"s": "q_00_Postfach_als_Text.txt",
+"pl": []
+},
+{
+"n": "01_2026-07-07_Tuer_UG_Lager_faellt_nicht_ins_Schloss.eml",
+"nr": "",
+"d": "07.07.2026",
+"t": "01 2026-07-07 Tuer UG Lager faellt nicht ins Schloss",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "02_2026-11-04_Urlaubsplanung_2027.eml",
+"nr": "",
+"d": "04.11.2026",
+"t": "02 2026-11-04 Urlaubsplanung 2027",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "03_2026-11-12_Rundschreiben_an_die_Mieter_Winterdienst_ab_18_11.eml",
+"nr": "",
+"d": "12.11.2026",
+"t": "03 2026-11-12 Rundschreiben an die Mieter Winterdienst ab 18 11",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "04_2026-11-13_AW_Rundschreiben_an_die_Mieter_Winterdienst_ab_18.eml",
+"nr": "",
+"d": "13.11.2026",
+"t": "04 2026-11-13 AW Rundschreiben an die Mieter Winterdienst ab 18",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "05_2026-11-13_Pflichtschulung_Datenschutz.eml",
+"nr": "",
+"d": "13.11.2026",
+"t": "05 2026-11-13 Pflichtschulung Datenschutz",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.eml",
+"nr": "",
+"d": "03.11.2026",
+"t": "06 2026-11-03 Mietverhaeltnis MV 02 2019 Verlaengerungsoption",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt",
+"pl": [
+5
+]
+},
+{
+"n": "07_2026-11-17_Kurze_Frage_unter_uns.eml",
+"nr": "",
+"d": "17.11.2026",
+"t": "07 2026-11-17 Kurze Frage unter uns",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "08_2026-11-18_Forum.eml",
+"nr": "",
+"d": "18.11.2026",
+"t": "08 2026-11-18 Forum",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Postfach",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Index_Tickets_und_Kennzahlen.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Index Tickets und Kennzahlen",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/03_Material/Tickets",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "START.docx",
+"nr": "",
+"d": "",
+"t": "START",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/05_Vorlagen",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "START.md",
+"nr": "",
+"d": "",
+"t": "START",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/05_Vorlagen",
+"typ": "Text",
+"s": "",
+"pl": []
+},
+{
+"n": "protokoll.docx",
+"nr": "",
+"d": "",
+"t": "protokoll",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/05_Vorlagen",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "protokoll.md",
+"nr": "",
+"d": "",
+"t": "protokoll",
+"o": "05_Signalsteg_Messtechnik/0_Allgemein/05_Vorlagen",
+"typ": "Text",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Start_Person_4.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Person 4",
+"o": "05_Signalsteg_Messtechnik/Person_4",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Konrad_Elster.docx",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Konrad Elster",
+"o": "05_Signalsteg_Messtechnik/Person_4/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Konrad_Elster.pdf",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Konrad Elster",
+"o": "05_Signalsteg_Messtechnik/Person_4/01_Briefings",
+"typ": "PDF",
+"s": "q_Personenbriefing_Konrad_Elster.pdf",
+"pl": []
+},
+{
+"n": "A014_Hauschronik_1990_bis_2026.docx",
+"nr": "",
+"d": "",
+"t": "A014 Hauschronik 1990 bis 2026",
+"o": "05_Signalsteg_Messtechnik/Person_4/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A014_Hauschronik_1990_bis_2026.pdf",
+"nr": "",
+"d": "",
+"t": "A014 Hauschronik 1990 bis 2026",
+"o": "05_Signalsteg_Messtechnik/Person_4/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A152_Messung_im_Forum_und_eine_Anfrage_von_frueher.docx",
+"nr": "",
+"d": "",
+"t": "A152 Messung im Forum und eine Anfrage von frueher",
+"o": "05_Signalsteg_Messtechnik/Person_4/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A152_Messung_im_Forum_und_eine_Anfrage_von_frueher.pdf",
+"nr": "",
+"d": "",
+"t": "A152 Messung im Forum und eine Anfrage von frueher",
+"o": "05_Signalsteg_Messtechnik/Person_4/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Start_Person_2.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Person 2",
+"o": "05_Signalsteg_Messtechnik/Person_2",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Petra_Sander.docx",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Petra Sander",
+"o": "05_Signalsteg_Messtechnik/Person_2/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Petra_Sander.pdf",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Petra Sander",
+"o": "05_Signalsteg_Messtechnik/Person_2/01_Briefings",
+"typ": "PDF",
+"s": "q_Personenbriefing_Petra_Sander.pdf",
+"pl": []
+},
+{
+"n": "A006_Rundgang_als_Sprachnotiz.docx",
+"nr": "",
+"d": "",
+"t": "A006 Rundgang als Sprachnotiz",
+"o": "05_Signalsteg_Messtechnik/Person_2/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A006_Rundgang_als_Sprachnotiz.pdf",
+"nr": "",
+"d": "",
+"t": "A006 Rundgang als Sprachnotiz",
+"o": "05_Signalsteg_Messtechnik/Person_2/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A015_Zaehlerverzeichnis_und_Ablesungen_pruefen.docx",
+"nr": "",
+"d": "",
+"t": "A015 Zaehlerverzeichnis und Ablesungen pruefen",
+"o": "05_Signalsteg_Messtechnik/Person_2/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A015_Zaehlerverzeichnis_und_Ablesungen_pruefen.pdf",
+"nr": "",
+"d": "",
+"t": "A015 Zaehlerverzeichnis und Ablesungen pruefen",
+"o": "05_Signalsteg_Messtechnik/Person_2/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Grundriss_1.OG.png",
+"nr": "",
+"d": "",
+"t": "Grundriss 1.OG",
+"o": "05_Signalsteg_Messtechnik/Person_2/03_Material/Geschossplan",
+"typ": "Bild",
+"s": "q_Grundriss_1.OG.png",
+"pl": []
+},
+{
+"n": "Grundriss_EG.png",
+"nr": "",
+"d": "",
+"t": "Grundriss EG",
+"o": "05_Signalsteg_Messtechnik/Person_2/03_Material/Geschossplan",
+"typ": "Bild",
+"s": "q_Grundriss_EG.png",
+"pl": []
+},
+{
+"n": "Zaehlerstaende_Strom_2017_2026.xlsx",
+"nr": "",
+"d": "",
+"t": "Zaehlerstaende Strom 2017 2026",
+"o": "05_Signalsteg_Messtechnik/Person_2/03_Material/Zaehlerdaten",
+"typ": "Excel",
+"s": "q_Zaehlerstaende_Strom_2017_2026.xlsx",
+"pl": []
+},
+{
+"n": "Zaehlerstaende_Wasser_2017_2026.xlsx",
+"nr": "",
+"d": "",
+"t": "Zaehlerstaende Wasser 2017 2026",
+"o": "05_Signalsteg_Messtechnik/Person_2/03_Material/Zaehlerdaten",
+"typ": "Excel",
+"s": "q_Zaehlerstaende_Wasser_2017_2026.xlsx",
+"pl": []
+},
+{
+"n": "Zaehlerverzeichnis_Neubau.xlsx",
+"nr": "",
+"d": "",
+"t": "Zaehlerverzeichnis Neubau",
+"o": "05_Signalsteg_Messtechnik/Person_2/03_Material/Zaehlerdaten",
+"typ": "Excel",
+"s": "q_Zaehlerverzeichnis_Neubau.xlsx",
+"pl": []
+},
+{
+"n": "00_Start_Person_5.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Person 5",
+"o": "05_Signalsteg_Messtechnik/Person_5",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Ismail_Herbst.docx",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Ismail Herbst",
+"o": "05_Signalsteg_Messtechnik/Person_5/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Ismail_Herbst.pdf",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Ismail Herbst",
+"o": "05_Signalsteg_Messtechnik/Person_5/01_Briefings",
+"typ": "PDF",
+"s": "q_Personenbriefing_Ismail_Herbst.pdf",
+"pl": []
+},
+{
+"n": "A003_Posteingang_sortieren.docx",
+"nr": "",
+"d": "",
+"t": "A003 Posteingang sortieren",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A003_Posteingang_sortieren.pdf",
+"nr": "",
+"d": "",
+"t": "A003 Posteingang sortieren",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A005_Wer_ist_wer_im_Haus.docx",
+"nr": "",
+"d": "",
+"t": "A005 Wer ist wer im Haus",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A005_Wer_ist_wer_im_Haus.pdf",
+"nr": "",
+"d": "",
+"t": "A005 Wer ist wer im Haus",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A153_Raumklima_Messberichte_pruefen.docx",
+"nr": "",
+"d": "",
+"t": "A153 Raumklima Messberichte pruefen",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A153_Raumklima_Messberichte_pruefen.pdf",
+"nr": "",
+"d": "",
+"t": "A153 Raumklima Messberichte pruefen",
+"o": "05_Signalsteg_Messtechnik/Person_5/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Start_Person_1.pdf",
+"nr": "",
+"d": "",
+"t": "00 Start Person 1",
+"o": "05_Signalsteg_Messtechnik/Person_1",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Marco_Schaper.docx",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Marco Schaper",
+"o": "05_Signalsteg_Messtechnik/Person_1/01_Briefings",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Personenbriefing_Marco_Schaper.pdf",
+"nr": "",
+"d": "",
+"t": "Personenbriefing Marco Schaper",
+"o": "05_Signalsteg_Messtechnik/Person_1/01_Briefings",
+"typ": "PDF",
+"s": "q_Personenbriefing_Marco_Schaper.pdf",
+"pl": []
+},
+{
+"n": "A004_Der_erste_Auftrag_in_fuenf_Teilen.docx",
+"nr": "",
+"d": "",
+"t": "A004 Der erste Auftrag in fuenf Teilen",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A004_Der_erste_Auftrag_in_fuenf_Teilen.pdf",
+"nr": "",
+"d": "",
+"t": "A004 Der erste Auftrag in fuenf Teilen",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A008_Uebergabeliste_pruefen_und_Nachfolge_regeln.docx",
+"nr": "",
+"d": "",
+"t": "A008 Uebergabeliste pruefen und Nachfolge regeln",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A008_Uebergabeliste_pruefen_und_Nachfolge_regeln.pdf",
+"nr": "",
+"d": "",
+"t": "A008 Uebergabeliste pruefen und Nachfolge regeln",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "A151_Mietvertrag_Index_und_Option.docx",
+"nr": "",
+"d": "",
+"t": "A151 Mietvertrag Index und Option",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "A151_Mietvertrag_Index_und_Option.pdf",
+"nr": "",
+"d": "",
+"t": "A151 Mietvertrag Index und Option",
+"o": "05_Signalsteg_Messtechnik/Person_1/02_Aufgaben",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Aenderungen.pdf",
+"nr": "",
+"d": "",
+"t": "Aenderungen",
+"o": "00_Kurs",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Bis_zum_2_12.pdf",
+"nr": "",
+"d": "",
+"t": "Bis zum 2 12",
+"o": "00_Kurs",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "LIESMICH.pdf",
+"nr": "",
+"d": "",
+"t": "LIESMICH",
+"o": "00_Kurs",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "So_arbeiten_wir_in_Teams.pdf",
+"nr": "",
+"d": "",
+"t": "So arbeiten wir in Teams",
+"o": "00_Kurs",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Auftrag_Akte_Abfluss.pdf",
+"nr": "",
+"d": "",
+"t": "Auftrag Akte Abfluss",
+"o": "00_Kurs/Uebung_akte_abfluss",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Beobachtung_Akte_Abfluss.xlsx",
+"nr": "",
+"d": "",
+"t": "Beobachtung Akte Abfluss",
+"o": "00_Kurs/Uebung_akte_abfluss",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Auszug_Datenraumindex.csv",
+"nr": "",
+"d": "",
+"t": "00 Auszug Datenraumindex",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten",
+"typ": "Tabelle",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Auszug_Datenraumindex.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Auszug Datenraumindex",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "00_LIESMICH.pdf",
+"nr": "",
+"d": "",
+"t": "00 LIESMICH",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.001_2021-01-04_Chat_Auszug_Lichtwerk.pdf",
+"nr": "08.03.001",
+"d": "04.01.2021",
+"t": "Chat Auszug Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.002_2021-02-12_Mieterportal_Meldung_Achsenraum.pdf",
+"nr": "08.03.002",
+"d": "12.02.2021",
+"t": "Mieterportal Meldung Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.003_2021-02-22_Mieterportal_Meldung_Achsenraum.pdf",
+"nr": "08.03.003",
+"d": "22.02.2021",
+"t": "Mieterportal Meldung Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.004_2021-03-04_Mieterportal_Meldung_Signalsteg_Messtechnik.pdf",
+"nr": "08.03.004",
+"d": "04.03.2021",
+"t": "Mieterportal Meldung Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.006_2021-04-29_Mieterportal_Meldung_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.03.006",
+"d": "29.04.2021",
+"t": "Mieterportal Meldung Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.007_2021-05-28_Mieterportal_Meldung_Lichtwerk.pdf",
+"nr": "08.03.007",
+"d": "28.05.2021",
+"t": "Mieterportal Meldung Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.009_2021-08-20_Mieterportal_Meldung_Pfadklar_Projektberatung.pdf",
+"nr": "08.03.009",
+"d": "20.08.2021",
+"t": "Mieterportal Meldung Pfadklar Projektberatung",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.010_2021-08-24_Mieterportal_Meldung_Feldkreis_Service.pdf",
+"nr": "08.03.010",
+"d": "24.08.2021",
+"t": "Mieterportal Meldung Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.011_2021-10-22_Mieterportal_Meldung_Lichtwerk.pdf",
+"nr": "08.03.011",
+"d": "22.10.2021",
+"t": "Mieterportal Meldung Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.012_2021-12-02_Mieterportal_Meldung_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.03.012",
+"d": "02.12.2021",
+"t": "Mieterportal Meldung Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.013_2022-02-21_Mieterportal_Meldung_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.03.013",
+"d": "21.02.2022",
+"t": "Mieterportal Meldung Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.015_2022-05-20_Mieterportal_Meldung_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.03.015",
+"d": "20.05.2022",
+"t": "Mieterportal Meldung Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.016_2022-07-11_Mieterportal_Meldung_Raumpuls_Software.pdf",
+"nr": "08.03.016",
+"d": "11.07.2022",
+"t": "Mieterportal Meldung Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.017_2022-07-19_Chat_Auszug_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.03.017",
+"d": "19.07.2022",
+"t": "Chat Auszug Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.018_2022-07-22_Mieterportal_Meldung_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.03.018",
+"d": "22.07.2022",
+"t": "Mieterportal Meldung Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.019_2023-04-19_Mieterportal_Meldung_Raumpuls_Software.pdf",
+"nr": "08.03.019",
+"d": "19.04.2023",
+"t": "Mieterportal Meldung Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.021_2023-09-07_Chat_Auszug_Feldkreis_Service.pdf",
+"nr": "08.03.021",
+"d": "07.09.2023",
+"t": "Chat Auszug Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.022_2023-09-14_Mieterportal_Meldung_Lichtwerk.pdf",
+"nr": "08.03.022",
+"d": "14.09.2023",
+"t": "Mieterportal Meldung Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.024_2023-12-20_Mieterportal_Meldung_Lichtwerk.pdf",
+"nr": "08.03.024",
+"d": "20.12.2023",
+"t": "Mieterportal Meldung Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.025_2024-02-21_Chat_Auszug_Feldkreis_Service.pdf",
+"nr": "08.03.025",
+"d": "21.02.2024",
+"t": "Chat Auszug Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.026_2024-07-01_Mieterportal_Meldung_Signalsteg_Messtechnik.pdf",
+"nr": "08.03.026",
+"d": "01.07.2024",
+"t": "Mieterportal Meldung Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.027_2024-12-10_Mieterportal_Meldung_Pfadklar_Projektberatung.pdf",
+"nr": "08.03.027",
+"d": "10.12.2024",
+"t": "Mieterportal Meldung Pfadklar Projektberatung",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.028_2025-02-18_Mieterportal_Meldung_Signalsteg_Messtechnik.pdf",
+"nr": "08.03.028",
+"d": "18.02.2025",
+"t": "Mieterportal Meldung Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.029_2025-04-29_Mieterportal_Meldung_Raumpuls_Software.pdf",
+"nr": "08.03.029",
+"d": "29.04.2025",
+"t": "Mieterportal Meldung Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.031_2025-08-08_Chat_Auszug_Feldkreis_Service.pdf",
+"nr": "08.03.031",
+"d": "08.08.2025",
+"t": "Chat Auszug Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.033_2025-12-12_Mieterportal_Meldung_Achsenraum.pdf",
+"nr": "08.03.033",
+"d": "12.12.2025",
+"t": "Mieterportal Meldung Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.034_2026-01-21_Mieterportal_Meldung_Raumpuls_Software.pdf",
+"nr": "08.03.034",
+"d": "21.01.2026",
+"t": "Mieterportal Meldung Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.035_2026-03-10_Mieterportal_Meldung_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.03.035",
+"d": "10.03.2026",
+"t": "Mieterportal Meldung Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_final_86.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument final 86",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "doc20250703140743.pdf",
+"nr": "",
+"d": "",
+"t": "doc20250703140743",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "ohne_Titel_95.pdf",
+"nr": "",
+"d": "",
+"t": "ohne Titel 95",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_0100.pdf",
+"nr": "",
+"d": "",
+"t": "scan 0100",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_0108.pdf",
+"nr": "",
+"d": "",
+"t": "scan 0108",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.03_Chat_Portal",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.009_2024-03-12_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.009",
+"d": "12.03.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.001_2023-02-15_Eskalationsmeldung_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.001",
+"d": "15.02.2023",
+"t": "Eskalationsmeldung Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.002_2023-04-26_Beschwerde_Torwinkel.pdf",
+"nr": "08.06.04.002",
+"d": "26.04.2023",
+"t": "Beschwerde Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.004_2023-07-31_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.004",
+"d": "31.07.2023",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.007_2023-10-26_Notfallprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.007",
+"d": "26.10.2023",
+"t": "Notfallprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.008_2023-10-31_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.008",
+"d": "31.10.2023",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.009_2023-11-07_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.009",
+"d": "07.11.2023",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.010_2023-12-26_Begehungsprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.010",
+"d": "26.12.2023",
+"t": "Begehungsprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.011_2024-02-13_Begehungsprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.011",
+"d": "13.02.2024",
+"t": "Begehungsprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.012_2024-02-22_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.012",
+"d": "22.02.2024",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.013_2024-02-22_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.013",
+"d": "22.02.2024",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.014_2024-03-01_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.014",
+"d": "01.03.2024",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.015_2024-03-07_Begehungsprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.015",
+"d": "07.03.2024",
+"t": "Begehungsprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.017_2024-04-17_Notfallprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.017",
+"d": "17.04.2024",
+"t": "Notfallprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.019_2024-05-27_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.019",
+"d": "27.05.2024",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.021_2024-12-02_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.021",
+"d": "02.12.2024",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.022_2024-12-12_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.022",
+"d": "12.12.2024",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.024_2025-01-20_Notfallprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.024",
+"d": "20.01.2025",
+"t": "Notfallprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.025_2025-03-05_Begehungsprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.025",
+"d": "05.03.2025",
+"t": "Begehungsprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.026_2025-05-02_Notfallprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.026",
+"d": "02.05.2025",
+"t": "Notfallprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.027_2025-06-02_Notfallprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.027",
+"d": "02.06.2025",
+"t": "Notfallprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.030_2025-11-27_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.030",
+"d": "27.11.2025",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.032_2025-12-15_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.032",
+"d": "15.12.2025",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.033_2026-01-15_Begehungsprotokoll_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.033",
+"d": "15.01.2026",
+"t": "Begehungsprotokoll Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.035_2026-01-26_Begehungsprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.035",
+"d": "26.01.2026",
+"t": "Begehungsprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.036_2026-07-24_Notfallprotokoll_Torwinkel.pdf",
+"nr": "08.06.04.036",
+"d": "24.07.2026",
+"t": "Notfallprotokoll Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Anlage_2876.pdf",
+"nr": "",
+"d": "",
+"t": "Anlage 2876",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Anlage_2883.pdf",
+"nr": "",
+"d": "",
+"t": "Anlage 2883",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Datei2890.pdf",
+"nr": "",
+"d": "",
+"t": "Datei2890",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_2867.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument 2867",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_2877.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument 2877",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_2888.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument 2888",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_3320.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument 3320",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Kopie_von_Dokument_2885.pdf",
+"nr": "",
+"d": "",
+"t": "Kopie von Dokument 2885",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Kopie_von_Dokument_2898.pdf",
+"nr": "",
+"d": "",
+"t": "Kopie von Dokument 2898",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_2864.pdf",
+"nr": "",
+"d": "",
+"t": "scan 2864",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.06.04_2023_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.04.010_2020-04-07_E_Mail_Verlauf_Raumpuls_Software.pdf",
+"nr": "08.02.04.010",
+"d": "07.04.2020",
+"t": "E Mail Verlauf Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.04_2020",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.001_2025-01-07_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.001",
+"d": "07.01.2025",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.004_2025-01-20_E_Mail_Verlauf_Raumpuls_Software.pdf",
+"nr": "08.02.09.004",
+"d": "20.01.2025",
+"t": "E Mail Verlauf Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.006_2025-03-24_E_Mail_Verlauf_Signalsteg_Messtechnik.pdf",
+"nr": "08.02.09.006",
+"d": "24.03.2025",
+"t": "E Mail Verlauf Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.007_2025-04-23_E_Mail_Verlauf_Signalsteg_Messtechnik.pdf",
+"nr": "08.02.09.007",
+"d": "23.04.2025",
+"t": "E Mail Verlauf Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.008_2025-04-29_E_Mail_Verlauf_Raumpuls_Software.pdf",
+"nr": "08.02.09.008",
+"d": "29.04.2025",
+"t": "E Mail Verlauf Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.009_2025-05-07_E_Mail_Verlauf_Feldkreis_Service.pdf",
+"nr": "08.02.09.009",
+"d": "07.05.2025",
+"t": "E Mail Verlauf Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.012_2025-06-11_E_Mail_Verlauf_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.02.09.012",
+"d": "11.06.2025",
+"t": "E Mail Verlauf Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.013_2025-06-16_E_Mail_Verlauf_Raumlot_Objektmanagement.pdf",
+"nr": "08.02.09.013",
+"d": "16.06.2025",
+"t": "E Mail Verlauf Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.014_2025-06-26_E_Mail_Verlauf_Feldkreis_Service.pdf",
+"nr": "08.02.09.014",
+"d": "26.06.2025",
+"t": "E Mail Verlauf Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.015_2025-08-01_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.015",
+"d": "01.08.2025",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.016_2025-08-15_E_Mail_Verlauf_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.02.09.016",
+"d": "15.08.2025",
+"t": "E Mail Verlauf Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.017_2025-08-28_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.017",
+"d": "28.08.2025",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.019_2025-10-13_E_Mail_Verlauf_Raumpuls_Software.pdf",
+"nr": "08.02.09.019",
+"d": "13.10.2025",
+"t": "E Mail Verlauf Raumpuls Software",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.024_2026-01-23_E_Mail_Verlauf_Werkraum_Projektbueros.pdf",
+"nr": "08.02.09.024",
+"d": "23.01.2026",
+"t": "E Mail Verlauf Werkraum Projektbueros",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.025_2026-02-18_E_Mail_Verlauf_Feldkreis_Service.pdf",
+"nr": "08.02.09.025",
+"d": "18.02.2026",
+"t": "E Mail Verlauf Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.026_2026-03-10_E_Mail_Verlauf_Raumlot_Objektmanagement.pdf",
+"nr": "08.02.09.026",
+"d": "10.03.2026",
+"t": "E Mail Verlauf Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.027_2026-03-11_E_Mail_Verlauf_Feldkreis_Service.pdf",
+"nr": "08.02.09.027",
+"d": "11.03.2026",
+"t": "E Mail Verlauf Feldkreis Service",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.028_2026-03-27_E_Mail_Verlauf_Pfadklar_Projektberatung.pdf",
+"nr": "08.02.09.028",
+"d": "27.03.2026",
+"t": "E Mail Verlauf Pfadklar Projektberatung",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.029_2026-05-20_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.029",
+"d": "20.05.2026",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.030_2026-05-21_E_Mail_Verlauf_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.02.09.030",
+"d": "21.05.2026",
+"t": "E Mail Verlauf Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.031_2026-05-22_E_Mail_Verlauf_Lichtwerk.pdf",
+"nr": "08.02.09.031",
+"d": "22.05.2026",
+"t": "E Mail Verlauf Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.032_2026-06-18_E_Mail_Verlauf_Signalsteg_Messtechnik.pdf",
+"nr": "08.02.09.032",
+"d": "18.06.2026",
+"t": "E Mail Verlauf Signalsteg Messtechnik",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.033_2026-07-02_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.033",
+"d": "02.07.2026",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.034_2026-07-07_E_Mail_Verlauf_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.02.09.034",
+"d": "07.07.2026",
+"t": "E Mail Verlauf Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.036_2026-07-29_E_Mail_Verlauf_Achsenraum.pdf",
+"nr": "08.02.09.036",
+"d": "29.07.2026",
+"t": "E Mail Verlauf Achsenraum",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.038_2026-08-03_E_Mail_Verlauf_Hofmass_Betriebsgastrono.pdf",
+"nr": "08.02.09.038",
+"d": "03.08.2026",
+"t": "E Mail Verlauf Hofmass Betriebsgastrono",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.09.039_2026-08-04_E_Mail_Verlauf_Bauteilbogen_Vertrieb.pdf",
+"nr": "08.02.09.039",
+"d": "04.08.2026",
+"t": "E Mail Verlauf Bauteilbogen Vertrieb",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.05.003_2020-02-26_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.05.003",
+"d": "26.02.2020",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument3021.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument3021",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_3015.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument 3015",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_final_3007.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument final 3007",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument_final_3298.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument final 3298",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "IMG_3009.pdf",
+"nr": "",
+"d": "",
+"t": "IMG 3009",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Kopie_von_Dokument_3006.pdf",
+"nr": "",
+"d": "",
+"t": "Kopie von Dokument 3006",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_3004.pdf",
+"nr": "",
+"d": "",
+"t": "scan 3004",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_3011.pdf",
+"nr": "",
+"d": "",
+"t": "scan 3011",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_3028.pdf",
+"nr": "",
+"d": "",
+"t": "scan 3028",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_3033.pdf",
+"nr": "",
+"d": "",
+"t": "scan 3033",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.09_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.03.014_2022-05-12_Mieterportal_Meldung_Lichtwerk.pdf",
+"nr": "08.03.014",
+"d": "12.05.2022",
+"t": "Mieterportal Meldung Lichtwerk",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.01.014_2003-01-31_Telefonnotiz_Sievers_Hausdienst.pdf",
+"nr": "08.05.01.014",
+"d": "31.01.2003",
+"t": "Telefonnotiz Sievers Hausdienst",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.001_2018-01-10_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.001",
+"d": "10.01.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.002_2018-01-15_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.002",
+"d": "15.01.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.004_2018-01-23_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.004",
+"d": "23.01.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.006_2018-01-29_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.006",
+"d": "29.01.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.007_2018-02-12_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.007",
+"d": "12.02.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.008_2018-02-16_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.03.008",
+"d": "16.02.2018",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.009_2018-02-19_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.03.009",
+"d": "19.02.2018",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.010_2018-03-20_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.010",
+"d": "20.03.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.011_2018-03-26_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.011",
+"d": "26.03.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.013_2018-04-06_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.013",
+"d": "06.04.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.015_2018-04-11_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.015",
+"d": "11.04.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.016_2018-07-06_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.03.016",
+"d": "06.07.2018",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.017_2018-07-23_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.017",
+"d": "23.07.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.018_2018-07-24_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.018",
+"d": "24.07.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.019_2018-08-09_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.019",
+"d": "09.08.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.020_2018-08-13_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.020",
+"d": "13.08.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.022_2018-08-30_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.022",
+"d": "30.08.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.023_2018-08-30_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.03.023",
+"d": "30.08.2018",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.024_2018-08-30_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.03.024",
+"d": "30.08.2018",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.025_2018-09-03_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.025",
+"d": "03.09.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.026_2018-09-05_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.026",
+"d": "05.09.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.027_2018-09-05_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.027",
+"d": "05.09.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.028_2018-09-10_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.028",
+"d": "10.09.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.029_2018-09-10_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.029",
+"d": "10.09.2018",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.030_2018-09-11_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.03.030",
+"d": "11.09.2018",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.031_2018-09-13_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.03.031",
+"d": "13.09.2018",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.032_2018-09-24_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.032",
+"d": "24.09.2018",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.033_2018-11-19_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.03.033",
+"d": "19.11.2018",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.03.034_2018-11-23_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.03.034",
+"d": "23.11.2018",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument2356.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument2356",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "KMBT_C224-20180813113013.pdf",
+"nr": "",
+"d": "",
+"t": "KMBT C224-20180813113013",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Kopie_von_Dokument_1599.pdf",
+"nr": "",
+"d": "",
+"t": "Kopie von Dokument 1599",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Neues_Dokument_2355.pdf",
+"nr": "",
+"d": "",
+"t": "Neues Dokument 2355",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_2351.pdf",
+"nr": "",
+"d": "",
+"t": "scan 2351",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "scan_2375.pdf",
+"nr": "",
+"d": "",
+"t": "scan 2375",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.03_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Scan3285.pdf",
+"nr": "",
+"d": "",
+"t": "Scan3285",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.02_2018",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.001_2024-02-14_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.001",
+"d": "14.02.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.002_2024-02-15_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.002",
+"d": "15.02.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.003_2024-02-15_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.003",
+"d": "15.02.2024",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.004_2024-02-21_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.004",
+"d": "21.02.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.005_2024-02-22_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.09.005",
+"d": "22.02.2024",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.006_2024-02-22_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.09.006",
+"d": "22.02.2024",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.007_2024-02-27_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.09.007",
+"d": "27.02.2024",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.008_2024-03-04_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.008",
+"d": "04.03.2024",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.010_2024-04-15_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.010",
+"d": "15.04.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.011_2024-04-15_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.011",
+"d": "15.04.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.012_2024-04-17_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.012",
+"d": "17.04.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.014_2024-04-19_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.09.014",
+"d": "19.04.2024",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.015_2024-05-27_Uebergabenotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.015",
+"d": "27.05.2024",
+"t": "Uebergabenotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.016_2024-06-10_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.016",
+"d": "10.06.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.017_2024-07-02_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.017",
+"d": "02.07.2024",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.018_2024-10-07_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.018",
+"d": "07.10.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.019_2024-10-09_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.019",
+"d": "09.10.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.020_2024-10-10_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.020",
+"d": "10.10.2024",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.021_2024-12-04_Uebergabenotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.021",
+"d": "04.12.2024",
+"t": "Uebergabenotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.022_2024-12-04_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.022",
+"d": "04.12.2024",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.023_2024-12-06_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.09.023",
+"d": "06.12.2024",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.024_2024-12-10_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.09.024",
+"d": "10.12.2024",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.09.025_2024-12-13_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.09.025",
+"d": "13.12.2024",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.016_2025-11-26_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.016",
+"d": "26.11.2025",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.06.04.029_2025-10-15_Beschwerde_Raumlot_Objektmanagement.pdf",
+"nr": "08.06.04.029",
+"d": "15.10.2025",
+"t": "Beschwerde Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "ohne_Titel_3204.pdf",
+"nr": "",
+"d": "",
+"t": "ohne Titel 3204",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.09_2024",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.06.037_2022-10-24_E_Mail_Verlauf_Pfadklar_Projektberatung.pdf",
+"nr": "08.02.06.037",
+"d": "24.10.2022",
+"t": "E Mail Verlauf Pfadklar Projektberatung",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.06_2022",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.05.012_2021-06-07_E_Mail_Verlauf_Werkraum_Projektbueros.pdf",
+"nr": "08.02.05.012",
+"d": "07.06.2021",
+"t": "E Mail Verlauf Werkraum Projektbueros",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.02.05_2021",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.02.04.007_2020-02-28_E_Mail_Verlauf_Raumlot_Objektmanagement.pdf",
+"nr": "08.02.04.007",
+"d": "28.02.2020",
+"t": "E Mail Verlauf Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.001_2025-01-14_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.001",
+"d": "14.01.2025",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.002_2025-01-14_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.002",
+"d": "14.01.2025",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.003_2025-01-15_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.10.003",
+"d": "15.01.2025",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.004_2025-03-04_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.004",
+"d": "04.03.2025",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.005_2025-03-05_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.005",
+"d": "05.03.2025",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.006_2025-04-30_Uebergabenotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.006",
+"d": "30.04.2025",
+"t": "Uebergabenotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.007_2025-05-05_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.007",
+"d": "05.05.2025",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.009_2025-05-30_Uebergabenotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.009",
+"d": "30.05.2025",
+"t": "Uebergabenotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.010_2025-06-02_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.10.010",
+"d": "02.06.2025",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.011_2025-06-04_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.011",
+"d": "04.06.2025",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.012_2025-10-14_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.012",
+"d": "14.10.2025",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.013_2025-10-20_Handnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.013",
+"d": "20.10.2025",
+"t": "Handnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.014_2025-10-22_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.014",
+"d": "22.10.2025",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.015_2025-11-26_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.015",
+"d": "26.11.2025",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.017_2025-11-27_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.017",
+"d": "27.11.2025",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.018_2025-12-03_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.018",
+"d": "03.12.2025",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.019_2025-12-03_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.019",
+"d": "03.12.2025",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.021_2025-12-12_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.021",
+"d": "12.12.2025",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.022_2025-12-15_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.10.022",
+"d": "15.12.2025",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.023_2025-12-18_Aktenvermerk_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.023",
+"d": "18.12.2025",
+"t": "Aktenvermerk Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.024_2026-01-15_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.024",
+"d": "15.01.2026",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.026_2026-01-16_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.026",
+"d": "16.01.2026",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.027_2026-01-23_Handnotiz_Torwinkel.pdf",
+"nr": "08.05.10.027",
+"d": "23.01.2026",
+"t": "Handnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.028_2026-01-26_Telefonnotiz_Torwinkel.pdf",
+"nr": "08.05.10.028",
+"d": "26.01.2026",
+"t": "Telefonnotiz Torwinkel",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.029_2026-01-26_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.029",
+"d": "26.01.2026",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.031_2026-07-30_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.031",
+"d": "30.07.2026",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "08.05.10.032_2026-08-03_Telefonnotiz_Raumlot_Objektmanagement.pdf",
+"nr": "08.05.10.032",
+"d": "03.08.2026",
+"t": "Telefonnotiz Raumlot Objektmanagement",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Dokument1619.pdf",
+"nr": "",
+"d": "",
+"t": "Dokument1619",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Kopie_von_Dokument_1601.pdf",
+"nr": "",
+"d": "",
+"t": "Kopie von Dokument 1601",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "doc20260730101506.pdf",
+"nr": "",
+"d": "",
+"t": "doc20260730101506",
+"o": "00_Kurs/Uebung_akte_abfluss/Daten/08.05.10_2025_bis_2026",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Ticketjournal_2025.csv",
+"nr": "",
+"d": "",
+"t": "Ticketjournal 2025",
+"o": "00_Kurs/Uebung_akte_abfluss/Tickets",
+"typ": "Tabelle",
+"s": "",
+"pl": []
+},
+{
+"n": "Ticketjournal_2025.xlsx",
+"nr": "",
+"d": "",
+"t": "Ticketjournal 2025",
+"o": "00_Kurs/Uebung_akte_abfluss/Tickets",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "Auftrag_Zaehlerfehler.pdf",
+"nr": "",
+"d": "",
+"t": "Auftrag Zaehlerfehler",
+"o": "00_Kurs/Uebung_zaehlerfehler",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Auszug_Datenraumindex.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Auszug Datenraumindex",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "07.21.10.073_2026-06-08_Eingangsrechnung_Talwerk_Energie.pdf",
+"nr": "07.21.10.073",
+"d": "08.06.2026",
+"t": "Eingangsrechnung Talwerk Energie",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/07.21.10_Talwerk_Energie",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.027_2026-02-15_Energiebericht_Torwinkel.pdf",
+"nr": "11.06.027",
+"d": "15.02.2026",
+"t": "Energiebericht Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.027_2026-02-15_Energiebericht_Torwinkel.xlsx",
+"nr": "11.06.027",
+"d": "15.02.2026",
+"t": "Energiebericht Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.028_2026-06-30_Zaehlerliste_Torwinkel.pdf",
+"nr": "11.06.028",
+"d": "30.06.2026",
+"t": "Zaehlerliste Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.028_2026-06-30_Zaehlerliste_Torwinkel.xlsx",
+"nr": "11.06.028",
+"d": "30.06.2026",
+"t": "Zaehlerliste Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.030_2026-11-04_Energiebericht_Torwinkel.pdf",
+"nr": "11.06.030",
+"d": "04.11.2026",
+"t": "Energiebericht Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "11.06.030_2026-11-04_Energiebericht_Torwinkel.xlsx",
+"nr": "11.06.030",
+"d": "04.11.2026",
+"t": "Energiebericht Torwinkel",
+"o": "00_Kurs/Uebung_zaehlerfehler/Daten/11.06_Zaehler_Energie",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Index_Zaehlerdaten.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Index Zaehlerdaten",
+"o": "00_Kurs/Uebung_zaehlerfehler/Zaehlerdaten",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "Zaehlerstaende_Strom_2017_2026.xlsx",
+"nr": "",
+"d": "",
+"t": "Zaehlerstaende Strom 2017 2026",
+"o": "00_Kurs/Uebung_zaehlerfehler/Zaehlerdaten",
+"typ": "Excel",
+"s": "q_Zaehlerstaende_Strom_2017_2026.xlsx",
+"pl": []
+},
+{
+"n": "Zaehlerstaende_Strom_Auszug_2025-12_bis_2026-11.csv",
+"nr": "",
+"d": "",
+"t": "Zaehlerstaende Strom Auszug 2025-12 bis 2026-11",
+"o": "00_Kurs/Uebung_zaehlerfehler/Zaehlerdaten",
+"typ": "Tabelle",
+"s": "",
+"pl": []
+},
+{
+"n": "Zaehlerverzeichnis_Neubau.xlsx",
+"nr": "",
+"d": "",
+"t": "Zaehlerverzeichnis Neubau",
+"o": "00_Kurs/Uebung_zaehlerfehler/Zaehlerdaten",
+"typ": "Excel",
+"s": "q_Zaehlerverzeichnis_Neubau.xlsx",
+"pl": []
+},
+{
+"n": "FM_Kennzahlen_Monat_2017_2026.xlsx",
+"nr": "",
+"d": "",
+"t": "FM Kennzahlen Monat 2017 2026",
+"o": "00_Kurs/Uebung_zaehlerfehler/Tickets",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "Antrittsvorstellung Firma Kantbogen.pptx",
+"nr": "",
+"d": "",
+"t": "Antrittsvorstellung Firma Kantbogen",
+"o": "00_Kurs/Antrittsvorstellung",
+"typ": "PowerPoint",
+"s": "",
+"pl": []
+},
+{
+"n": "Auftrag_Antrittsvorstellung.pdf",
+"nr": "",
+"d": "",
+"t": "Auftrag Antrittsvorstellung",
+"o": "00_Kurs/Antrittsvorstellung",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Vorlage_Antrittsvorstellung_Muster.pptx",
+"nr": "",
+"d": "",
+"t": "Vorlage Antrittsvorstellung Muster",
+"o": "00_Kurs/Antrittsvorstellung",
+"typ": "PowerPoint",
+"s": "",
+"pl": []
+},
+{
+"n": "Auftrag_Schreibtisch_Tim_Knoll.pdf",
+"nr": "",
+"d": "",
+"t": "Auftrag Schreibtisch Tim Knoll",
+"o": "00_Kurs/Uebung_reserve_schreibtisch",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "01_Mitteilung_Austritt.eml",
+"nr": "",
+"d": "",
+"t": "01 Mitteilung Austritt",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Mail",
+"s": "q_01_Mitteilung_Austritt.txt",
+"pl": []
+},
+{
+"n": "01_Mitteilung_Austritt.txt",
+"nr": "",
+"d": "",
+"t": "01 Mitteilung Austritt",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Text",
+"s": "q_01_Mitteilung_Austritt.txt",
+"pl": []
+},
+{
+"n": "02_Abwesenheitsnotiz.txt",
+"nr": "",
+"d": "",
+"t": "02 Abwesenheitsnotiz",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Text",
+"s": "q_02_Abwesenheitsnotiz.txt",
+"pl": []
+},
+{
+"n": "03_Notizen_TKn.txt",
+"nr": "",
+"d": "",
+"t": "03 Notizen TKn",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Text",
+"s": "",
+"pl": []
+},
+{
+"n": "04_Meine_Fristen_TKn.xlsx",
+"nr": "",
+"d": "",
+"t": "04 Meine Fristen TKn",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "05_Kalender_TKn.ics",
+"nr": "",
+"d": "",
+"t": "05 Kalender TKn",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "ICS",
+"s": "",
+"pl": []
+},
+{
+"n": "05_Kalender_TKn_Export.csv",
+"nr": "",
+"d": "",
+"t": "05 Kalender TKn Export",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn",
+"typ": "Tabelle",
+"s": "",
+"pl": []
+},
+{
+"n": "Entwurf_1_Leuchte_defekt_Teekueche_OG2.docx",
+"nr": "",
+"d": "",
+"t": "Entwurf 1 Leuchte defekt Teekueche OG2",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn/06_Entwuerfe",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Entwurf_2_Leuchte_defekt_OG1_Ost.docx",
+"nr": "",
+"d": "",
+"t": "Entwurf 2 Leuchte defekt OG1 Ost",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/01_Schreibtisch_TKn/06_Entwuerfe",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "11.90.01_Auszug_Kreisbogen_Organisationen_Personen.xlsx",
+"nr": "",
+"d": "",
+"t": "11.90.01 Auszug Kreisbogen Organisationen Personen",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/03_Datenraum_Auszug",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "11.90.04_Auszug_Kreisbogen_Vertraege_Rechnungen.xlsx",
+"nr": "",
+"d": "",
+"t": "11.90.04 Auszug Kreisbogen Vertraege Rechnungen",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/03_Datenraum_Auszug",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "11.90.06_Auszug_Kreisbogen_Vorgaenge_Fristen.xlsx",
+"nr": "",
+"d": "",
+"t": "11.90.06 Auszug Kreisbogen Vorgaenge Fristen",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/03_Datenraum_Auszug",
+"typ": "Excel",
+"s": "",
+"pl": []
+},
+{
+"n": "00_Posteingang_Uebersicht.xlsx",
+"nr": "",
+"d": "",
+"t": "00 Posteingang Uebersicht",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Excel",
+"s": "q_00_Posteingang_Uebersicht.xlsx",
+"pl": []
+},
+{
+"n": "00_Postfach_als_Text.txt",
+"nr": "",
+"d": "",
+"t": "00 Postfach als Text",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Text",
+"s": "q_00_Postfach_als_Text.txt",
+"pl": []
+},
+{
+"n": "01_2026-10-19_Stand_Notleuchte_UG_Lager_piept.eml",
+"nr": "",
+"d": "19.10.2026",
+"t": "01 2026-10-19 Stand Notleuchte UG Lager piept",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "02_2026-10-21_Stand_Leuchte_defekt_Teekueche_OG2.eml",
+"nr": "",
+"d": "21.10.2026",
+"t": "02 2026-10-21 Stand Leuchte defekt Teekueche OG2",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "03_2026-11-03_Stand_Flurbeleuchtung_OG2_West_flackert.eml",
+"nr": "",
+"d": "03.11.2026",
+"t": "03 2026-11-03 Stand Flurbeleuchtung OG2 West flackert",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "04_2026-11-06_Drucker_im_Buero.eml",
+"nr": "",
+"d": "06.11.2026",
+"t": "04 2026-11-06 Drucker im Buero",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "05_2026-11-10_AW_Stand_Notleuchte_UG_Lager_piept.eml",
+"nr": "",
+"d": "10.11.2026",
+"t": "05 2026-11-10 AW Stand Notleuchte UG Lager piept",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "06_2026-11-13_Jahresterminplan_2027.eml",
+"nr": "",
+"d": "13.11.2026",
+"t": "06 2026-11-13 Jahresterminplan 2027",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "07_2026-11-13_Urlaubsplanung_2027.eml",
+"nr": "",
+"d": "13.11.2026",
+"t": "07 2026-11-13 Urlaubsplanung 2027",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "08_2026-11-16_Zahlungseingang_fehlt_RN_000220.eml",
+"nr": "",
+"d": "16.11.2026",
+"t": "08 2026-11-16 Zahlungseingang fehlt RN 000220",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "09_2026-11-18_Stand_Notleuchte_OG3_Buero_Sued_piept.eml",
+"nr": "",
+"d": "18.11.2026",
+"t": "09 2026-11-18 Stand Notleuchte OG3 Buero Sued piept",
+"o": "00_Kurs/Uebung_reserve_schreibtisch/Material/02_Postfach_Kreisbogen",
+"typ": "Mail",
+"s": "",
+"pl": []
+},
+{
+"n": "Arbeitsweise_mit_KI.pdf",
+"nr": "",
+"d": "",
+"t": "Arbeitsweise mit KI",
+"o": "00_Kurs/Arbeitsweise",
+"typ": "PDF",
+"s": "",
+"pl": []
+},
+{
+"n": "Vorlage_Projektanweisung.docx",
+"nr": "",
+"d": "",
+"t": "Vorlage Projektanweisung",
+"o": "00_Kurs/Arbeitsweise",
+"typ": "Word",
+"s": "",
+"pl": []
+},
+{
+"n": "Vorlage_Projektanweisung.md",
+"nr": "",
+"d": "",
+"t": "Vorlage Projektanweisung",
+"o": "00_Kurs/Arbeitsweise",
+"typ": "Text",
+"s": "",
+"pl": []
+},
+{
+"n": "Vorlage_Projektanweisung.txt",
+"nr": "",
+"d": "",
+"t": "Vorlage Projektanweisung",
+"o": "00_Kurs/Arbeitsweise",
+"typ": "Text",
+"s": "",
+"pl": []
+}
+]
+}

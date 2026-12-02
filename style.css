@@ -173,3 +173,35 @@ details.quellen[open] { background: #fff; border: 1px solid var(--linie); border
 .doc img { max-width: 100%; height: auto; border: 1px solid var(--linie); border-radius: 6px; margin: .5rem 0; }
 .schritte ol { margin: 0; padding-left: 1.3rem; } .schritte li { margin: .55rem 0; }
 @media (max-width: 860px) { .ablauf.drei { grid-template-columns: 1fr; } }
+
+/* Prüfung, Dateiübersicht (02.12.2026) */
+.pbanner { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: center; text-decoration: none; color: var(--tinte); background: #fff; border: 2px solid var(--akzent); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; box-shadow: 0 2px 0 rgba(15,110,106,.15); }
+.pbanner:hover { background: #f0f7f6; }
+.pzahl { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 96px; padding: .5rem .8rem; border-radius: 8px; background: var(--akzent); color: #fff; text-align: center; }
+.pzahl b { font: 700 2.2rem/1 var(--mono); } .pzahl span { font-size: .72rem; }
+.pzahl.klein b { font-size: 1.6rem; }
+.pteil { margin-top: 1.2rem; border-left: 5px solid var(--pruefen); }
+.pteil.meins { border-left-color: var(--akzent); background: #fbfefd; box-shadow: 0 0 0 2px rgba(15,110,106,.18); }
+.pkopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .9rem; margin-bottom: .6rem; }
+.pkopf h2 { margin: 0; }
+.pnr { font: 700 .8rem var(--mono); color: #fff; background: var(--tinte); padding: .15rem .5rem; border-radius: 5px; }
+.annahme { font-size: .85rem; background: var(--ruhend-bg); padding: .45rem .6rem; border-radius: 6px; }
+.pruefliste li { margin: .35rem 0; }
+.pstatus { margin-top: .8rem; font-size: .88rem; background: var(--pruefen-bg); padding: .55rem .7rem; border-radius: 6px; }
+.pnav { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 0; }
+.pnav a { font-size: .82rem; text-decoration: none; padding: .3rem .6rem; border: 1px solid var(--linie); background: #fff; border-radius: 20px; }
+.fehlt { color: #b3261e; font-weight: 600; }
+.pruefzeile { font-size: .78rem; color: var(--grau); margin-top: .45rem; }
+details.pruefweg ol { margin: .3rem 0 0; padding-left: 1.2rem; }
+.suche { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: .8rem 0 .4rem; }
+.suche input[type=search] { flex: 1 1 320px; font-size: 1rem; padding: .6rem .8rem; border: 2px solid var(--akzent); border-radius: 8px; }
+.suche select { padding: .55rem; border-radius: 8px; border: 1px solid var(--linie); }
+.suche label { font-size: .88rem; }
+.filter { display: flex; flex-wrap: wrap; gap: .4rem; }
+.filter button { font: inherit; font-size: .8rem; padding: .3rem .65rem; border-radius: 20px; border: 1px solid var(--linie); background: #fff; cursor: pointer; }
+.filter button.aktiv { background: var(--akzent); color: #fff; border-color: var(--akzent); }
+table.dateien td { vertical-align: top; font-size: .85rem; }
+table.dateien small { color: var(--grau); word-break: break-word; }
+table.dateien .mono { font-family: var(--mono); font-size: .78rem; white-space: nowrap; }
+tr.fehltz { background: #fdecea; }
+@media (max-width: 700px) { .pbanner { grid-template-columns: 1fr; } }

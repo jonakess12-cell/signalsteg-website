@@ -17,6 +17,8 @@ let D = null;      // daten.json
 let S = {};        // Status je ID (aus status.json und freigabe_*.json)
 let FREI = {};     // freigabe-Dateien: id -> {von, datum}
 let apiOk = true;
+let P = null;      // pruefung.json
+let DAT = null;    // dateien.json (wird bei Bedarf geladen)
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const chip = st => `<span class="chip ${st}">${STATUS[st]?.kurz ?? st}</span>`;
@@ -26,10 +28,12 @@ const heute = () => new Date().toLocaleDateString('de-DE', { day: '2-digit', mon
 
 async function laden() {
   const t = Date.now();
-  const [d, s] = await Promise.all([
+  const [d, s, p] = await Promise.all([
     fetch(`daten.json?t=${t}`).then(r => r.json()),
-    fetch(`status.json?t=${t}`).then(r => r.json()).catch(() => ({}))
+    fetch(`status.json?t=${t}`).then(r => r.json()).catch(() => ({})),
+    fetch(`pruefung.json?t=${t}`).then(r => r.json()).catch(() => null)
   ]);
+  P = p;
   D = d; S = { ...((s && s.aufgaben) || {}) };
   await freigabenLaden();
   document.getElementById('stand').textContent = `Stand der Inhalte: ${D.stand} · nächste Sitzung: ${D.naechsteSitzung}`;
@@ -76,7 +80,7 @@ function chipsFuer(list) {
 
 function nav() {
   const h = location.hash;
-  const links = [['#/', 'Übersicht'], ['#/anleitung', 'So prüfst du'], ['#/person/gemeinsam', 'Gemeinsam'], ...D.personen.map(p => [`#/person/${p.id}`, p.name.split(' ')[0]])];
+  const links = [['#/', 'Übersicht'], ['#/pruefung', 'Prüfung'], ['#/dateien', 'Dateien'], ['#/entwurf/protokoll_ute.md', 'Ute-Protokoll'], ['#/anleitung', 'So prüfst du'], ['#/person/gemeinsam', 'Gemeinsam'], ...D.personen.map(p => [`#/person/${p.id}`, p.name.split(' ')[0]])];
   document.getElementById('nav').innerHTML = links.map(([href, t]) =>
     `<a href="${href}" class="${(h === href || (href === '#/' && (h === '' || h === '#/'))) ? 'aktiv' : ''}">${t}</a>`).join('');
 }
@@ -88,6 +92,8 @@ function route() {
   if (teil === 'person') app.innerHTML = seitePerson(arg);
   else if (teil === 'entwurf') { app.innerHTML = '<p class="laden">Lade Entwurf …</p>'; seiteEntwurf(arg); }
   else if (teil === 'anleitung') app.innerHTML = seiteAnleitung();
+  else if (teil === 'pruefung') app.innerHTML = seitePruefung(arg);
+  else if (teil === 'dateien') { app.innerHTML = '<p class="laden">Lade Dateiübersicht …</p>'; seiteDateien(decodeURIComponent(arg || '')); }
   else app.innerHTML = seiteStart();
   nav(); window.scrollTo(0, 0);
 }
@@ -117,7 +123,7 @@ function seiteStart() {
     </div>
   </section>
 
-  <div class="hinweis warn"><b>Bis zum ${esc(D.naechsteSitzung)}:</b> Keine Pflichtaufgabe. Die Aufgabenblätter der Figuren ruhen – Claude hat sie trotzdem schon vorbearbeitet, sie liegen in jedem Ordner unter „Vorbereitet“.</div>
+  ${pruefungBanner()}
 
   <div class="hinweis">
     <b>Prüfen und freigeben in drei Schritten</b> (<a href="#/anleitung">ausführlich</a>):
@@ -169,6 +175,14 @@ function seiteAnleitung() {
     </ol>
   </div>
   <div class="hinweis"><b>Freigabe zurücknehmen:</b> Im Repository die Datei <code>freigabe_…json</code> öffnen, oben rechts „…“ → „Delete file“ → „Commit changes“.</div>
+  <h2>Website gemeinsam bearbeiten</h2>
+  <div class="karte schritte"><ol>
+    <li><b>Ansehen</b> kann jede Person mit dem Link – ohne Konto.</li>
+    <li><b>Bearbeiten</b> geht nur mit einem kostenlosen GitHub-Konto (github.com → Sign up). Den Benutzernamen an Ute schicken.</li>
+    <li>Ute lädt ein: <a href="${GH}/settings/access" target="_blank" rel="noopener">Repository → Settings → Collaborators → Add people</a> → Name eingeben. Die Einladung kommt per Mail und muss angenommen werden.</li>
+    <li>Danach: auf der Website bei einem Entwurf <b>„auf GitHub bearbeiten“</b> klicken (oder auf GitHub eine Datei öffnen → Stift-Symbol), ändern, unten <b>„Commit changes“</b>. Nach 1–2 Minuten ist es online.</li>
+    <li>Eigene Ergebnisse zur Prüfung und die Zeile für die KI-Tabelle stehen in <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">pruefung.json</a>. Nur den Text zwischen den Anführungszeichen ändern.</li>
+  </ol></div>
   <div class="hinweis warn"><b>Wer darf freigeben?</b> Jede Person, die im Repository Schreibrechte hat (Settings → Collaborators). Ohne Schreibrechte zeigt GitHub statt „Commit changes“ einen Vorschlag („Propose changes“) – dann muss der Besitzer des Repositorys ihn annehmen.</div>`;
 }
 
@@ -195,8 +209,16 @@ function aufgabeKarte(a) {
       ${wer ? `<span>federführend: <a href="#/person/${wer.id}">${esc(wer.name)}</a></span>` : ''}
       ${s && s.von ? `<span class="ok">✔ freigegeben von ${esc(s.von)}${s.datum ? ', ' + esc(s.datum) : ''}</span>` : ''}
     </div>
+    ${pruefHinweis(a)}
     ${quellenListe(a.quellen)}
   </div>`;
+}
+
+/* Prüfanleitung an jeder Aufgabe */
+function pruefHinweis(a) {
+  if (a.pruefen && a.pruefen.length) return `<details class="quellen pruefweg"><summary>So prüfst du diese Aufgabe (${a.pruefen.length} Schritte)</summary><ol>${a.pruefen.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>`;
+  if (a.entwurf) return `<div class="pruefzeile">So prüfst du: Entwurf öffnen → ganz unten <b>„Für die Prüfung“</b> → jede Stichprobe in der Prüf-Datei nachsehen und abhaken.</div>`;
+  return '';
 }
 
 function seitePerson(id) {
@@ -317,3 +339,120 @@ laden().catch(e => {
   document.getElementById('app').innerHTML = `<div class="hinweis warn"><b>Die Daten konnten nicht geladen werden.</b><br>
   Wird die Seite direkt als Datei geöffnet (file://), blockiert der Browser das Laden. Online über GitHub Pages funktioniert es. (${esc(e.message || e)})</div>`;
 });
+
+
+/* ---------- Prüfung ---------- */
+function tageBis(iso) { return Math.ceil((new Date(iso) - new Date()) / 86400000); }
+function pruefungBanner() {
+  if (!P) return '';
+  const t = tageBis(P.abgabe);
+  return `<a class="pbanner" href="#/pruefung">
+    <div class="pzahl"><b>${t > 0 ? t : 0}</b><span>${t === 1 ? 'Tag' : 'Tage'} bis zur Abgabe</span></div>
+    <div><div class="agent">PRÜFUNGSLEISTUNG – WICHTIGSTE AUFGABE</div>
+      <h2 style="margin:.1rem 0 .3rem">${esc(P.titel)}</h2>
+      <p style="margin:0">Abgabe <b>17.12.2026, 18:00 Uhr</b> · Vortrag <b>18.12.2026</b> · jede Person einen Teil → <u>Teile, Unterlagen und Prüfanleitung öffnen</u></p></div>
+  </a>
+  <div class="hinweis">Für die Prüfung brauchst du <b>nur die Unterlagen deines Teils</b> (2–3 Stück) – nicht den ganzen Datenraum. Alles andere findest du bei Bedarf in der <a href="#/dateien">Dateiübersicht mit Suche</a>.</div>`;
+}
+
+function unterlageLink(u) {
+  if (u.datei) return `<a href="${encodeURI(u.datei)}" target="_blank" rel="noopener">${esc(u.nr)} · ${esc(u.titel)}</a>`;
+  return `<span class="fehlt">${esc(u.nr)} · ${esc(u.titel)}</span><br><small>Fehlt im Firmenordner – aus dem Teams-Datenraum holen: <code>${esc(u.pfad || '')}</code></small>`;
+}
+
+function seitePruefung(nr) {
+  if (!P) return '<p>pruefung.json konnte nicht geladen werden.</p>';
+  const teile = P.teile.map(t => {
+    const p = person(t.person) || { name: t.person };
+    const ki = (P.kiTabelle || []).find(k => k.teil === t.nr) || {};
+    const ute = t.person === 'ute';
+    return `<section class="karte pteil ${ute ? 'meins' : ''}" id="teil${t.nr}">
+      <div class="pkopf"><span class="pnr">Teil ${t.nr}</span><h2>${esc(t.titel)}</h2><span>→ <a href="#/person/${esc(t.person)}">${esc(p.name)}</a></span></div>
+      <div class="raster2">
+        <div><h3>Was gefragt ist</h3><ol>${t.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol>
+          <p class="annahme"><b>Vorgabe:</b> ${esc(t.annahmen)}</p>
+          <h3>Unterlagen (nur diese!)</h3><ul class="knapp">${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul></div>
+        <div><h3>So prüfst du das Ergebnis der KI</h3><ol class="pruefliste">${t.pruefen.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
+      </div>
+      <div class="pstatus">${ute
+        ? `<b>Stand:</b> Claude bearbeitet Teil 4 als Entwurf, sobald du Bescheid gibst – Ergebnis, Rechenweg und Vergleichsstelle kommen dann ins <a href="#/entwurf/protokoll_ute.md">Ute-Protokoll</a>.`
+        : `<b>Stand:</b> bearbeitet ${esc(p.name.split(' ')[0])} selbst. Zahl, Rechenweg und Befund hier eintragen: <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">auf GitHub bearbeiten</a>.`}
+        ${ki.werkzeug ? `<br><b>KI-Tabelle:</b> ${esc(ki.werkzeug)} · ${esc(ki.wofuer)}` : ''}</div>
+    </section>`;
+  }).join('');
+
+  return `
+  <a class="zurueck" href="#/">← Übersicht</a>
+  <div class="kopf"><div><h1>${esc(P.titel)}</h1><p class="meta">Ausgabe 02.12.2026 · Abgabe 17.12.2026, 18:00 Uhr · Vortrag 18.12.2026 · <a href="${encodeURI(P.auftrag)}" target="_blank" rel="noopener">Auftrag als PDF</a></p></div>
+    <div class="pzahl klein"><b>${Math.max(0, tageBis(P.abgabe))}</b><span>Tage bis zur Abgabe</span></div></div>
+  <div class="hinweis"><b>Die Frage:</b> ${esc(P.frage)}<br><small>${esc(P.anlass)}</small></div>
+  <div class="hinweis warn"><b>So geht jede Person vor:</b>
+    <div class="ablauf drei">
+      <div>Auftrag + <b>nur die 2–3 Unterlagen</b> deines Teils in dein KI-Projekt laden. KI: Zahl, Rechenweg, Befund – zu jeder Angabe Unterlage und Seite.</div>
+      <div>Jede Unterlage <b>selbst öffnen</b> und die Schritte „So prüfst du“ abarbeiten. Eine Stelle festhalten: Antwort KI · Stelle · Urteil.</div>
+      <div>Folien bauen (Name dran, Dokumentnummer + Seite an jeder Zahl), Zeile in der KI-Tabelle ausfüllen, Probevortrag 4 Min.</div>
+    </div></div>
+  <div class="pnav">${P.teile.map(t => `<a href="#/pruefung" onclick="document.getElementById('teil${t.nr}').scrollIntoView({behavior:'smooth'});return false">Teil ${t.nr}: ${esc((person(t.person) || {}).name || '')}</a>`).join('')}</div>
+  ${teile}
+  <h2>Fahrplan</h2>
+  <div class="karte scroll"><table><tbody>${P.termine.map(([d, w]) => `<tr><td style="width:170px"><b>${esc(d)}</b></td><td>${esc(w)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="raster2">
+    <div class="karte"><h3>Pflicht für jeden Teil</h3><ul class="knapp">${P.pflicht.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="karte"><h3>Bewertung (30 Punkte)</h3><table><tbody>${P.bewertung.map(([pk, k, w]) => `<tr><td><b>${esc(pk)}</b></td><td><b>${esc(k)}</b><br><small>${esc(w)}</small></td></tr>`).join('')}</tbody></table></div>
+  </div>
+  <h2>Letzte Folie: KI-Tabelle (ab heute mitführen)</h2>
+  <div class="karte scroll"><table><thead><tr><th>Wer</th><th>Werkzeug</th><th>Wofür</th><th>Wie geprüft</th></tr></thead><tbody>
+    ${(P.kiTabelle || []).map(k => `<tr><td><b>${esc((person(k.person) || {}).name || k.person)}</b>, Teil ${k.teil}</td><td>${esc(k.werkzeug) || '<span class="leer">–</span>'}</td><td>${esc(k.wofuer) || '<span class="leer">–</span>'}</td><td>${esc(k.geprueft) || '<span class="leer">–</span>'}</td></tr>`).join('')}
+  </tbody></table>
+  <p style="font-size:.85rem;color:var(--grau);margin:.6rem 0 0">Eigene Zeile eintragen: <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">pruefung.json auf GitHub bearbeiten</a> → ganz unten bei „kiTabelle“ → Commit changes. Beispiel: „ChatGPT, Projekt mit unseren Unterlagen · Rechenweg aufgestellt · jede Zahl in der Unterlage nachgeschlagen“.</p></div>
+  <div class="hinweis"><b>Abgabe:</b> höchstens 12 Folien als <code>PL_05_Signalsteg.pdf</code> plus Vortragsdatei (z. B. <code>PL_05_Signalsteg.pptx</code>) in <code>91_Abgabe/Signalsteg_Messtechnik/</code>. Keine Leerzeichen, Umlaute, Daten oder Versionsnummern im Namen, keine anderen Dateien im Ordner. Weichen PDF und PPTX ab, gilt das PDF.</div>`;
+}
+
+/* ---------- Dateiübersicht mit Suche ---------- */
+async function seiteDateien(q) {
+  if (!DAT) {
+    try { DAT = await fetch(`dateien.json?t=${Date.now()}`).then(r => r.json()); }
+    catch { document.getElementById('app').innerHTML = '<p>dateien.json konnte nicht geladen werden.</p>'; return; }
+  }
+  const typen = [...new Set(DAT.dateien.map(d => d.typ))].sort();
+  document.getElementById('app').innerHTML = `
+  <a class="zurueck" href="#/">← Übersicht</a>
+  <h1>Dateiübersicht</h1>
+  <p class="meta">${DAT.dateien.length} Dateien aus dem Firmenordner, dem Kursordner und dem Datenraum · Stand ${esc(DAT.stand)}. Suche nach Nummer, Name, Datum, Ordner oder Inhalt des Titels.</p>
+  <div class="suche">
+    <input id="such" type="search" placeholder="z. B. Mietvertrag, 03.11, Übergabe, 2022, Klimalogger …" value="${esc(q)}" autofocus>
+    <select id="typ"><option value="">alle Typen</option>${typen.map(t => `<option>${esc(t)}</option>`).join('')}</select>
+    <label><input type="checkbox" id="nurpl"> nur Prüfung</label>
+    <label><input type="checkbox" id="nursite"> nur auf der Website</label>
+  </div>
+  <div class="filter">${[1, 2, 3, 4, 5].map(n => `<button data-teil="${n}">Teil ${n}${P ? ' · ' + esc((person(P.teile[n - 1].person) || {}).name?.split(' ')[0] || '') : ''}</button>`).join('')}<button data-teil="">alle</button></div>
+  <p id="treffer" class="meta"></p>
+  <div class="karte scroll"><table class="dateien"><thead><tr><th>Nr.</th><th>Datum</th><th>Titel / Datei</th><th>Ordner</th><th>Typ</th><th>Prüfung</th><th>Öffnen</th></tr></thead><tbody id="liste"></tbody></table></div>
+  <div class="hinweis"><b>Öffnen:</b> Dateien mit Link liegen auf der Website (PDF öffnet im Browser, Excel/Word wird heruntergeladen). Ohne Link: im Teams-Ordner unter dem angegebenen Pfad. <span class="fehlt">Rot</span> = Unterlage der Prüfung, die im Firmenordner fehlt – aus dem Teams-Datenraum holen.</div>`;
+  let teil = '';
+  const norm = x => String(x || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ß/g, 'ss');
+  const zeichnen = () => {
+    const w = norm(document.getElementById('such').value).split(/\s+/).filter(Boolean);
+    const ty = document.getElementById('typ').value, pl = document.getElementById('nurpl').checked, si = document.getElementById('nursite').checked;
+    const r = DAT.dateien.filter(d => {
+      if (ty && d.typ !== ty) return false;
+      if (pl && !d.pl.length) return false;
+      if (si && !d.s) return false;
+      if (teil && !d.pl.includes(+teil)) return false;
+      const hay = norm([d.nr, d.d, d.t, d.n, d.o, d.typ].join(' ')).replace(/_/g, ' ');
+      return w.every(x => hay.includes(x.replace(/_/g, ' ')));
+    }).sort((a, b) => (b.pl.length > 0) - (a.pl.length > 0) || (!!b.fehlt) - (!!a.fehlt));
+    document.getElementById('treffer').textContent = `${r.length} Treffer`;
+    document.getElementById('liste').innerHTML = r.slice(0, 400).map(d => `<tr class="${d.fehlt ? 'fehltz' : ''}">
+      <td class="mono">${esc(d.nr)}</td><td class="mono">${esc(d.d)}</td>
+      <td><b>${esc(d.t)}</b>${d.n ? `<br><small>${esc(d.n)}</small>` : ''}</td>
+      <td><small>${esc(d.o)}</small></td><td>${esc(d.typ)}</td>
+      <td>${d.pl.length ? d.pl.map(n => `<span class="chip pruefen">T${n}</span>`).join(' ') : ''}</td>
+      <td>${d.s ? `<a class="knopf" href="${encodeURI(d.s)}" target="_blank" rel="noopener">öffnen</a>` : d.fehlt ? '<span class="fehlt">fehlt</span>' : '<small>Teams</small>'}</td></tr>`).join('');
+  };
+  ['such', 'typ', 'nurpl', 'nursite'].forEach(id => document.getElementById(id).addEventListener('input', zeichnen));
+  document.querySelectorAll('.filter button').forEach(b => b.addEventListener('click', () => {
+    teil = b.dataset.teil; document.querySelectorAll('.filter button').forEach(x => x.classList.toggle('aktiv', x === b)); zeichnen();
+  }));
+  zeichnen();
+}

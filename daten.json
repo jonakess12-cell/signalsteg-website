@@ -1,6 +1,6 @@
 {
- "stand": "22.11.2026",
- "naechsteSitzung": "Mittwoch, 2.12.2026",
+ "stand": "02.12.2026",
+ "naechsteSitzung": "Abgabe Prüfung 17.12., Vortrag 18.12.2026",
  "firma": {
   "name": "Signalsteg Messtechnik GmbH",
   "kurz": "Wir entwickeln und vertreiben Messaufbauten für Gebäudebetrieb und technische Dienstleistungen. Im Haus am Bogenfeld zeigen wir Messmethoden, vergleichen Geräte und bereiten Kundenversuche vor.",
@@ -194,6 +194,11 @@
     "quellen": [
      "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    ],
+    "pruefen": [
+     "Jede Zahl und jedes Datum im Entwurf im Firmenbriefing bzw. Mietvertrag (Prüf-Dateien) nachschlagen – z. B. Fläche 659,28 m², Mietbeginn, Miete § 4.",
+     "Stand prüfen: Der Entwurf ist vom 22.11. – die Prüfungsleistung vom 02.12. muss ergänzt werden.",
+     "Passt alles: freigeben, sonst auf GitHub korrigieren."
     ]
    },
    {
@@ -206,6 +211,11 @@
     "quellen": [
      "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    ],
+    "pruefen": [
+     "Jede Zahl und jedes Datum im Entwurf im Firmenbriefing bzw. Mietvertrag (Prüf-Dateien) nachschlagen – z. B. Fläche 659,28 m², Mietbeginn, Miete § 4.",
+     "Stand prüfen: Der Entwurf ist vom 22.11. – die Prüfungsleistung vom 02.12. muss ergänzt werden.",
+     "Passt alles: freigeben, sonst auf GitHub korrigieren."
     ]
    },
    {
@@ -218,6 +228,11 @@
     "quellen": [
      "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    ],
+    "pruefen": [
+     "Jede Zeile der Tabelle „Ergebnisse“: Quelle öffnen, Wert vergleichen, in „geprüft von“ deinen Namen eintragen.",
+     "„Stand“ auf 02.12. bringen: Prüfungsleistung, Abgabe 17.12., Vortrag 18.12. eintragen.",
+     "Entscheidungen der Gruppe nachtragen (z. B. Entscheidung Teil 5)."
     ]
    },
    {
@@ -258,6 +273,27 @@
    "geheim": "Hat die Indexerhöhungen nie nachgerechnet und nie eine Begründung angefordert; in seiner Ablage gibt es keine Indexmitteilung. Findet Volker Sachs das, fällt es auf ihn zurück.",
    "aufgaben": [
     {
+     "id": "pl-teil5",
+     "titel": "PRÜFUNG Teil 5: Empfehlung",
+     "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
+     "status": "offen",
+     "pruefen": [
+      "Vertrag § 3: Wie lange läuft die Option (Jahre)?",
+      "Rent Roll 11.12.03.039: Zeile Signalsteg / MEH-0032 suchen, Monatsmiete netto ablesen.",
+      "Bindung selbst rechnen: Monatsmiete × 12 × Optionsjahre. Dasselbe mit der Miete aus § 4. Differenz bilden.",
+      "Mail Nr. 6 lesen: Was nimmt die Verwaltung an, bis wann will sie eine Antwort?",
+      "Entscheidung A/B in der Gruppe mit allen fünf Ergebnissen begründen (Frist aus Teil 4, offene Forderung aus Teil 2).",
+      "Ort im 3D-Modell oder Geschossplan auf der Folie zeigen (1. OG, Büro West, Räume 1073–1082).",
+      "Für die Folie: Dokumentnummer + Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+     ],
+     "quellen": [
+      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt",
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“. Aus dem Teams-Datenraum holen: 11.12.03.039."
+    },
+    {
      "id": "marco-agent",
      "titel": "KI-Agent Marco einrichten",
      "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
@@ -266,6 +302,12 @@
      "quellen": [
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_Personenbriefing_Marco_Schaper.pdf"
+     ],
+     "pruefen": [
+      "Personenbriefing Marco Schaper öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
+      "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
+      "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
+      "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
      ]
     },
     {
@@ -402,6 +444,28 @@
    "geheim": "Die „37 Meldungen“ in ihrer Beschwerde von 2020 hat sie nicht aus dem Ticketsystem gezählt, sondern Anrufe und Zurufe mitgezählt. Im Ticketjournal stehen deutlich weniger – Ute wird das finden.",
    "aufgaben": [
     {
+     "id": "pl-teil2",
+     "titel": "PRÜFUNG Teil 2: Mehrzahlung 2021 und 2022",
+     "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
+     "status": "offen",
+     "pruefen": [
+      "Vertrag § 4: Monatsmiete netto notieren (genau die Zahl im Vertrag, nicht nachgerechnet).",
+      "Excel 03.11.04.006 öffnen, Blattnamen prüfen (muss 2021 sein), Spalte „Miete netto“ – Monatswerte ansehen, Jahressumme bilden.",
+      "Gleiches für 03.11.04.025 (Blatt 2022).",
+      "Mehrzahlung selbst rechnen: (Summe 2021 − 12 × § 4) + (Summe 2022 − 12 × § 4).",
+      "Prozent selbst rechnen: (Monatsmiete 2022 ÷ Miete § 4 − 1) × 100.",
+      "§ 5 lesen: Was muss vorliegen, damit erhöht werden darf? In allen drei Unterlagen nach einem Grund suchen (Indexmitteilung, Vermerk). Findet sich keiner: „nicht belegt“ + Suchorte nennen.",
+      "Für die Folie: Dokumentnummer + Tabellenblatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+     ],
+     "quellen": [
+      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+      "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“."
+    },
+    {
      "id": "petra-agent",
      "titel": "KI-Agent Petra einrichten",
      "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
@@ -410,6 +474,12 @@
      "quellen": [
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_Personenbriefing_Petra_Sander.pdf"
+     ],
+     "pruefen": [
+      "Personenbriefing Petra Sander öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
+      "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
+      "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
+      "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
      ]
     },
     {
@@ -524,6 +594,27 @@
    "geheim": "Hat 2019 beim früheren Arbeitgeber gemeldet, dass ein Kalibriernachweis nachträglich geändert wurde, und danach die Abteilung gewechselt. Seitdem unterschreibt sie nichts, was sie nicht selbst prüfen konnte.",
    "aufgaben": [
     {
+     "id": "pl-teil4",
+     "titel": "PRÜFUNG Teil 4: Frist der Option",
+     "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
+     "status": "offen",
+     "pruefen": [
+      "Vertrag 03.04.018 § 3 öffnen: Mietbeginn, feste Laufzeit (10 Jahre) und Regel zur Option (Dauer, Form, Zugang beim Vermieter) notieren.",
+      "Übergabeprotokoll 03.13.02.025 Seite 1 öffnen. Es ist ein Scan ohne Text – Datum selbst ablesen. Liest die KI es nicht, Seite als Bild (Bildschirmfoto) hochladen.",
+      "Firmenbriefing Abschnitt 15 Chronik: Welches Datum steht dort für Mietbeginn/Einzug?",
+      "Frist selbst rechnen: letzter Tag des 10. Jahres ab Vertragsbeginn = Ende der festen Zeit; Frist = gleicher Kalendertag ein Jahr früher. Im Kalender nachzählen.",
+      "Dieselbe Rechnung mit dem Datum aus dem Briefing; Unterschied in Tagen zählen.",
+      "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
+      "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
+     ],
+     "quellen": [
+      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "braucht": "Übergabeprotokoll 03.13.02.025 (Scan) aus dem Teams-Datenraum hochladen und Bescheid geben – dann macht Claude den Entwurf mit Rechenweg und Fundstellen."
+    },
+    {
      "id": "ute-agent",
      "titel": "KI-Agent Ute einrichten",
      "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
@@ -532,6 +623,12 @@
      "quellen": [
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_Personenbriefing_Ute_Gerstner.pdf"
+     ],
+     "pruefen": [
+      "Personenbriefing Ute Gerstner öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
+      "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
+      "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
+      "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
      ]
     },
     {
@@ -562,9 +659,17 @@
     {
      "id": "ute-protokoll",
      "titel": "Lernprotokoll protokoll_Person3 führen",
-     "info": "Eintrag 1: was ich übernehme, was ich bis wann liefere, eine offene Frage",
-     "status": "offen",
-     "braucht": "Ein paar Stichworte, was du mit der KI gemacht hast – Claude füllt die Vorlage, du ergänzt nur deine Einschätzung."
+     "info": "Lernprotokoll nach Vorlage 05_Vorlagen/protokoll – Einträge ab 02.12.2026, Prüfung Teil 4",
+     "status": "pruefen",
+     "entwurf": "protokoll_ute.md",
+     "quellen": [
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "pruefen": [
+      "Jeden Eintrag lesen: Stimmt, was dort über deinen Auftrag an die KI steht?",
+      "Felder „Behalten“, „Was lief gut/schlecht“, „Nächstes Mal anders“ selbst ausfüllen – das ist deine Einschätzung, nicht die der KI.",
+      "Als protokoll_Person3.docx in die Projektmappe der Gruppe übernehmen."
+     ]
     },
     {
      "id": "ute-website",
@@ -677,6 +782,27 @@
    "geheim": "Weiß als Einziger, dass die Unterverteilung „Technischer Vertrieb“ zu Bauteilbogen gehört, und schuldet Berit Fuchs einen Gefallen. Ohne Dienstleistungskunden bis Jahresende geht seine Stelle zurück in den Geräteverkauf.",
    "aufgaben": [
     {
+     "id": "pl-teil3",
+     "titel": "PRÜFUNG Teil 3: Miete gegen Chronik",
+     "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
+     "status": "offen",
+     "pruefen": [
+      "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
+      "Excel 03.11.06.008: Blatt 2025, Summenzeile „Miete netto“ ablesen.",
+      "Differenz in € und in % selbst rechnen: (2025 ÷ 2022 − 1) × 100.",
+      "Firmenbriefing Abschnitt 15 lesen: Welche Erhöhungen nennt die Chronik (Prozent, Jahre)? Daraus die Jahresmiete 2025 selbst nachrechnen.",
+      "Befund in einem Satz: Passt die Darstellung in der Chronik zu den belegten Zahlen?",
+      "Für die Folie: Dokumentnummer + Blatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+     ],
+     "quellen": [
+      "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+      "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+      "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“."
+    },
+    {
      "id": "konrad-agent",
      "titel": "KI-Agent Konrad einrichten",
      "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
@@ -685,6 +811,12 @@
      "quellen": [
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_Personenbriefing_Konrad_Elster.pdf"
+     ],
+     "pruefen": [
+      "Personenbriefing Konrad Elster öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
+      "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
+      "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
+      "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
      ]
     },
     {
@@ -810,6 +942,26 @@
    "geheim": "Am 06.07.2025 fiel die Kondensatpumpe des Kühlgeräts im Serverraum aus; er hat sie am 09.07. selbst repariert und nicht gemeldet. Der Schreibtisch-Logger war seit März 2025 nicht mehr kalibriert.",
    "aufgaben": [
     {
+     "id": "pl-teil1",
+     "titel": "PRÜFUNG Teil 1: Index und Schwelle",
+     "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
+     "status": "offen",
+     "pruefen": [
+      "Vertrag 03.04.018 § 5 öffnen: Welcher Index, welches Basisjahr, ab wie viel Prozent darf angepasst werden, und muss die Erhöhung mitgeteilt werden (an wen, wie)? Satz notieren.",
+      "Indexberechnung 07.24.02.016 öffnen: Januarwert 2020 ablesen = Stand bei Beginn.",
+      "Schwelle selbst rechnen: Januarwert 2020 × 1,10. Mit der KI-Zahl vergleichen.",
+      "Januarwerte 2021, 2022, 2023 aus den beiden Indexbriefen ablesen. Abstand selbst rechnen: (Jahreswert ÷ Januar 2020 − 1) × 100.",
+      "Erstes Jahr bestimmen, in dem der Abstand über 10 % liegt (nicht genau 10 %).",
+      "Adressfeld beider Indexbriefe ansehen: Steht dort Signalsteg oder jemand anderes (z. B. eine andere Firma)? Mit der Zusage in § 5 vergleichen.",
+      "Für die Folie: an jede Zahl Dokumentnummer + Seite schreiben; eine Stelle als Vergleich KI ↔ Unterlage festhalten."
+     ],
+     "quellen": [
+      "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_00_Pruefungsleistung_Signalsteg.pdf"
+     ],
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“. Aus dem Teams-Datenraum holen: 07.24.02.016, 07.24.03.006."
+    },
+    {
      "id": "ismail-agent",
      "titel": "KI-Agent Ismail einrichten",
      "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
@@ -818,6 +970,12 @@
      "quellen": [
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_Personenbriefing_Ismail_Herbst.pdf"
+     ],
+     "pruefen": [
+      "Personenbriefing Ismail Herbst öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
+      "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
+      "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
+      "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
      ]
     },
     {

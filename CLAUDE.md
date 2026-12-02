@@ -24,7 +24,11 @@ Stand: 02.12.2026
 - `index.html`, `app.js`, `style.css` – Seite (Hash-Routing: `#/`, `#/person/<id>`, `#/entwurf/<datei>`, `#/anleitung`)
 - `daten.json` – Firma, Partner, Personen, Aufgaben (Felder: id, titel, info, entwurf, quellen[], status, ruht, braucht, wer), Kontakte
 - `entwurf_<name>.md` – Entwürfe der KI-Agenten (Markdown, eigener Mini-Renderer in app.js: Tabellen, Listen, Checklisten, Zitate, Code, Bilder)
-- `q_*` – Original-Unterlagen als Prüf-Dateien (52 Stück) · `bild_*.png` – Diagramme
+- `pruefung.json` – Prüfungsleistung (Teile, Unterlagen, Prüfschritte, KI-Tabelle) → Seite `#/pruefung`
+- `dateien.json` – Dateiübersicht (Firmenordner, 00_Kurs, fehlende Datenraum-Unterlagen) → Seite `#/dateien` mit Suche; erzeugt per Skript aus den ZIPs
+- Aufgaben in `daten.json` haben optional `pruefen[]` (Prüfschritte, auf der Karte aufklappbar)
+- `entwurf_protokoll_ute.md` – Lernprotokoll Ute (Menü „Ute-Protokoll“)
+- `q_*` – Original-Unterlagen als Prüf-Dateien (54 Stück) · `bild_*.png` – Diagramme
 - Freigabe: Knopf öffnet GitHub „new file“ mit `freigabe_<id>.json` vorausgefüllt → Commit. Website liest Freigaben über die öffentliche GitHub-API (Root-Listing). `status.json` nur für Sonderfälle.
 - Freigeben können nur Collaborators des Repos. Ansehen kann jeder mit Link.
 - Claude hat seit 02.12.2026 Schreibzugriff (GitHub-Connector) und lädt Änderungen selbst hoch.
@@ -33,7 +37,9 @@ Stand: 02.12.2026
 - Freigegeben: g-antritt (Antrittsvorstellung 19.11.), ute-agent (22.11.).
 - Zur Prüfung bereit: Startfrage je Person, KI-Agent-Anweisung je Person, START, Projektanweisung, Gruppengedächtnis, alle 15 Aufgabenblätter als Entwurf.
 - Offen: Skript „Arbeitsplatz mit KI“, Lernprotokolle, Übungen Zählerfehler/Akte Abfluss (Material in 00_Kurs fehlt noch).
-- Ab 02.12.: Gruppe bekommt **fünf neue Aufgaben, je Person eine** – Unterlagen folgen.
+- **Ab 02.12.: Prüfungsleistung** „Mieterhöhungen prüfen und Option beantworten“ (Auftrag `q_00_Pruefungsleistung_Signalsteg.pdf`, Daten in `pruefung.json`). Abgabe 17.12.2026 18:00 (PL_05_Signalsteg.pdf, max. 12 Folien), Vortrag 18.12. Teile: 1 Ismail Index/Schwelle, 2 Petra Mehrzahlung 2021/22, 3 Konrad Miete gegen Chronik, **4 Ute Frist der Option**, 5 Marco Empfehlung A/B.
+- **Claude bearbeitet nur Utes Aufgaben** (Teil 4 erst auf Zuruf). Die anderen Teile bearbeiten die Personen selbst; die Website zeigt dafür nur Fragen, Unterlagen und Prüfschritte.
+- Im Firmenordner fehlen 4 Prüfungs-Unterlagen (nur im Teams-Datenraum): 07.24.02.016, 07.24.03.006 (Teil 1), 03.13.02.025 Übergabeprotokoll-Scan (Teil 4), 11.12.03.039 Rent Roll (Teil 5).
 
 ## Wichtige Ergebnisse (geprüft durch Claude, Freigabe durch Team ausstehend)
 - Zahlungen Büro West 2020–2025: 855.728,22 € gesamt, davon 135.233,82 € USt; Dez. 2025: 19,77 €/m² und Monat. USt passt jeden Monat (Jul–Dez 2020 16 %).
