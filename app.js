@@ -390,6 +390,9 @@ function seitePruefung(nr) {
   <a class="zurueck" href="#/">← Übersicht</a>
   <div class="kopf"><div><h1>${esc(P.titel)}</h1><p class="meta">Ausgabe 02.12.2026 · Abgabe 17.12.2026, 18:00 Uhr · Vortrag 18.12.2026 · <a href="${encodeURI(P.auftrag)}" target="_blank" rel="noopener">Auftrag als PDF</a></p></div>
     <div class="pzahl klein"><b>${Math.max(0, tageBis(P.abgabe))}</b><span>Tage bis zur Abgabe</span></div></div>
+  ${(P.einstieg || []).length ? `<details class="karte einstieg" open><summary><b>Worum es geht – einfach erklärt</b> (zum Zuklappen)</summary>
+    ${P.einstieg.map(e => `<h3>${esc(e.h)}</h3>${(e.p || []).map(x => `<p>${esc(x)}</p>`).join('')}${e.li ? `<ul class="knapp">${e.li.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`).join('')}
+  </details>` : ''}
   <div class="hinweis"><b>Die Frage:</b> ${esc(P.frage)}<br><small>${esc(P.anlass)}</small></div>
   <div class="hinweis warn"><b>So geht jede Person vor:</b>
     <div class="ablauf drei">
@@ -473,7 +476,7 @@ function seiteLoesung(nr) {
       <div class="kinhalt">
         <div class="kaussage">${esc(s.aussage)}: <b>${esc(s.wert)}</b></div>
         <div class="kquelle">${s.quelle
-          ? `<a class="knopf voll" href="${encodeURI(s.quelle)}#page=${s.seite || 1}" target="_blank" rel="noopener">Quelle öffnen: ${esc(s.stelle)}</a>`
+          ? `<a class="knopf voll" href="${encodeURI(s.quelle)}#page=${s.seite || 1}" target="_blank" rel="noopener">Quelle öffnen (markiert): ${esc(s.stelle)}</a>${s.original ? ` <a class="knopf" href="${encodeURI(s.original)}#page=${s.seite || 1}" target="_blank" rel="noopener">Original ohne Markierung</a>` : ''}`
           : `<span class="chip">${esc(s.stelle)}</span>`}</div>
         <div class="kpruef"><b>So prüfst du:</b> ${esc(s.pruefen)}</div>
       </div></div>`).join('');

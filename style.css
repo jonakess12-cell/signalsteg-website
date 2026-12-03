@@ -216,3 +216,5 @@ tr.fehltz { background: #fdecea; }
 .kaussage { font-size: 1.02rem; margin-bottom: .45rem; }
 .kquelle { margin-bottom: .45rem; }
 .kpruef { font-size: .9rem; background: var(--ruhend-bg); padding: .5rem .65rem; border-radius: 6px; }
+
+.einstieg { margin: 1rem 0; } .einstieg summary { cursor: pointer; font-size: 1.05rem; } .einstieg h3 { margin: 1rem 0 .3rem; } .einstieg p { margin: .3rem 0; }

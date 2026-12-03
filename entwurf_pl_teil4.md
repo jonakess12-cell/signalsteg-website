@@ -1,102 +1,118 @@
-# Prüfungsleistung Teil 4: Frist der Option
+# Prüfungsleistung Teil 4: Bis wann muss Signalsteg sich entscheiden?
 
-**Entwurf von Claude · Status: zu prüfen durch Ute Gerstner (Person 3, Qualitätskoordination)** · Stand 03.12.2026
+**Entwurf von Claude · Status: zu prüfen durch Ute Gerstner** · Stand 03.12.2026
 
-**Schnell prüfen:** [Lösung mit Quellen Schritt für Schritt abhaken](#/loesung/4) · **Fertige Folien:** [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx) ([als PDF](PL_05_Signalsteg_Teil4_Ute.pdf))
+**Schnell prüfen:** [Lösung Schritt für Schritt mit markierten Quellen abhaken](#/loesung/4) · **Fertige Folien:** [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx) ([als PDF ansehen](PL_05_Signalsteg_Teil4_Ute.pdf))
 
-## Aufgabenstellung kurz
-Raumlot hat am 03.11.2026 angenommen, dass Signalsteg die Verlängerungsoption nutzt. Teil 4 klärt, bis wann Signalsteg sich überhaupt entscheiden muss.
-1. Bis zu welchem Tag muss die Optionserklärung spätestens beim Vermieter zugehen?
-2. Nennt das Firmenbriefing den Mietbeginn so wie Vertrag und Übergabeprotokoll? Um wie viele Tage verschöbe sich die Frist mit dem Datum aus dem Briefing?
+## 1. Worum es geht (die Geschichte dahinter)
+Signalsteg mietet ein Büro im Haus am Bogenfeld. Das Haus gehört der Firma Kantbogen, die Verwaltung macht Raumlot.
 
-**Vorgabe:** Ab dem Beginn im Vertrag zählen. Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, die Frist am gleichen Kalendertag ein Jahr früher.
-**Unterlagen:** Mietvertrag 03.04.018 § 3 · Übergabeprotokoll 03.13.02.025 S. 1 · Firmenbriefing Abschnitt 15
-**Pflicht auf der Folie:** Zahl mit Rechenweg, Befund in einem Satz, Dokumentnummer und Seite an jeder Zahl, eine Vergleichsstelle KI ↔ Unterlage · ca. 4 Minuten Vortrag am 18.12.
+Im Mietvertrag steht: Die Miete läuft **10 Jahre fest**. Danach darf Signalsteg **einmal um 5 Jahre verlängern**. Wer verlängern will, muss das dem Vermieter **spätestens 12 Monate vor Vertragsende schriftlich** sagen. Wer zu spät kommt, verliert dieses Recht.
 
-## Ergebnis auf einen Blick
-> **Die Optionserklärung muss spätestens am 31.12.2028 bei der Vermieterin zugehen.**
-> Das Firmenbriefing nennt in der Chronik (Abschnitt 15) den 06.01.2020 statt des 01.01.2020 aus Vertrag und Übergabeprotokoll. Mit diesem Datum würde sich die Frist um **5 Tage** auf den 05.01.2029 verschieben.
+Am 03.11.2026 schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Signalsteg will aber nicht vorschnell zusagen, weil gerade unklar ist, ob die Mieterhöhungen der letzten Jahre erlaubt waren. Deshalb soll Teil 4 klären: **Bis wann müssen wir uns überhaupt entscheiden?**
 
-**Befund in einem Satz:** Vertrag (§ 3) und Übergabeprotokoll nennen übereinstimmend den 01.01.2020 als Mietbeginn, die Chronik im Firmenbriefing weicht mit dem 06.01.2020 ab. Wer sich auf die Chronik verlässt, hält die Frist bis zum 05.01.2029 für offen, obwohl sie laut Vertrag schon am 31.12.2028 endet.
+## 2. Meine Aufgabe (Ute, Qualitätskoordination)
+Ute prüft bei Signalsteg Fristen und ob Dokumente stimmen. Deshalb hat sie diesen Teil:
+1. **Bis zu welchem Tag muss die Erklärung zur Verlängerung spätestens beim Vermieter sein?**
+2. **Steht im Firmenbriefing derselbe Mietbeginn wie in Vertrag und Übergabeprotokoll?** Und wenn nicht: Um wie viele Tage würde sich die Frist verschieben?
 
-## Was die Unterlagen sagen
-| Angabe | Wert | Fundstelle |
+Der Auftrag gibt die Rechenregel vor: Ab dem Beginn im Vertrag zählen. Die feste Zeit endet am letzten Tag des zehnten Jahres. Die Frist endet am gleichen Kalendertag ein Jahr früher.
+
+## 3. Woher die Informationen kommen
+| Was | Wo es steht | Was dort steht |
 |---|---|---|
-| Mietbeginn laut Vertrag | 01.01.2020, „dem Tag der Übergabe“ | [03.04.018 Mietvertrag, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
-| Feste Laufzeit | zehn Jahre | [03.04.018, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
-| Option | einmal um fünf Jahre, schriftlich, spätestens zwölf Monate vor Ablauf, maßgeblich ist der Zugang beim Vermieter | [03.04.018, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
-| Übergabe laut Protokoll | 01.01.2020, „Anlass war die Übergabe zum Mietbeginn“ | [03.13.02.025 Übergabeprotokoll, Seite 1](q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf#page=1) |
-| Mietbeginn laut Briefing, Chronik | 06.01.2020, „Signalsteg bezieht die Mietfläche. Übergabe … durch Torwinkel“ | [Firmenbriefing, Abschnitt 15, Seite 9](q_Firmenbriefing_Signalsteg_Messtechnik.pdf#page=9) |
-| Zum Vergleich: Briefing, Abschnitt 16 | 01.01.2020, Tag der Übergabe | [Firmenbriefing, Abschnitt 16, Seite 9](q_Firmenbriefing_Signalsteg_Messtechnik.pdf#page=9) |
+| **Die 10 Jahre, die Option und die 12-Monats-Frist** | [Mietvertrag 03.04.018, § 3, Seite 1 (markiert)](m_Teil4_Mietvertrag_03.04.018.pdf#page=1) | „beginnt am 01.01.2020, dem Tag der Übergabe, und läuft fest über zehn Jahre“, „einmal um fünf Jahre zu verlängern“, „spätestens zwölf Monate vor Ablauf schriftlich“, „Zugang der Optionserklärung beim Vermieter“ |
+| **Datum der Übergabe** | [Übergabeprotokoll 03.13.02.025, Seite 1 (markiert)](m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf#page=1) | „Stuttgart, 01.01.2020“ und „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“ |
+| **Datum im Firmenbriefing** | [Firmenbriefing, Abschnitt 15, Seite 9 (markiert)](m_Teil4_Firmenbriefing_S9.pdf#page=9) | „06.01.2020 Signalsteg bezieht die Mietfläche. Übergabe der Fläche, Schlüssel und Einweisung durch Torwinkel.“ |
+| Gegenprobe im Briefing | [Firmenbriefing, Abschnitt 16, Seite 9 (markiert)](m_Teil4_Firmenbriefing_S9.pdf#page=9) | „Mietbeginn 01.01.2020, Tag der Übergabe“ |
 
-## Rechenweg
-Vorgabe aus dem Auftrag: Zählen ab dem Beginn im Vertrag. Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, und die Frist endet am gleichen Kalendertag ein Jahr früher.
+Kurz gesagt: **Die 10 Jahre stehen im Mietvertrag in § 3.** Der Auftrag wiederholt die Rechenregel noch einmal, aber die Quelle für die Folie ist der Vertrag. In den markierten Dateien ist jede Stelle gelb hervorgehoben. Die Originale ohne Markierung liegen in der Dateiübersicht.
 
-**Mit dem Vertrag (01.01.2020):**
-1. Das 1. Jahr läuft vom 01.01.2020 bis 31.12.2020. Das 10. Jahr läuft vom 01.01.2029 bis 31.12.2029.
-2. Ende der festen Zeit: **31.12.2029**
-3. Frist = gleicher Kalendertag ein Jahr früher: **31.12.2028**
+## 4. Was ich herausgefunden habe
+> **Die Erklärung zur Verlängerung muss spätestens am 31.12.2028 beim Vermieter sein.**
 
-**Mit dem Briefing (06.01.2020):**
-1. Das 1. Jahr läuft vom 06.01.2020 bis 05.01.2021. Das 10. Jahr läuft vom 06.01.2029 bis 05.01.2030.
-2. Ende der festen Zeit: 05.01.2030
-3. Frist: **05.01.2029**
+So kommt man darauf:
+1. Die Miete beginnt am **01.01.2020**.
+2. 10 Jahre fest: Das 1. Jahr geht vom 01.01.2020 bis 31.12.2020, das 10. Jahr vom 01.01.2029 bis 31.12.2029. Der Vertrag endet also am **31.12.2029**.
+3. Die Frist liegt ein Jahr früher: **31.12.2028**.
 
-**Verschiebung:** vom 31.12.2028 auf den 05.01.2029, also 1., 2., 3., 4. und 5. Januar = **5 Tage**
+**Der Stolperstein:** Im Firmenbriefing steht in der Chronik der **06.01.2020** statt des 01.01.2020. Wer damit rechnet, kommt auf ein Vertragsende am 05.01.2030 und eine Frist am **05.01.2029**, also **5 Tage später**. Wer sich auf das Briefing verlässt, würde die Frist verpassen und die Option verlieren.
 
-Zur Einordnung für Teil 5 (Marco): Am 03.12.2026 sind es noch 759 Tage bis zum Fristende. Der Vertrag verlangt jetzt also keine Zusage.
+Noch verwirrender: Auf derselben Seite (Abschnitt 16) nennt das Briefing wieder den 01.01.2020. Das Briefing widerspricht sich also selbst.
 
-## Vergleichsstelle KI ↔ Unterlage (für die Folie)
-| Antwort der KI | Stelle in der Unterlage | Urteil |
-|---|---|---|
-| „Das Firmenbriefing nennt in der Chronik den 06.01.2020 als Tag, an dem Signalsteg die Fläche bezieht und übergeben bekommt.“ | Firmenbriefing, Abschnitt 15, Seite 9, vorletzter Eintrag der Chronik: „06.01.2020 Signalsteg bezieht die Mietfläche …“ | _Ute trägt ein: stimmt / widerspricht / nicht belegt_ |
+**Befund in einem Satz:** Vertrag und Übergabeprotokoll nennen den 01.01.2020, die Chronik im Firmenbriefing weicht mit dem 06.01.2020 um 5 Tage ab.
 
-Warum diese Stelle gut passt: Das Briefing enthält **zwei** Daten. Abschnitt 16 nennt den 01.01.2020, Abschnitt 15 den 06.01.2020. Eine KI, die nur Abschnitt 16 liest, würde sagen „Briefing stimmt mit Vertrag überein“. Das ist falsch, weil die Chronik abweicht. Genau diese Stelle muss man im Original nachsehen.
+**Was das für die Gruppe heißt:** Bis zur Frist sind es noch gut 2 Jahre (759 Tage ab dem 03.12.2026). Signalsteg muss Raumlot also **jetzt noch nicht** zusagen. Das ist wichtig für Marcos Teil 5.
 
-## Auffälligkeiten (Qualitätskoordination, nicht Teil der Rechnung)
-- Laut Chronik übergab **Torwinkel**, laut Protokoll **Jonas Heller (Raumlot)**. Auch die Person passt nicht zusammen.
-- Im Protokoll sind die **Zählerstände** für Strom, Wärme und Wasser **leer**, obwohl dort steht, dass sie bei der Übergabe eingetragen werden.
-- Vertrag § 14 und Anlage 3 sprechen von einem Protokoll „mit Lichtbildern“. Im Scan sind keine Lichtbilder enthalten.
-- Der Scan hat 2 Seiten, beide sind mit „Seite 1 von 1“ beschriftet.
-- Der Vertrag (§ 3) legt das Beweisrisiko für den Zugang der Optionserklärung dem Mieter auf. Die Erklärung sollte deshalb per Einschreiben oder gegen Empfangsbestätigung zugehen.
+## 5. Was mir sonst aufgefallen ist (nicht nötig für die Folie)
+- Laut Chronik hat „Torwinkel“ übergeben, laut Protokoll Jonas Heller von Raumlot.
+- Im Übergabeprotokoll sind die Zählerstände leer, obwohl sie eingetragen werden sollten.
+- Der Vertrag spricht von einem Protokoll „mit Lichtbildern“, im Scan sind keine.
+- Das Risiko, dass die Erklärung nicht ankommt, trägt Signalsteg (§ 3). Deshalb später per Einschreiben schicken.
 
-## Folien (fertig nach Kursvorlage: [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx), 2 Folien)
-Folie 1 enthält Frage, Ergebnis, Rechenweg und Quellen. Folie 2 enthält die Antwort der KI und die Prüfung. Zum Einfügen in die Gruppendatei: Folien kopieren und „Ursprüngliche Formatierung beibehalten“ wählen.
+## 6. Meine Folien (2 Stück)
+Die Folien sind fertig: [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx). Der ausführliche Sprechtext steht in PowerPoint unter jeder Folie in den **Notizen** und hier noch einmal.
 
-Inhalt Folie 1:
-**Titel:** Frist der Option: 31.12.2028
+Damit sind alle Vorgaben aus dem Auftrag erfüllt:
 
-| | Datum | Quelle |
-|---|---|---|
-| Mietbeginn Vertrag | 01.01.2020 | 03.04.018, § 3, S. 1 |
-| Übergabe Protokoll | 01.01.2020 | 03.13.02.025, S. 1 |
-| Chronik Briefing | 06.01.2020 | Firmenbriefing Abschn. 15, S. 9 |
-| Ende feste Zeit | 31.12.2029 | Rechnung nach § 3 |
-| **Frist Option** | **31.12.2028** | Rechnung nach § 3 |
-| Frist nach Briefing | 05.01.2029 (+5 Tage) | Rechnung |
+| Vorgabe | Wo erfüllt |
+|---|---|
+| Name am Teil | Folie 1 und 2 oben |
+| Zahl mit Rechenweg | Folie 1: 31.12.2028, Rechenweg unten |
+| Befund in einem Satz | Folie 1 unten |
+| Dokumentnummer und Seite an jeder Angabe | Folie 1, Spalte „Fundstelle“ |
+| Vergleich Antwort der KI, Stelle, Urteil | Folie 2 rechts |
+| Vorgehen erklären | Folie 2 links |
+| rund 4 Minuten | Folie 1 ca. 2,5 Min., Folie 2 ca. 1,5 Min. |
 
-Befund: Vertrag und Protokoll stimmen überein, die Chronik weicht um 5 Tage ab.
-Unten auf der Folie: Vergleichsstelle KI ↔ Unterlage (siehe oben).
+**Folie 1: „Teil 4: Bis wann muss Signalsteg sich entscheiden?“**
+Links stehen die drei Unterlagen mit ihrem Datum und der Fundstelle, das Datum aus dem Briefing ist rot. Rechts steht groß die Frist 31.12.2028 und darunter, dass sie mit dem Briefing-Datum 5 Tage später läge. Unten folgen Rechenweg und Befund.
 
-## Sprechtext (ca. 4 Minuten)
-1. „Ich bin Ute Gerstner, Qualitätskoordination. Meine Frage war: Bis wann muss Signalsteg die Option spätestens erklären, und stimmt das Datum im Firmenbriefing mit Vertrag und Protokoll überein?“
-2. „Im Mietvertrag, § 3 auf Seite 1, steht: Beginn 01.01.2020, zehn Jahre fest, Option einmal fünf Jahre, spätestens zwölf Monate vor Ablauf. Es zählt der Zugang beim Vermieter.“
-3. „Das Übergabeprotokoll 03.13.02.025 ist ein Scan ohne Textschicht. Auf Seite 1 steht ebenfalls der 01.01.2020, Anlass Übergabe zum Mietbeginn.“
-4. „Gerechnet nach der Vorgabe: Das zehnte Jahr endet am 31.12.2029, also endet die Frist am 31.12.2028.“
-5. „Die Chronik im Firmenbriefing, Abschnitt 15, nennt dagegen den 06.01.2020. Damit läge die Frist am 05.01.2029, also 5 Tage später. Wer sich auf die Chronik verlässt, würde die Frist verpassen.“
-6. „Geprüft habe ich so: [eigene Vergleichsstelle nennen]. Für Teil 5 heißt das: Der Vertrag verlangt heute noch keine Zusage, die Frist läuft noch gut zwei Jahre.“
+**Folie 2: „Teil 4: Vorgehen und Prüfung der KI“**
+Links stehen die 4 Schritte, wie Ute vorgegangen ist. Rechts steht der Vergleich zwischen Antwort der KI, Stelle in der Unterlage und Urteil, dazu der Hinweis auf die Falle in Abschnitt 16.
 
-## Mögliche Fragen am 18.12. (ohne KI beantworten können)
-- **Warum nicht der 06.01.?** Weil der Auftrag vorgibt, ab dem Beginn im Vertrag zu zählen, und das Protokoll den Vertrag bestätigt.
-- **Was heißt „Zugang“?** Die Erklärung muss beim Vermieter angekommen sein, das Absenden reicht nicht. Das Beweisrisiko trägt der Mieter (§ 3).
-- **Wer ist der Vermieter?** Kantbogen Bestand GmbH, vertreten durch Raumlot (Vertrag S. 1, Vertragsparteien).
-- **Wie lange verlängert die Option?** Einmal fünf Jahre, also bis 31.12.2034.
-- **Zeig die Zahl im Original:** Vertrag S. 1 § 3 öffnen, das Datum 01.01.2020 zeigen.
+**Zeile für die letzte Folie der Gruppe (KI-Tabelle):**
+| Wer | Werkzeug | Wofür | Wie geprüft |
+|---|---|---|---|
+| Ute Gerstner, Teil 4 | Claude, Projekt mit unseren Unterlagen | Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist berechnet | Jede Stelle im Original nachgelesen, Scan selbst gelesen, Frist im Kalender nachgezählt |
+
+## 7. Sprechtext (zum Anpassen in eigenen Worten)
+**Folie 1 (ca. 2,5 Minuten)**
+- „Ich bin Ute Gerstner, bei Signalsteg zuständig für die Qualitätskoordination. Zu meiner Stelle gehört es, Fristen und die Gültigkeit von Dokumenten zu prüfen. Deshalb habe ich Teil 4 übernommen: die Frist der Option.“
+- „Raumlot hat uns am 3. November geschrieben, dass sie davon ausgehen, dass wir verlängern. Bevor wir antworten, wollten wir wissen: Bis wann müssen wir uns überhaupt entscheiden? Denn wenn die Frist verpasst ist, ist die Option weg.“
+- „Im Mietvertrag, Dokument 03.04.018, Paragraf 3, steht: Die Miete beginnt am 1. Januar 2020, der Vertrag läuft zehn Jahre fest. Wir dürfen einmal um fünf Jahre verlängern. Die Erklärung muss spätestens zwölf Monate vor Ablauf beim Vermieter angekommen sein. Es zählt, wann sie ankommt, nicht wann wir sie abschicken.“
+- „Das Übergabeprotokoll, Dokument 03.13.02.025, ist ein eingescannter Brief vom Tag der Schlüsselübergabe. Dort steht ebenfalls der 1. Januar 2020. In unserem Firmenbriefing steht in der Chronik, Abschnitt 15 auf Seite 9, aber der 6. Januar 2020.“
+- „Gerechnet habe ich so, wie es der Auftrag vorgibt: Das zehnte Jahr endet am 31.12.2029. Die Frist endet ein Jahr früher, also am 31.12.2028.“
+- „Das ist unser Ergebnis: Die Erklärung muss spätestens am 31. Dezember 2028 beim Vermieter sein. Mit dem Datum aus dem Briefing käme man auf den 5. Januar 2029, also 5 Tage zu spät.“
+- „Unser Befund: Vertrag und Übergabeprotokoll stimmen überein, die Chronik im Firmenbriefing weicht um fünf Tage ab. Für die Gesamtfrage heißt das: Wir haben noch gut zwei Jahre Zeit und müssen Raumlot heute nicht zusagen.“
+
+**Folie 2 (ca. 1,5 Minuten)**
+- „So bin ich vorgegangen: Ich habe in unserem KI-Projekt mit dem Auftrag gearbeitet und die KI auf die drei Unterlagen für meinen Teil beschränkt. Ich habe nach dem Datum in jeder Unterlage, dem Rechenweg und zu jeder Angabe nach Dokumentnummer und Seite gefragt.“
+- „Dann habe ich jede Stelle selbst im Original geöffnet. Das Übergabeprotokoll ist ein Scan ohne Text, das Datum habe ich dort selbst abgelesen. Die Frist habe ich im Kalender nachgezählt.“
+- „Ein Beispiel für die Prüfung: Die KI hat geantwortet, die Chronik im Firmenbriefing nennt den 6. Januar 2020. Ich habe im Briefing, Abschnitt 15 auf Seite 9, nachgesehen. Das stimmt.“
+- „Interessant war: Auf derselben Seite, in Abschnitt 16, steht wieder der 1. Januar. Das Briefing widerspricht sich selbst. Wer nur dort liest, merkt die Abweichung nicht. Deshalb muss man ins Original schauen.“
+- „Damit gebe ich weiter an Marco, der aus allen fünf Teilen die Empfehlung ableitet.“
+
+## 8. Fragen, die am 18.12. kommen können (allein beantworten)
+- **Woher kommen die 10 Jahre?** Aus dem Mietvertrag, § 3, Seite 1: „läuft fest über zehn Jahre“.
+- **Warum zählst du nicht ab dem 6. Januar?** Der Auftrag sagt, ab dem Beginn im Vertrag zählen. Das Übergabeprotokoll bestätigt den 1. Januar.
+- **Was heißt „Zugang beim Vermieter“?** Die Erklärung muss dort angekommen sein. Abschicken reicht nicht. Das Risiko trägt der Mieter.
+- **Wer ist der Vermieter?** Kantbogen Bestand GmbH, vertreten durch Raumlot.
+- **Bis wann würde die Verlängerung gehen?** Fünf Jahre länger, also bis 31.12.2034.
+- **Zeig die Zahl im Original!** Mietvertrag öffnen, § 3 auf Seite 1, „beginnt am 01.01.2020“ zeigen.
+
+## 9. Deine nächsten Schritte
+1. **Prüfen (30 Min.):** [Lösungsseite](#/loesung/4) öffnen und alle 8 Punkte abhaken. Jede Quelle öffnet markiert auf der richtigen Seite.
+2. **Folien ansehen:** PPTX herunterladen und prüfen, ob du jede Zahl erklären kannst. Das Urteil „stimmt“ auf Folie 2 gilt erst, wenn du die Stelle selbst gesehen hast.
+3. **Sprechtext anpassen:** in PowerPoint unter den Folien in den Notizen, in deinen eigenen Worten.
+4. **Ute-Protokoll:** die kursiven Felder mit deiner eigenen Einschätzung ausfüllen.
+5. **Freigeben:** oben auf „Freigeben“ klicken.
+6. **An die Gruppe geben:** deine 2 Folien und deine Zeile für die KI-Tabelle an die Person, die die Gesamtdatei PL_05_Signalsteg baut.
+7. **Üben:** einmal laut mit Stoppuhr (Ziel 4 Minuten) und die Fragen aus Abschnitt 8 ohne Hilfe beantworten.
 
 ## Für die Prüfung (bitte abhaken)
-- [ ] Vertrag 03.04.018 (PDF, Seite 1) öffnen: § 3 sagt 01.01.2020, zehn Jahre, zwölf Monate, Zugang
-- [ ] Übergabeprotokoll 03.13.02.025 Seite 1 öffnen: Datum 01.01.2020, Übergabe zum Mietbeginn
-- [ ] Firmenbriefing Seite 9 öffnen: Abschnitt 15 nennt 06.01.2020, Abschnitt 16 nennt 01.01.2020
-- [ ] Rechnung im Kalender nachzählen: 31.12.2028 und 05.01.2029, Abstand 5 Tage
-- [ ] Urteil in der Vergleichsstelle selbst eintragen
-- [ ] Bildschirmfoto der drei Stellen für die Folie machen
+- [ ] Mietvertrag § 3 (Seite 1) geöffnet: 01.01.2020, zehn Jahre, fünf Jahre, zwölf Monate, Zugang
+- [ ] Übergabeprotokoll Seite 1 geöffnet: 01.01.2020, Übergabe zum Mietbeginn
+- [ ] Firmenbriefing Seite 9 geöffnet: Abschnitt 15 nennt 06.01.2020, Abschnitt 16 nennt 01.01.2020
+- [ ] Frist im Kalender nachgezählt: 31.12.2028 und 05.01.2029, Abstand 5 Tage
+- [ ] Folien und Sprechtext angesehen, Urteil auf Folie 2 bestätigt

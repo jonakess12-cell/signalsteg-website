@@ -223,42 +223,47 @@
      {
       "aussage": "Mietbeginn laut Vertrag",
       "wert": "01.01.2020, „dem Tag der Übergabe“",
-      "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
       "seite": 1,
       "stelle": "03.04.018, § 3, Seite 1",
-      "pruefen": "PDF öffnet auf Seite 1. Unter „§ 3 Mietzeit und Verlängerungsoption“ den ersten Satz lesen. Steht dort „beginnt am 01.01.2020, dem Tag der Übergabe“?"
+      "pruefen": "PDF öffnet auf Seite 1, die Stelle ist gelb markiert. Unter „§ 3 Mietzeit und Verlängerungsoption“ den ersten Satz lesen. Steht dort „beginnt am 01.01.2020, dem Tag der Übergabe“?",
+      "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
      },
      {
       "aussage": "Laufzeit und Option",
       "wert": "zehn Jahre fest, Option einmal fünf Jahre, spätestens zwölf Monate vor Ablauf, Zugang beim Vermieter zählt",
-      "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
       "seite": 1,
       "stelle": "03.04.018, § 3, Seite 1",
-      "pruefen": "Gleicher Absatz, Sätze 2 bis 4: „zehn Jahre“, „fünf Jahre“, „zwölf Monate vor Ablauf“, „Zugang der Optionserklärung beim Vermieter“."
+      "pruefen": "Gleicher Absatz, Sätze 2 bis 4: „zehn Jahre“, „fünf Jahre“, „zwölf Monate vor Ablauf“, „Zugang der Optionserklärung beim Vermieter“.",
+      "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
      },
      {
       "aussage": "Übergabe laut Protokoll",
       "wert": "01.01.2020, Übergabe zum Mietbeginn",
-      "quelle": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf",
+      "quelle": "m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf",
       "seite": 1,
       "stelle": "03.13.02.025, Seite 1",
-      "pruefen": "Scan ohne Text, also mit dem Auge lesen. Oben „Stuttgart, 01.01.2020“ und der Satz „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“"
+      "pruefen": "Die Stelle ist gelb markiert. Der Scan hat keine Textschicht, also mit dem Auge lesen: oben „Stuttgart, 01.01.2020“ und der Satz „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“",
+      "original": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
      },
      {
       "aussage": "Mietbeginn laut Briefing (Chronik)",
       "wert": "06.01.2020, „Signalsteg bezieht die Mietfläche“",
-      "quelle": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
       "seite": 9,
       "stelle": "Firmenbriefing, Abschnitt 15, Seite 9",
-      "pruefen": "PDF öffnet auf Seite 9. In der Chronik (Abschnitt 15, neueste Einträge oben) weit unten den Eintrag „06.01.2020 Signalsteg bezieht die Mietfläche …“ suchen."
+      "pruefen": "PDF öffnet auf Seite 9, die Stelle ist markiert. In der Chronik (Abschnitt 15, neueste Einträge oben) weit unten den Eintrag „06.01.2020 Signalsteg bezieht die Mietfläche …“ suchen.",
+      "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
      },
      {
       "aussage": "Gegenprobe: Briefing Abschnitt 16",
       "wert": "01.01.2020, Tag der Übergabe",
-      "quelle": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
       "seite": 9,
       "stelle": "Firmenbriefing, Abschnitt 16, Seite 9",
-      "pruefen": "Gleiche Seite weiter unten, Tabelle „Unser Mietvertrag“: Zeile „Mietbeginn 01.01.2020“. Das Briefing widerspricht sich also selbst."
+      "pruefen": "Gleiche Seite weiter unten, Tabelle „Unser Mietvertrag“: Zeile „Mietbeginn 01.01.2020“. Das Briefing widerspricht sich also selbst.",
+      "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
      },
      {
       "aussage": "Ende der festen Zeit",
@@ -357,6 +362,66 @@
    "werkzeug": "",
    "wofuer": "",
    "geprueft": ""
+  }
+ ],
+ "einstieg": [
+  {
+   "h": "1. Wer wir sind",
+   "p": [
+    "Im Kursspiel sind wir die Firma Signalsteg Messtechnik. Signalsteg hat kein eigenes Gebäude, sondern mietet ein Büro: im „Haus am Bogenfeld“ in Stuttgart, 1. Stock, Büro West.",
+    "Das Haus gehört der Firma Kantbogen (die Vermieterin). Um die Verwaltung kümmert sich für Kantbogen die Firma Raumlot. Raumlot schickt die Rechnungen und schreibt uns Briefe."
+   ]
+  },
+  {
+   "h": "2. Der Mietvertrag",
+   "p": [
+    "Signalsteg und Kantbogen haben 2019 einen Mietvertrag unterschrieben. Darin steht unter anderem:"
+   ],
+   "li": [
+    "Die Miete beginnt am 01.01.2020.",
+    "Der Vertrag läuft 10 Jahre fest, also bis Ende 2029. So lange kann keiner kündigen.",
+    "Danach darf Signalsteg allein entscheiden, ob es 5 Jahre länger bleibt (das nennt man Option). Wer verlängern will, muss das spätestens 12 Monate vor Vertragsende schriftlich sagen. Wer zu spät kommt, verliert das Recht.",
+    "Die Miete darf nur steigen, wenn die Preise (der Verbraucherpreisindex) seit Mietbeginn um mehr als 10 % gestiegen sind, und Signalsteg muss das mitgeteilt bekommen."
+   ]
+  },
+  {
+   "h": "3. Was gerade passiert",
+   "li": [
+    "Am 03.11.2026 schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Raumlot will eine Zusage.",
+    "Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen. Unklar ist, ob der Vertrag das erlaubt. Vielleicht hat Signalsteg jahrelang zu viel gezahlt.",
+    "Signalsteg will deshalb nicht blind zusagen. Erst soll geklärt werden: Waren die Erhöhungen erlaubt? Wie viel wurde zu viel gezahlt? Müssen wir uns jetzt überhaupt schon entscheiden?"
+   ]
+  },
+  {
+   "h": "4. Wer was klärt",
+   "li": [
+    "Teil 1, Ismail: Wann durfte die Miete laut Vertrag überhaupt steigen?",
+    "Teil 2, Petra: Wie viel hat Signalsteg 2021 und 2022 zu viel gezahlt?",
+    "Teil 3, Konrad: Stimmt die Darstellung der Mieterhöhungen in unseren Firmenunterlagen?",
+    "Teil 4, Ute: Bis wann muss Signalsteg sich spätestens entscheiden?",
+    "Teil 5, Marco: Soll Signalsteg jetzt zusagen oder abwarten? Das entscheidet die Gruppe gemeinsam."
+   ]
+  },
+  {
+   "h": "5. So läuft die Prüfung ab",
+   "li": [
+    "Jede Person löst ihren Teil mit KI und prüft danach jede Zahl selbst im Original.",
+    "Auf die Folien gehören je Teil: die Zahl mit Rechenweg, der Befund in einem Satz, an jeder Zahl die Fundstelle (Dokumentnummer und Seite) und eine Stelle, an der man die Antwort der KI mit der Unterlage verglichen hat.",
+    "Die letzte Folie zeigt für alle fünf, welches KI-Werkzeug wofür genutzt und wie geprüft wurde.",
+    "Höchstens 12 Folien für die ganze Gruppe, an jedem Teil der Name. Abgabe als PDF und PPTX bis 17.12.2026, 18 Uhr.",
+    "Vortrag am 18.12.: jede Person rund 4 Minuten, zusammen 18 bis 22 Minuten. Danach bekommt jede Person eine Frage zu ihrem Teil und beantwortet sie allein. Laptop mit den Unterlagen mitbringen.",
+    "Es gibt 30 Punkte, 5 hängen an jedem Teil. Bewertet werden richtige Zahl und Befund, Fundstellen, die Prüfung der KI, die Antwort auf die Frage und die Zeit."
+   ]
+  },
+  {
+   "h": "6. Nächste Schritte",
+   "li": [
+    "Alle: euren Teil unten öffnen, die 2 bis 3 Unterlagen holen, mit eurer KI lösen und jede Zahl im Original prüfen.",
+    "Ute: Teil 4 ist als Entwurf fertig, mit Lösungsseite, markierten Quellen, 2 Folien und Sprechtext. Ute prüft und gibt frei.",
+    "11.12.: gemeinsam über Teil 5 entscheiden (zusagen oder abwarten).",
+    "15.12.: alle Folien in eine Datei PL_05_Signalsteg zusammenführen, letzte Folie mit der KI-Tabelle, höchstens 12 Folien.",
+    "16.12.: Probevortrag mit Stoppuhr. 17.12. vor 18 Uhr: PDF und PPTX in 91_Abgabe/Signalsteg_Messtechnik/ ablegen."
+   ]
   }
  ]
 }
