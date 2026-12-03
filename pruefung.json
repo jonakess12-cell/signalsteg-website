@@ -6,15 +6,42 @@
  "frage": "Welche der Mieterhöhungen von 2021 bis 2025 deckt die Wertsicherungsklausel des Vertrags, wie viel Nettomiete wurde zu viel gezahlt, und soll Signalsteg der Verwaltung die Option jetzt zusagen oder offenlassen?",
  "anlass": "Raumlot hat am 03.11.2026 geschrieben, man gehe davon aus, dass Signalsteg die Verlängerungsoption nutzt (+5 Jahre). Vorher will Signalsteg wissen, ob die Erhöhungen seit 2021 zum Vertrag passen und was eine Zusage bedeutet.",
  "termine": [
-  ["02.12.2026", "Ausgabe des Auftrags, Uhrzeit für den 18.12. wird gelost"],
-  ["bis 06.12.", "Jede Person: eigenen Teil mit KI lösen lassen (Zahl, Rechenweg, Befund, Fundstellen)"],
-  ["bis 10.12.", "Jede Person: jede Zahl selbst im Original prüfen (Anleitung unten), Vergleichsstelle KI ↔ Unterlage festhalten"],
-  ["11.12.", "Gruppe: Entscheidung Teil 5 (A oder B) besprechen"],
-  ["14.12., 13:00–16:15", "Fragestunde online – offene Fragen mitnehmen (Kurschat Objektwelt geht immer)"],
-  ["15.12.", "Folien fertig, höchstens 12 insgesamt, Name an jedem Teil"],
-  ["16.12.", "Probevortrag mit Stoppuhr: 18–22 Min. gesamt, jede Person 3–5 Min."],
-  ["17.12., vor 18:00", "PL_05_Signalsteg.pdf + Vortragsdatei in 91_Abgabe/Signalsteg_Messtechnik/"],
-  ["18.12.", "Vortrag (45 Min.: 5 Aufbau, 20 Vortrag, 10 Fragen, 5 Abbau, 5 Bewertung) – Laptop mit Unterlagen mitbringen"]
+  [
+   "02.12.2026",
+   "Ausgabe des Auftrags, Uhrzeit für den 18.12. wird gelost"
+  ],
+  [
+   "bis 06.12.",
+   "Jede Person: eigenen Teil mit KI lösen lassen (Zahl, Rechenweg, Befund, Fundstellen)"
+  ],
+  [
+   "bis 10.12.",
+   "Jede Person: jede Zahl selbst im Original prüfen (Anleitung unten), Vergleichsstelle KI ↔ Unterlage festhalten"
+  ],
+  [
+   "11.12.",
+   "Gruppe: Entscheidung Teil 5 (A oder B) besprechen"
+  ],
+  [
+   "14.12., 13:00–16:15",
+   "Fragestunde online – offene Fragen mitnehmen (Kurschat Objektwelt geht immer)"
+  ],
+  [
+   "15.12.",
+   "Folien fertig, höchstens 12 insgesamt, Name an jedem Teil"
+  ],
+  [
+   "16.12.",
+   "Probevortrag mit Stoppuhr: 18–22 Min. gesamt, jede Person 3–5 Min."
+  ],
+  [
+   "17.12., vor 18:00",
+   "PL_05_Signalsteg.pdf + Vortragsdatei in 91_Abgabe/Signalsteg_Messtechnik/"
+  ],
+  [
+   "18.12.",
+   "Vortrag (45 Min.: 5 Aufbau, 20 Vortrag, 10 Fragen, 5 Abbau, 5 Bewertung) – Laptop mit Unterlagen mitbringen"
+  ]
  ],
  "pflicht": [
   "Die Zahl mit Rechenweg und der Befund in einem Satz (Teil 5: dazu Entscheidung A/B und Ort im Haus)",
@@ -24,23 +51,53 @@
   "Fehlt eine Angabe in den Unterlagen: sagen und zeigen, wo gesucht wurde – das zählt als richtiger Befund"
  ],
  "bewertung": [
-  ["15", "Ergebnis und Belege", "je Teil 3: 2 für richtige Zahl + Befund mit Weg, 1 für Dokumentnummer und Seite an jeder Zahl"],
-  ["7", "Einsatz und Prüfung der KI", "je Teil 1 für die Vergleichsstelle, 2 für die vollständige KI-Tabelle auf der letzten Folie"],
-  ["5", "Fragen", "je Person 1 für die richtige Antwort zum eigenen Teil (ohne Hilfe der anderen)"],
-  ["3", "Vortrag", "18–22 Min. · jede Person 3–5 Min. · max. 12 Folien und PDF vor der Frist im Ordner"]
+  [
+   "15",
+   "Ergebnis und Belege",
+   "je Teil 3: 2 für richtige Zahl + Befund mit Weg, 1 für Dokumentnummer und Seite an jeder Zahl"
+  ],
+  [
+   "7",
+   "Einsatz und Prüfung der KI",
+   "je Teil 1 für die Vergleichsstelle, 2 für die vollständige KI-Tabelle auf der letzten Folie"
+  ],
+  [
+   "5",
+   "Fragen",
+   "je Person 1 für die richtige Antwort zum eigenen Teil (ohne Hilfe der anderen)"
+  ],
+  [
+   "3",
+   "Vortrag",
+   "18–22 Min. · jede Person 3–5 Min. · max. 12 Folien und PDF vor der Frist im Ordner"
+  ]
  ],
  "teile": [
   {
-   "nr": 1, "person": "ismail", "titel": "Index und Schwelle",
+   "nr": 1,
+   "person": "ismail",
+   "titel": "Index und Schwelle",
    "fragen": [
     "In welchem Jahr liegt der Index erstmals mehr als 10 % über dem Stand bei Beginn? Schwelle in Punkten, Abstand in % für 2021, 2022, 2023.",
     "Sind die beiden Indexbriefe an Signalsteg gerichtet, und was sagt der Vertrag dazu zu?"
    ],
    "annahmen": "Stand bei Beginn = Januar 2020; gerechnet wird mit dem Januarwert jedes Jahres.",
    "unterlagen": [
-    {"nr": "03.04.018", "titel": "Gewerbemietvertrag MV 02/2019, § 5", "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"},
-    {"nr": "07.24.02.016", "titel": "Indexberechnung Raumlot vom 16.12.2020", "datei": "", "pfad": "Datenraum: 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.02_2019_bis_2021/"},
-    {"nr": "07.24.03.006", "titel": "Indexberechnung Meldepfad vom 15.12.2022", "datei": "", "pfad": "Datenraum: 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.03_2022_bis_2026/"}
+    {
+     "nr": "03.04.018",
+     "titel": "Gewerbemietvertrag MV 02/2019, § 5",
+     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "07.24.02.016",
+     "titel": "Indexberechnung Raumlot vom 16.12.2020",
+     "datei": "q_07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "07.24.03.006",
+     "titel": "Indexberechnung Meldepfad vom 15.12.2022",
+     "datei": "q_07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf"
+    }
    ],
    "pruefen": [
     "Vertrag 03.04.018 § 5 öffnen: Welcher Index, welches Basisjahr, ab wie viel Prozent darf angepasst werden, und muss die Erhöhung mitgeteilt werden (an wen, wie)? Satz notieren.",
@@ -53,16 +110,30 @@
    ]
   },
   {
-   "nr": 2, "person": "petra", "titel": "Mehrzahlung 2021 und 2022",
+   "nr": 2,
+   "person": "petra",
+   "titel": "Mehrzahlung 2021 und 2022",
    "fragen": [
     "Wie viel Nettomiete wurde 2021 und 2022 zusammen mehr gezahlt, als § 4 nennt? Um wie viel % lag die Monatsmiete 2022 über § 4?",
     "Was verlangt § 5 für eine Erhöhung, und zeigen die drei Unterlagen einen Grund dafür?"
    ],
    "annahmen": "Nur Spalte „Miete netto“, zwölf Monate je Jahr; das Jahr steht im Blattnamen des Jahresauszugs (nicht im Dateinamen!).",
    "unterlagen": [
-    {"nr": "03.04.018", "titel": "Gewerbemietvertrag MV 02/2019, § 4 und § 5", "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"},
-    {"nr": "03.11.04.006", "titel": "Mietkonto Jahresauszug 2021 (Datei vom 18.01.2022)", "datei": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"},
-    {"nr": "03.11.04.025", "titel": "Mietkonto Jahresauszug 2022 (Datei vom 25.01.2023)", "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"}
+    {
+     "nr": "03.04.018",
+     "titel": "Gewerbemietvertrag MV 02/2019, § 4 und § 5",
+     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "03.11.04.006",
+     "titel": "Mietkonto Jahresauszug 2021 (Datei vom 18.01.2022)",
+     "datei": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+    },
+    {
+     "nr": "03.11.04.025",
+     "titel": "Mietkonto Jahresauszug 2022 (Datei vom 25.01.2023)",
+     "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+    }
    ],
    "pruefen": [
     "Vertrag § 4: Monatsmiete netto notieren (genau die Zahl im Vertrag, nicht nachgerechnet).",
@@ -75,16 +146,30 @@
    ]
   },
   {
-   "nr": 3, "person": "konrad", "titel": "Miete gegen Chronik",
+   "nr": 3,
+   "person": "konrad",
+   "titel": "Miete gegen Chronik",
    "fragen": [
     "Um wie viel Euro und wie viel % liegt die Jahresnettomiete 2025 über der von 2022?",
     "Welche Jahresnettomiete 2025 ergäbe sich aus der Chronik im Firmenbriefing?"
    ],
    "annahmen": "Summenzeile der Spalte „Miete netto“; das Jahr steht im Blattnamen.",
    "unterlagen": [
-    {"nr": "03.11.04.025", "titel": "Mietkonto Jahresauszug 2022", "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"},
-    {"nr": "03.11.06.008", "titel": "Mietkonto Jahresauszug 2025 (Datei vom 12.01.2026)", "datei": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"},
-    {"nr": "Firmenbriefing", "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik", "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"}
+    {
+     "nr": "03.11.04.025",
+     "titel": "Mietkonto Jahresauszug 2022",
+     "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+    },
+    {
+     "nr": "03.11.06.008",
+     "titel": "Mietkonto Jahresauszug 2025 (Datei vom 12.01.2026)",
+     "datei": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+    },
+    {
+     "nr": "Firmenbriefing",
+     "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
+     "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+    }
    ],
    "pruefen": [
     "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
@@ -96,16 +181,30 @@
    ]
   },
   {
-   "nr": 4, "person": "ute", "titel": "Frist der Option",
+   "nr": 4,
+   "person": "ute",
+   "titel": "Frist der Option",
    "fragen": [
     "Bis zu welchem Tag muss die Optionserklärung spätestens beim Vermieter zugehen?",
     "Nennt das Firmenbriefing den Mietbeginn so wie Vertrag und Übergabeprotokoll – und um wie viele Tage verschöbe sich die Frist mit dem Datum des Briefings?"
    ],
    "annahmen": "Zählen ab dem Beginn im Vertrag: Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, die Frist endet am gleichen Kalendertag ein Jahr früher.",
    "unterlagen": [
-    {"nr": "03.04.018", "titel": "Gewerbemietvertrag MV 02/2019, § 3", "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"},
-    {"nr": "03.13.02.025", "titel": "Übergabeprotokoll Mietfläche vom 01.01.2020, Seite 1 (Scan ohne Textschicht)", "datei": "", "pfad": "Datenraum: 03_Vermietung/03.13_Uebergabe_und_Rueckgabe/03.13.02_2017_bis_2025/"},
-    {"nr": "Firmenbriefing", "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik", "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"}
+    {
+     "nr": "03.04.018",
+     "titel": "Gewerbemietvertrag MV 02/2019, § 3",
+     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "03.13.02.025",
+     "titel": "Übergabeprotokoll Mietfläche vom 01.01.2020, Seite 1 (Scan ohne Textschicht)",
+     "datei": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "Firmenbriefing",
+     "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
+     "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+    }
    ],
    "pruefen": [
     "Vertrag 03.04.018 § 3 öffnen: Mietbeginn, feste Laufzeit (10 Jahre) und Regel zur Option (Dauer, Form, Zugang beim Vermieter) notieren.",
@@ -115,19 +214,34 @@
     "Dieselbe Rechnung mit dem Datum aus dem Briefing; Unterschied in Tagen zählen.",
     "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
     "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
-   ]
+   ],
+   "entwurf": "pl_teil4.md"
   },
   {
-   "nr": 5, "person": "marco", "titel": "Empfehlung",
+   "nr": 5,
+   "person": "marco",
+   "titel": "Empfehlung",
    "fragen": [
     "Wie viel Nettomiete bindet sich Signalsteg, wenn die Option für ihre ganze Dauer genutzt wird, und um wie viel € liegt das über derselben Rechnung mit der Miete aus § 4?",
     "Was hat die Verwaltung dazu geschrieben? Dann Entscheidung A (jetzt zusagen) oder B (offenlassen und begründet mitteilen) in einem Satz."
    ],
    "annahmen": "Monatsmiete aus der Rent Roll, ohne weitere Anpassung. Signalsteg will sich nicht früher binden als nötig und nicht, solange eine eigene Forderung offen ist. Ort zeigen: 1. OG, Büro West (MEH-0032), Räume 1073–1082.",
    "unterlagen": [
-    {"nr": "03.04.018", "titel": "Gewerbemietvertrag MV 02/2019, § 3", "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"},
-    {"nr": "11.12.03.039", "titel": "Rent Roll zum 04.11.2026", "datei": "", "pfad": "Datenraum: 11_Register_und_Auswertungen/11.12_Mietauswertungen/11.12.03_2023_bis_2026/"},
-    {"nr": "Postfach Nr. 6", "titel": "Mail der Verwaltung vom 03.11.2026 zur Verlängerungsoption", "datei": "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt"}
+    {
+     "nr": "03.04.018",
+     "titel": "Gewerbemietvertrag MV 02/2019, § 3",
+     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "11.12.03.039",
+     "titel": "Rent Roll zum 04.11.2026",
+     "datei": "q_11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf"
+    },
+    {
+     "nr": "Postfach Nr. 6",
+     "titel": "Mail der Verwaltung vom 03.11.2026 zur Verlängerungsoption",
+     "datei": "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt"
+    }
    ],
    "pruefen": [
     "Vertrag § 3: Wie lange läuft die Option (Jahre)?",
@@ -141,10 +255,40 @@
   }
  ],
  "kiTabelle": [
-  {"teil": 1, "person": "ismail", "werkzeug": "", "wofuer": "", "geprueft": ""},
-  {"teil": 2, "person": "petra", "werkzeug": "", "wofuer": "", "geprueft": ""},
-  {"teil": 3, "person": "konrad", "werkzeug": "", "wofuer": "", "geprueft": ""},
-  {"teil": 4, "person": "ute", "werkzeug": "Claude, Projekt mit unseren Unterlagen", "wofuer": "Auftrag gesichtet, Website mit Prüfanleitung und Dateiübersicht gebaut; Rechenweg Teil 4 folgt", "geprueft": "_folgt nach Bearbeitung_"},
-  {"teil": 5, "person": "marco", "werkzeug": "", "wofuer": "", "geprueft": ""}
+  {
+   "teil": 1,
+   "person": "ismail",
+   "werkzeug": "",
+   "wofuer": "",
+   "geprueft": ""
+  },
+  {
+   "teil": 2,
+   "person": "petra",
+   "werkzeug": "",
+   "wofuer": "",
+   "geprueft": ""
+  },
+  {
+   "teil": 3,
+   "person": "konrad",
+   "werkzeug": "",
+   "wofuer": "",
+   "geprueft": ""
+  },
+  {
+   "teil": 4,
+   "person": "ute",
+   "werkzeug": "Claude, Projekt mit unseren Unterlagen (Scan als Bild gelesen)",
+   "wofuer": "Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist und Verschiebung berechnet",
+   "geprueft": "_Ute: jede Stelle im Original nachgesehen, Rechnung im Kalender nachgezählt_"
+  },
+  {
+   "teil": 5,
+   "person": "marco",
+   "werkzeug": "",
+   "wofuer": "",
+   "geprueft": ""
+  }
  ]
 }

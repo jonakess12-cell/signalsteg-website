@@ -28,7 +28,7 @@ Stand: 02.12.2026
 - `dateien.json` – Dateiübersicht (Firmenordner, 00_Kurs, fehlende Datenraum-Unterlagen) → Seite `#/dateien` mit Suche; erzeugt per Skript aus den ZIPs
 - Aufgaben in `daten.json` haben optional `pruefen[]` (Prüfschritte, auf der Karte aufklappbar)
 - `entwurf_protokoll_ute.md` – Lernprotokoll Ute (Menü „Ute-Protokoll“)
-- `q_*` – Original-Unterlagen als Prüf-Dateien (54 Stück) · `bild_*.png` – Diagramme
+- `q_*` – Original-Unterlagen als Prüf-Dateien (58 Stück) · `bild_*.png` – Diagramme
 - Freigabe: Knopf öffnet GitHub „new file“ mit `freigabe_<id>.json` vorausgefüllt → Commit. Website liest Freigaben über die öffentliche GitHub-API (Root-Listing). `status.json` nur für Sonderfälle.
 - Freigeben können nur Collaborators des Repos. Ansehen kann jeder mit Link.
 - Claude hat seit 02.12.2026 Schreibzugriff (GitHub-Connector) und lädt Änderungen selbst hoch.
@@ -39,7 +39,9 @@ Stand: 02.12.2026
 - Offen: Skript „Arbeitsplatz mit KI“, Lernprotokolle, Übungen Zählerfehler/Akte Abfluss (Material in 00_Kurs fehlt noch).
 - **Ab 02.12.: Prüfungsleistung** „Mieterhöhungen prüfen und Option beantworten“ (Auftrag `q_00_Pruefungsleistung_Signalsteg.pdf`, Daten in `pruefung.json`). Abgabe 17.12.2026 18:00 (PL_05_Signalsteg.pdf, max. 12 Folien), Vortrag 18.12. Teile: 1 Ismail Index/Schwelle, 2 Petra Mehrzahlung 2021/22, 3 Konrad Miete gegen Chronik, **4 Ute Frist der Option**, 5 Marco Empfehlung A/B.
 - **Claude bearbeitet nur Utes Aufgaben** (Teil 4 erst auf Zuruf). Die anderen Teile bearbeiten die Personen selbst; die Website zeigt dafür nur Fragen, Unterlagen und Prüfschritte.
-- Im Firmenordner fehlen 4 Prüfungs-Unterlagen (nur im Teams-Datenraum): 07.24.02.016, 07.24.03.006 (Teil 1), 03.13.02.025 Übergabeprotokoll-Scan (Teil 4), 11.12.03.039 Rent Roll (Teil 5).
+- Die 4 Prüfungs-Unterlagen, die im Firmenordner fehlten (07.24.02.016, 07.24.03.006, 03.13.02.025, 11.12.03.039), liegen im Teams-Ordner Objektwelt/92_Datenraum und seit 03.12. als q_-Dateien auf der Website.
+- **Teil 4 (Ute) Entwurf 03.12.:** Frist Optionserklärung 31.12.2028 (Vertrag § 3: Beginn 01.01.2020, 10 Jahre fest → Ende 31.12.2029). Protokoll 03.13.02.025 S. 1: 01.01.2020. Briefing Abschn. 15 (S. 9) nennt 06.01.2020 → Frist 05.01.2029, Verschiebung 5 Tage. Briefing Abschn. 16 nennt dagegen 01.01.2020. Entwurf: entwurf_pl_teil4.md.
+- Stolpersteine für andere Teile (nur gemeldet, nicht bearbeitet): Die Indexbriefe 07.24.02.016/07.24.03.006 gehen an Kantbogen und betreffen Dienstleisterverträge (VTR-1001 Raumlot, VTR-1013 Meldepfad), nicht Signalsteg. Die Rent Roll führt Signalsteg schon als „verlängert“.
 
 ## Wichtige Ergebnisse (geprüft durch Claude, Freigabe durch Team ausstehend)
 - Zahlungen Büro West 2020–2025: 855.728,22 € gesamt, davon 135.233,82 € USt; Dez. 2025: 19,77 €/m² und Monat. USt passt jeden Monat (Jul–Dez 2020 16 %).

@@ -2,58 +2,6 @@
 "stand": "02.12.2026",
 "dateien": [
 {
-"n": "",
-"nr": "11.12.03.039",
-"d": "04.11.2026",
-"t": "Rent Roll zum 04.11.2026",
-"o": "Datenraum (Teams): 11_Register_und_Auswertungen/11.12_Mietauswertungen/11.12.03_2023_bis_2026",
-"typ": "PDF",
-"s": "",
-"pl": [
-5
-],
-"fehlt": true
-},
-{
-"n": "",
-"nr": "03.13.02.025",
-"d": "01.01.2020",
-"t": "Übergabeprotokoll Mietfläche (Scan ohne Textschicht)",
-"o": "Datenraum (Teams): 03_Vermietung/03.13_Uebergabe_und_Rueckgabe/03.13.02_2017_bis_2025",
-"typ": "PDF",
-"s": "",
-"pl": [
-4
-],
-"fehlt": true
-},
-{
-"n": "",
-"nr": "07.24.03.006",
-"d": "15.12.2022",
-"t": "Indexberechnung Meldepfad",
-"o": "Datenraum (Teams): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.03_2022_bis_2026",
-"typ": "PDF",
-"s": "",
-"pl": [
-1
-],
-"fehlt": true
-},
-{
-"n": "",
-"nr": "07.24.02.016",
-"d": "16.12.2020",
-"t": "Indexberechnung Raumlot Objektmanagement",
-"o": "Datenraum (Teams): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.02_2019_bis_2021",
-"typ": "PDF",
-"s": "",
-"pl": [
-1
-],
-"fehlt": true
-},
-{
 "n": "00_Start_Person_3.pdf",
 "nr": "",
 "d": "",
@@ -4083,6 +4031,54 @@
 "typ": "Text",
 "s": "",
 "pl": []
+},
+{
+"n": "03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf",
+"nr": "03.13.02.025",
+"d": "01.01.2020",
+"t": "Übergabeprotokoll Mietfläche (Scan ohne Textschicht)",
+"o": "Datenraum (Teams, Kopie hier): 03_Vermietung/03.13_Uebergabe_und_Rueckgabe/03.13.02_2017_bis_2025",
+"typ": "PDF",
+"s": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf",
+"pl": [
+4
+]
+},
+{
+"n": "07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf",
+"nr": "07.24.02.016",
+"d": "16.12.2020",
+"t": "Indexberechnung Raumlot Objektmanagement",
+"o": "Datenraum (Teams, Kopie hier): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.02_2019_bis_2021",
+"typ": "PDF",
+"s": "q_07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf",
+"pl": [
+1
+]
+},
+{
+"n": "07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf",
+"nr": "07.24.03.006",
+"d": "15.12.2022",
+"t": "Indexberechnung Meldepfad",
+"o": "Datenraum (Teams, Kopie hier): 07_Dienstleister_und_Firmen/07.24_Preisgleitklausel_und_FM_Abrechnung/07.24.03_2022_bis_2026",
+"typ": "PDF",
+"s": "q_07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf",
+"pl": [
+1
+]
+},
+{
+"n": "11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf",
+"nr": "11.12.03.039",
+"d": "04.11.2026",
+"t": "Rent Roll Raumlot Objektmanagement",
+"o": "Datenraum (Teams, Kopie hier): 11_Register_und_Auswertungen/11.12_Mietauswertungen/11.12.03_2023_bis_2026",
+"typ": "PDF",
+"s": "q_11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf",
+"pl": [
+5
+]
 }
 ]
 }

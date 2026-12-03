@@ -374,8 +374,9 @@ function seitePruefung(nr) {
           <h3>Unterlagen (nur diese!)</h3><ul class="knapp">${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul></div>
         <div><h3>So prüfst du das Ergebnis der KI</h3><ol class="pruefliste">${t.pruefen.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
       </div>
-      <div class="pstatus">${ute
-        ? `<b>Stand:</b> Claude bearbeitet Teil 4 als Entwurf, sobald du Bescheid gibst – Ergebnis, Rechenweg und Vergleichsstelle kommen dann ins <a href="#/entwurf/protokoll_ute.md">Ute-Protokoll</a>.`
+      <div class="pstatus">${t.entwurf
+        ? `<b>Stand:</b> Entwurf mit Ergebnis, Rechenweg, Fundstellen, Folienvorschlag und Sprechtext liegt vor – <a class="knopf voll" href="#/entwurf/${encodeURIComponent(t.entwurf)}">Entwurf Teil ${t.nr} öffnen und prüfen</a>`
+        : ute ? `<b>Stand:</b> Claude bearbeitet Teil 4 als Entwurf.`
         : `<b>Stand:</b> bearbeitet ${esc(p.name.split(' ')[0])} selbst. Zahl, Rechenweg und Befund hier eintragen: <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">auf GitHub bearbeiten</a>.`}
         ${ki.werkzeug ? `<br><b>KI-Tabelle:</b> ${esc(ki.werkzeug)} · ${esc(ki.wofuer)}` : ''}</div>
     </section>`;

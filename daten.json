@@ -288,10 +288,11 @@
      ],
      "quellen": [
       "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf",
       "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt",
       "q_00_Pruefungsleistung_Signalsteg.pdf"
      ],
-     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“. Aus dem Teams-Datenraum holen: 11.12.03.039."
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“."
     },
     {
      "id": "marco-agent",
@@ -597,22 +598,20 @@
      "id": "pl-teil4",
      "titel": "PRÜFUNG Teil 4: Frist der Option",
      "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
-     "status": "offen",
+     "status": "pruefen",
      "pruefen": [
-      "Vertrag 03.04.018 § 3 öffnen: Mietbeginn, feste Laufzeit (10 Jahre) und Regel zur Option (Dauer, Form, Zugang beim Vermieter) notieren.",
-      "Übergabeprotokoll 03.13.02.025 Seite 1 öffnen. Es ist ein Scan ohne Text – Datum selbst ablesen. Liest die KI es nicht, Seite als Bild (Bildschirmfoto) hochladen.",
-      "Firmenbriefing Abschnitt 15 Chronik: Welches Datum steht dort für Mietbeginn/Einzug?",
-      "Frist selbst rechnen: letzter Tag des 10. Jahres ab Vertragsbeginn = Ende der festen Zeit; Frist = gleicher Kalendertag ein Jahr früher. Im Kalender nachzählen.",
-      "Dieselbe Rechnung mit dem Datum aus dem Briefing; Unterschied in Tagen zählen.",
-      "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
-      "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
+      "Entwurf öffnen und ganz unten die Liste „Für die Prüfung“ abarbeiten.",
+      "Vertrag § 3 (S. 1), Protokoll S. 1 und Briefing S. 9 selbst öffnen und die Daten vergleichen.",
+      "Frist im Kalender nachzählen: 31.12.2028 und 05.01.2029, Abstand 5 Tage.",
+      "Urteil in der Vergleichsstelle selbst eintragen, dann freigeben."
      ],
      "quellen": [
       "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf",
       "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
       "q_00_Pruefungsleistung_Signalsteg.pdf"
      ],
-     "braucht": "Übergabeprotokoll 03.13.02.025 (Scan) aus dem Teams-Datenraum hochladen und Bescheid geben – dann macht Claude den Entwurf mit Rechenweg und Fundstellen."
+     "entwurf": "pl_teil4.md"
     },
     {
      "id": "ute-agent",
@@ -652,9 +651,9 @@
     {
      "id": "ute-skript",
      "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-     "info": "Skript kommt vom Dozenten im Kurschat",
-     "status": "offen",
-     "braucht": "Das Skript „Arbeitsplatz mit KI“ (PDF aus dem Kurschat) – dann macht Claude eine Zusammenfassung mit den wichtigsten Punkten."
+     "info": "Skript 2 vom 19.11.2026 (Deniz Alatas) – Zusammenfassung mit dem, was für die Prüfung zählt",
+     "status": "pruefen",
+     "entwurf": "skript_arbeitsplatz.md"
     },
     {
      "id": "ute-protokoll",
@@ -957,9 +956,11 @@
      ],
      "quellen": [
       "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "q_07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf",
+      "q_07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf",
       "q_00_Pruefungsleistung_Signalsteg.pdf"
      ],
-     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“. Aus dem Teams-Datenraum holen: 07.24.02.016, 07.24.03.006."
+     "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“."
     },
     {
      "id": "ismail-agent",
