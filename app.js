@@ -93,6 +93,7 @@ function route() {
   else if (teil === 'entwurf') { app.innerHTML = '<p class="laden">Lade Entwurf …</p>'; seiteEntwurf(arg); }
   else if (teil === 'anleitung') app.innerHTML = seiteAnleitung();
   else if (teil === 'pruefung') app.innerHTML = seitePruefung(arg);
+  else if (teil === 'loesung') { app.innerHTML = seiteLoesung(+arg); loesungHaken(+arg); }
   else if (teil === 'dateien') { app.innerHTML = '<p class="laden">Lade Dateiübersicht …</p>'; seiteDateien(decodeURIComponent(arg || '')); }
   else app.innerHTML = seiteStart();
   nav(); window.scrollTo(0, 0);
@@ -298,7 +299,9 @@ function inline(t) {
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[\s(])\*([^*]+)\*(?=[\s).,:;!?]|$)/g, '$1<em>$2</em>')
     .replace(/(^|[\s(])_([^_]+)_(?=[\s).,:;!?]|$)/g, '$1<em>$2</em>')
-    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\[([^\]]+)\]\(([\w.\-]+\.(?:pdf|pptx|xlsx|docx|txt|md)(?:#page=\d+)?)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\[([^\]]+)\]\((#\/[\w.\-\/]+)\)/g, '<a href="$2">$1</a>');
 }
 function markdown(src) {
   const z = src.replace(/\r/g, '').split('\n'); let html = '', i = 0;
@@ -374,6 +377,7 @@ function seitePruefung(nr) {
           <h3>Unterlagen (nur diese!)</h3><ul class="knapp">${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul></div>
         <div><h3>So prüfst du das Ergebnis der KI</h3><ol class="pruefliste">${t.pruefen.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
       </div>
+      ${t.loesung ? `<a class="pbanner klein" href="#/loesung/${t.nr}"><div><b>Lösung mit Quellen prüfen →</b><br><span>${esc(t.loesung.ergebnis)}</span></div></a>` : ''}
       <div class="pstatus">${t.entwurf
         ? `<b>Stand:</b> Entwurf mit Ergebnis, Rechenweg, Fundstellen, Folienvorschlag und Sprechtext liegt vor – <a class="knopf voll" href="#/entwurf/${encodeURIComponent(t.entwurf)}">Entwurf Teil ${t.nr} öffnen und prüfen</a>`
         : ute ? `<b>Stand:</b> Claude bearbeitet Teil 4 als Entwurf.`
@@ -456,4 +460,39 @@ async function seiteDateien(q) {
     teil = b.dataset.teil; document.querySelectorAll('.filter button').forEach(x => x.classList.toggle('aktiv', x === b)); zeichnen();
   }));
   zeichnen();
+}
+
+
+/* ---------- Lösung mit Quelle und Prüfschritt je Aussage ---------- */
+function seiteLoesung(nr) {
+  const t = P && P.teile.find(x => x.nr === nr);
+  if (!t || !t.loesung) return '<p>Für diesen Teil gibt es noch keine Lösung.</p>';
+  const L = t.loesung, p = person(t.person) || { name: t.person };
+  const zeilen = L.schritte.map((s, i) => `<div class="kette">
+      <label class="haken"><input type="checkbox" data-i="${i}"><span>${i + 1}</span></label>
+      <div class="kinhalt">
+        <div class="kaussage">${esc(s.aussage)}: <b>${esc(s.wert)}</b></div>
+        <div class="kquelle">${s.quelle
+          ? `<a class="knopf voll" href="${encodeURI(s.quelle)}#page=${s.seite || 1}" target="_blank" rel="noopener">Quelle öffnen: ${esc(s.stelle)}</a>`
+          : `<span class="chip">${esc(s.stelle)}</span>`}</div>
+        <div class="kpruef"><b>So prüfst du:</b> ${esc(s.pruefen)}</div>
+      </div></div>`).join('');
+  return `
+  <a class="zurueck" href="#/pruefung">← Prüfung</a>
+  <h1>Teil ${t.nr}: ${esc(t.titel)}</h1>
+  <p class="meta">${esc(p.name)} · Lösung von Claude, Prüfung durch dich · Haken werden nur in deinem Browser gespeichert</p>
+  <div class="hinweis"><b>Ergebnis:</b> ${esc(L.ergebnis)}<br><b>Befund:</b> ${esc(L.befund)}</div>
+  <p id="lstand" class="meta"></p>
+  ${zeilen}
+  ${t.folien ? `<div class="hinweis"><b>Fertige Folien:</b> <a class="knopf voll" href="${encodeURI(t.folien)}">${esc(t.folien)} herunterladen</a> <a class="knopf" href="${encodeURI(t.folien.replace(/\.pptx$/, '.pdf'))}" target="_blank" rel="noopener">als PDF ansehen</a></div>` : ''}
+  <div class="hinweis warn"><b>Wenn alles abgehakt ist:</b> im <a href="#/entwurf/${encodeURIComponent(t.entwurf)}">Entwurf</a> oben auf „Freigeben“ klicken und in der Vergleichsstelle dein Urteil eintragen. Folie, Sprechtext und Fragen stehen ebenfalls im Entwurf.</div>`;
+}
+function loesungHaken(nr) {
+  const key = 'haken_teil' + nr;
+  let st = {}; try { st = JSON.parse(localStorage.getItem(key) || '{}'); } catch {}
+  const boxes = [...document.querySelectorAll('.kette input[type=checkbox]')];
+  const zaehlen = () => { const n = boxes.filter(b => b.checked).length; const el = document.getElementById('lstand'); if (el) el.textContent = `${n} von ${boxes.length} geprüft`; };
+  boxes.forEach(b => { b.checked = !!st[b.dataset.i]; b.closest('.kette').classList.toggle('ok', b.checked);
+    b.addEventListener('change', () => { st[b.dataset.i] = b.checked; b.closest('.kette').classList.toggle('ok', b.checked); try { localStorage.setItem(key, JSON.stringify(st)); } catch {} zaehlen(); }); });
+  zaehlen();
 }

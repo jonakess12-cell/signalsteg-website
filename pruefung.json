@@ -215,7 +215,75 @@
     "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
     "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
    ],
-   "entwurf": "pl_teil4.md"
+   "entwurf": "pl_teil4.md",
+   "loesung": {
+    "ergebnis": "Die Optionserklärung muss spätestens am 31.12.2028 beim Vermieter zugehen. Die Chronik im Firmenbriefing nennt den 06.01.2020 statt des 01.01.2020. Damit verschöbe sich die Frist um 5 Tage auf den 05.01.2029.",
+    "befund": "Vertrag und Übergabeprotokoll stimmen überein (01.01.2020), die Chronik im Briefing weicht um 5 Tage ab.",
+    "schritte": [
+     {
+      "aussage": "Mietbeginn laut Vertrag",
+      "wert": "01.01.2020, „dem Tag der Übergabe“",
+      "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "seite": 1,
+      "stelle": "03.04.018, § 3, Seite 1",
+      "pruefen": "PDF öffnet auf Seite 1. Unter „§ 3 Mietzeit und Verlängerungsoption“ den ersten Satz lesen. Steht dort „beginnt am 01.01.2020, dem Tag der Übergabe“?"
+     },
+     {
+      "aussage": "Laufzeit und Option",
+      "wert": "zehn Jahre fest, Option einmal fünf Jahre, spätestens zwölf Monate vor Ablauf, Zugang beim Vermieter zählt",
+      "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+      "seite": 1,
+      "stelle": "03.04.018, § 3, Seite 1",
+      "pruefen": "Gleicher Absatz, Sätze 2 bis 4: „zehn Jahre“, „fünf Jahre“, „zwölf Monate vor Ablauf“, „Zugang der Optionserklärung beim Vermieter“."
+     },
+     {
+      "aussage": "Übergabe laut Protokoll",
+      "wert": "01.01.2020, Übergabe zum Mietbeginn",
+      "quelle": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf",
+      "seite": 1,
+      "stelle": "03.13.02.025, Seite 1",
+      "pruefen": "Scan ohne Text, also mit dem Auge lesen. Oben „Stuttgart, 01.01.2020“ und der Satz „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“"
+     },
+     {
+      "aussage": "Mietbeginn laut Briefing (Chronik)",
+      "wert": "06.01.2020, „Signalsteg bezieht die Mietfläche“",
+      "quelle": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "seite": 9,
+      "stelle": "Firmenbriefing, Abschnitt 15, Seite 9",
+      "pruefen": "PDF öffnet auf Seite 9. In der Chronik (Abschnitt 15, neueste Einträge oben) weit unten den Eintrag „06.01.2020 Signalsteg bezieht die Mietfläche …“ suchen."
+     },
+     {
+      "aussage": "Gegenprobe: Briefing Abschnitt 16",
+      "wert": "01.01.2020, Tag der Übergabe",
+      "quelle": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+      "seite": 9,
+      "stelle": "Firmenbriefing, Abschnitt 16, Seite 9",
+      "pruefen": "Gleiche Seite weiter unten, Tabelle „Unser Mietvertrag“: Zeile „Mietbeginn 01.01.2020“. Das Briefing widerspricht sich also selbst."
+     },
+     {
+      "aussage": "Ende der festen Zeit",
+      "wert": "31.12.2029",
+      "quelle": "",
+      "stelle": "Rechnung nach § 3",
+      "pruefen": "Selbst zählen: Jahr 1 läuft vom 01.01.2020 bis 31.12.2020, Jahr 10 vom 01.01.2029 bis 31.12.2029."
+     },
+     {
+      "aussage": "Frist der Option",
+      "wert": "31.12.2028",
+      "quelle": "",
+      "stelle": "Rechnung nach § 3",
+      "pruefen": "Gleicher Kalendertag ein Jahr früher als das Ende: 31.12.2029 wird zu 31.12.2028."
+     },
+     {
+      "aussage": "Frist mit Briefing-Datum",
+      "wert": "05.01.2029, also 5 Tage später",
+      "quelle": "",
+      "stelle": "Rechnung",
+      "pruefen": "Ab dem 06.01.2020 endet Jahr 10 am 05.01.2030, die Frist liegt dann am 05.01.2029. Vom 31.12.2028 bis 05.01.2029 sind es 5 Tage (1. bis 5. Januar)."
+     }
+    ]
+   },
+   "folien": "PL_05_Signalsteg_Teil4_Ute.pptx"
   },
   {
    "nr": 5,

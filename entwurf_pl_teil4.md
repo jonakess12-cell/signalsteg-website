@@ -2,6 +2,8 @@
 
 **Entwurf von Claude · Status: zu prüfen durch Ute Gerstner (Person 3, Qualitätskoordination)** · Stand 03.12.2026
 
+**Schnell prüfen:** [Lösung mit Quellen Schritt für Schritt abhaken](#/loesung/4) · **Fertige Folien:** [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx) ([als PDF](PL_05_Signalsteg_Teil4_Ute.pdf))
+
 ## Ergebnis auf einen Blick
 > **Die Optionserklärung muss spätestens am 31.12.2028 bei der Vermieterin zugehen.**
 > Das Firmenbriefing nennt in der Chronik (Abschnitt 15) den 06.01.2020 statt des 01.01.2020 aus Vertrag und Übergabeprotokoll. Mit diesem Datum würde sich die Frist um **5 Tage** auf den 05.01.2029 verschieben.
@@ -11,12 +13,12 @@
 ## Was die Unterlagen sagen
 | Angabe | Wert | Fundstelle |
 |---|---|---|
-| Mietbeginn laut Vertrag | 01.01.2020, „dem Tag der Übergabe“ | 03.04.018 Mietvertrag MV 02/2019, § 3, Seite 1 |
-| Feste Laufzeit | zehn Jahre | 03.04.018, § 3, Seite 1 |
-| Option | einmal um fünf Jahre, schriftlich, spätestens zwölf Monate vor Ablauf, maßgeblich ist der Zugang beim Vermieter | 03.04.018, § 3, Seite 1 |
-| Übergabe laut Protokoll | 01.01.2020, „Anlass war die Übergabe zum Mietbeginn“ | 03.13.02.025 Übergabeprotokoll, Seite 1, Einleitung und Abschnitt 1 |
-| Mietbeginn laut Briefing, Chronik | 06.01.2020, „Signalsteg bezieht die Mietfläche. Übergabe … durch Torwinkel“ | Firmenbriefing, Abschnitt 15 Chronik, Seite 9 |
-| Zum Vergleich: Briefing, Abschnitt 16 | 01.01.2020, Tag der Übergabe | Firmenbriefing, Abschnitt 16, Seite 9 |
+| Mietbeginn laut Vertrag | 01.01.2020, „dem Tag der Übergabe“ | [03.04.018 Mietvertrag, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
+| Feste Laufzeit | zehn Jahre | [03.04.018, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
+| Option | einmal um fünf Jahre, schriftlich, spätestens zwölf Monate vor Ablauf, maßgeblich ist der Zugang beim Vermieter | [03.04.018, § 3, Seite 1](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1) |
+| Übergabe laut Protokoll | 01.01.2020, „Anlass war die Übergabe zum Mietbeginn“ | [03.13.02.025 Übergabeprotokoll, Seite 1](q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf#page=1) |
+| Mietbeginn laut Briefing, Chronik | 06.01.2020, „Signalsteg bezieht die Mietfläche. Übergabe … durch Torwinkel“ | [Firmenbriefing, Abschnitt 15, Seite 9](q_Firmenbriefing_Signalsteg_Messtechnik.pdf#page=9) |
+| Zum Vergleich: Briefing, Abschnitt 16 | 01.01.2020, Tag der Übergabe | [Firmenbriefing, Abschnitt 16, Seite 9](q_Firmenbriefing_Signalsteg_Messtechnik.pdf#page=9) |
 
 ## Rechenweg
 Vorgabe aus dem Auftrag: Zählen ab dem Beginn im Vertrag. Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, und die Frist endet am gleichen Kalendertag ein Jahr früher.
@@ -49,7 +51,10 @@ Warum diese Stelle gut passt: Das Briefing enthält **zwei** Daten. Abschnitt 16
 - Der Scan hat 2 Seiten, beide sind mit „Seite 1 von 1“ beschriftet.
 - Der Vertrag (§ 3) legt das Beweisrisiko für den Zugang der Optionserklärung dem Mieter auf. Die Erklärung sollte deshalb per Einschreiben oder gegen Empfangsbestätigung zugehen.
 
-## Folienvorschlag (1 Folie, Name oben: Ute Gerstner, Teil 4)
+## Folien (fertig nach Kursvorlage: [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx), 2 Folien)
+Folie 1 enthält Frage, Ergebnis, Rechenweg und Quellen. Folie 2 enthält die Antwort der KI und die Prüfung. Zum Einfügen in die Gruppendatei: Folien kopieren und „Ursprüngliche Formatierung beibehalten“ wählen.
+
+Inhalt Folie 1:
 **Titel:** Frist der Option: 31.12.2028
 
 | | Datum | Quelle |
