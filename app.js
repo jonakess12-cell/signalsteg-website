@@ -481,6 +481,7 @@ function seiteLoesung(nr) {
   <a class="zurueck" href="#/pruefung">← Prüfung</a>
   <h1>Teil ${t.nr}: ${esc(t.titel)}</h1>
   <p class="meta">${esc(p.name)} · Lösung von Claude, Prüfung durch dich · Haken werden nur in deinem Browser gespeichert</p>
+  <div class="hinweis warn"><b>Aufgabenstellung kurz:</b><ol style="margin:.3rem 0 .3rem 1.1rem;padding:0">${t.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol><small><b>Vorgabe:</b> ${esc(t.annahmen)} · <b>Unterlagen:</b> ${t.unterlagen.map(u => esc(u.nr)).join(', ')} · Abgabe 17.12., 18 Uhr · Vortrag 18.12., ca. 4 Min.</small></div>
   <div class="hinweis"><b>Ergebnis:</b> ${esc(L.ergebnis)}<br><b>Befund:</b> ${esc(L.befund)}</div>
   <p id="lstand" class="meta"></p>
   ${zeilen}

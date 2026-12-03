@@ -4,6 +4,15 @@
 
 **Schnell prüfen:** [Lösung mit Quellen Schritt für Schritt abhaken](#/loesung/4) · **Fertige Folien:** [PL_05_Signalsteg_Teil4_Ute.pptx](PL_05_Signalsteg_Teil4_Ute.pptx) ([als PDF](PL_05_Signalsteg_Teil4_Ute.pdf))
 
+## Aufgabenstellung kurz
+Raumlot hat am 03.11.2026 angenommen, dass Signalsteg die Verlängerungsoption nutzt. Teil 4 klärt, bis wann Signalsteg sich überhaupt entscheiden muss.
+1. Bis zu welchem Tag muss die Optionserklärung spätestens beim Vermieter zugehen?
+2. Nennt das Firmenbriefing den Mietbeginn so wie Vertrag und Übergabeprotokoll? Um wie viele Tage verschöbe sich die Frist mit dem Datum aus dem Briefing?
+
+**Vorgabe:** Ab dem Beginn im Vertrag zählen. Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, die Frist am gleichen Kalendertag ein Jahr früher.
+**Unterlagen:** Mietvertrag 03.04.018 § 3 · Übergabeprotokoll 03.13.02.025 S. 1 · Firmenbriefing Abschnitt 15
+**Pflicht auf der Folie:** Zahl mit Rechenweg, Befund in einem Satz, Dokumentnummer und Seite an jeder Zahl, eine Vergleichsstelle KI ↔ Unterlage · ca. 4 Minuten Vortrag am 18.12.
+
 ## Ergebnis auf einen Blick
 > **Die Optionserklärung muss spätestens am 31.12.2028 bei der Vermieterin zugehen.**
 > Das Firmenbriefing nennt in der Chronik (Abschnitt 15) den 06.01.2020 statt des 01.01.2020 aus Vertrag und Übergabeprotokoll. Mit diesem Datum würde sich die Frist um **5 Tage** auf den 05.01.2029 verschieben.
