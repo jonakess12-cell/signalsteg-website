@@ -482,14 +482,14 @@ function seiteLoesung(nr) {
       <div class="kinhalt">
         <div class="kaussage">${esc(s.aussage)}: <b>${esc(s.wert)}</b></div>
         <div class="kquelle">${s.quelle
-          ? `<a class="knopf voll" href="${encodeURI(s.quelle)}#page=${s.seite || 1}" target="_blank" rel="noopener">Quelle öffnen (markiert): ${esc(s.stelle)}</a>${s.original ? ` <a class="knopf" href="${encodeURI(s.original)}#page=${s.seite || 1}" target="_blank" rel="noopener">Original ohne Markierung</a>` : ''}`
+          ? `<a class="knopf voll" href="${encodeURI(s.quelle)}${/\.pdf$/i.test(s.quelle) ? "#page=" + (s.seite || 1) : ""}" target="_blank" rel="noopener">${s.quelle.startsWith("m_") ? "Quelle öffnen (markiert)" : "Quelle öffnen"}: ${esc(s.stelle)}</a>${s.original ? ` <a class="knopf" href="${encodeURI(s.original)}#page=${s.seite || 1}" target="_blank" rel="noopener">Original ohne Markierung</a>` : ''}`
           : `<span class="chip">${esc(s.stelle)}</span>`}</div>
         <div class="kpruef"><b>So prüfst du:</b> ${esc(s.pruefen)}</div>
       </div></div>`).join('');
   return `
   <a class="zurueck" href="#/pruefung">← Prüfung</a>
   <h1>Teil ${t.nr}: ${esc(t.titel)}</h1>
-  <p class="meta">${esc(p.name)} · Lösung von Claude, Prüfung durch dich · Haken werden nur in deinem Browser gespeichert</p>
+  <p class="meta">${esc(p.name)} · Lösung von ${esc(L.werkzeug || "Claude")}, Prüfung durch dich · Haken werden nur in deinem Browser gespeichert</p>
   <div class="hinweis warn"><b>Aufgabenstellung kurz:</b><ol style="margin:.3rem 0 .3rem 1.1rem;padding:0">${t.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol><small><b>Vorgabe:</b> ${esc(t.annahmen)} · <b>Unterlagen:</b> ${t.unterlagen.map(u => esc(u.nr)).join(', ')} · Abgabe 17.12., 18 Uhr · Vortrag 18.12., ca. 4 Min.</small></div>
   <div class="hinweis"><b>Ergebnis:</b> ${esc(L.ergebnis)}<br><b>Befund:</b> ${esc(L.befund)}</div>
   <p id="lstand" class="meta"></p>
