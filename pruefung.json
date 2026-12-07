@@ -272,7 +272,59 @@
         "Firmenbriefing Abschnitt 15 lesen: Welche Erhöhungen nennt die Chronik (Prozent, Jahre)? Daraus die Jahresmiete 2025 selbst nachrechnen.",
         "Befund in einem Satz: Passt die Darstellung in der Chronik zu den belegten Zahlen?",
         "Für die Folie: Dokumentnummer + Blatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
-      ]
+      ],
+      "entwurf": "pl_teil3.md",
+      "folien": "PL_05_Signalsteg_Teil3_Konrad.pptx",
+      "loesung": {
+        "werkzeug": "Claude",
+        "ergebnis": "Jahresnettomiete 2025 liegt 11.792,76 € bzw. 16,05 % über 2022 (85.248,60 € gegen 73.455,84 €). Laut Chronik (+2 % pro Jahr) wären es 2025 nur 77.951,93 € gewesen.",
+        "befund": "Die Chronik der Verwaltung nennt +2 % pro Jahr, die belegte Nettomiete stieg von 2022 bis 2025 aber um 16,05 %; 2025 wurden damit 7.296,67 € mehr gezahlt, als nach der Chronik zu erwarten war.",
+        "schritte": [
+          {
+            "aussage": "Jahresnettomiete 2022",
+            "wert": "73.455,84 €",
+            "quelle": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.025, Blatt „Mietkonto Jahresauszug 2022“, Spalte Miete netto, Zeile 14 Summe",
+            "pruefen": "Blattnamen prüfen (2022, nicht das leere Blatt Tabelle1). Screenshot: bild_teil3_beleg_2022.png"
+          },
+          {
+            "aussage": "Jahresnettomiete 2025",
+            "wert": "85.248,60 €",
+            "quelle": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.06.008, Blatt „Mietkonto Jahresauszug 2025“, Spalte Miete netto, Zeile 14 Summe",
+            "pruefen": "Dateidatum 2026 = Erstellung, Jahr steht im Blattnamen. Screenshot: bild_teil3_beleg_2025.png"
+          },
+          {
+            "aussage": "Differenz 2025 gegen 2022",
+            "wert": "85.248,60 − 73.455,84 = 11.792,76 € (+16,05 %)",
+            "quelle": "",
+            "stelle": "beide Jahresauszüge",
+            "pruefen": "Selbst nachrechnen: 11.792,76 / 73.455,84 × 100."
+          },
+          {
+            "aussage": "Erhöhungen laut Chronik",
+            "wert": "2023, 2024, 2025 jeweils +2 %",
+            "quelle": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
+            "seite": 9,
+            "stelle": "Firmenbriefing, Abschnitt 15, S. 9",
+            "pruefen": "Chronik-Einträge zu Raumlot/Miete suchen. Screenshot: bild_teil3_chronik_s9.png"
+          },
+          {
+            "aussage": "Jahresnettomiete 2025 laut Chronik",
+            "wert": "73.455,84 × 1,02³ = 77.951,93 € (monatlich gerundet 77.951,88 €)",
+            "quelle": "",
+            "stelle": "Auszug 2022 und Chronik",
+            "pruefen": "Selbst nachrechnen."
+          },
+          {
+            "aussage": "Mehr gezahlt als laut Chronik",
+            "wert": "85.248,60 − 77.951,93 = 7.296,67 € (+9,36 %)",
+            "quelle": "",
+            "stelle": "Auszug 2025 und Chronik-Rechnung",
+            "pruefen": "Selbst nachrechnen."
+          }
+        ]
+      }
     },
     {
       "nr": 4,
@@ -439,9 +491,9 @@
     {
       "teil": 3,
       "person": "konrad",
-      "werkzeug": "",
-      "wofuer": "",
-      "geprueft": ""
+      "werkzeug": "Claude, Projekt mit unseren Unterlagen; Obsidian, verknüpft mit der Cloud",
+      "wofuer": "Summen ausgelesen, Differenz und Chronik-Wert berechnet; Unterlagen und Ergebnisse in Obsidian abgelegt",
+      "geprueft": "Jede Zahl im Jahresauszug selbst nachgeschlagen (Screenshots), Rechnung nachgerechnet"
     },
     {
       "teil": 4,

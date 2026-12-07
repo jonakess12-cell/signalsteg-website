@@ -784,8 +784,8 @@
         {
           "id": "pl-teil3",
           "titel": "PRÜFUNG Teil 3: Miete gegen Chronik",
-          "info": "Abgabe 17.12.2026, 18:00 · Vortrag 18.12. · Fragen, Unterlagen und Prüfanleitung auf der Seite „Prüfung“",
-          "status": "offen",
+          "info": "+11.792,76 € bzw. +16,05 % (2025 gegen 2022) · laut Chronik nur 77.951,93 € → 7.296,67 € mehr gezahlt. Ausgearbeitet und selbst geprüft; Freigabe offen.",
+          "status": "pruefen",
           "pruefen": [
             "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
             "Excel 03.11.06.008: Blatt 2025, Summenzeile „Miete netto“ ablesen.",
@@ -800,7 +800,8 @@
             "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
             "q_00_Pruefungsleistung_Signalsteg.pdf"
           ],
-          "braucht": "Bearbeitest du selbst mit deiner KI. Fragen, Unterlagen und Prüfschritte stehen auf der Seite „Prüfung“."
+          "braucht": "Freigabe; Folien fertig (PL_05_Signalsteg_Teil3_Konrad.pptx), Vortrag üben.",
+          "entwurf": "pl_teil3.md"
         },
         {
           "id": "konrad-agent",
