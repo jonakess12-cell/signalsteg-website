@@ -218,3 +218,41 @@ tr.fehltz { background: #fdecea; }
 .kpruef { font-size: .9rem; background: var(--ruhend-bg); padding: .5rem .65rem; border-radius: 6px; }
 
 .einstieg { margin: 1rem 0; } .einstieg summary { cursor: pointer; font-size: 1.05rem; } .einstieg h3 { margin: 1rem 0 .3rem; } .einstieg p { margin: .3rem 0; }
+
+/* Reiter Ute: Schritt für Schritt (07.12.2026) */
+.pbanner.ute { border-color: #b86a00; } .pbanner.ute .pzahl { background: #b86a00; } .pbanner.ute:hover { background: #fff8ee; }
+.pbanner.klein.ute { border-color: #b86a00; margin-bottom: .5rem; }
+.ukasten { background: #f0f7f6; border-left: 4px solid var(--akzent); border-radius: 8px; padding: .7rem .9rem; margin: .8rem 0; }
+.ukasten.warn { background: var(--offen-bg); border-left-color: var(--offen); }
+.ukasten.gross { font-size: 1.08rem; }
+.ufortschritt { margin: 1rem 0; } .ufortschritt .balken { margin: .5rem 0 .2rem; }
+.ufortschritt .pnav a.ok { background: var(--erledigt-bg); border-color: var(--erledigt); color: var(--erledigt); }
+.ufortschritt .pnav a.ok::before { content: "✔ "; }
+.uschritt { background: #fff; border: 1px solid var(--linie); border-left: 5px solid var(--pruefen); border-radius: var(--radius); padding: 1rem 1.1rem; margin: 1.2rem 0; scroll-margin-top: 1rem; }
+.uschritt.ok { border-left-color: var(--erledigt); background: #fbfdfb; }
+.ukopf { display: grid; grid-template-columns: 44px 1fr; gap: .8rem; align-items: start; }
+.ukopf h2 { margin: 0 0 .2rem; }
+.uziel { margin: 0; color: var(--grau); font-size: .92rem; }
+.uinhalt { margin-left: calc(44px + .8rem); }
+.uinhalt table { margin: .6rem 0; }
+.ufertig { font-size: .85rem; color: var(--grau); margin: .8rem 0 0; border-top: 1px dashed var(--linie); padding-top: .5rem; }
+.ufragen li { margin: .4rem 0; font-weight: 600; }
+tr.meinezeile { background: #fff3e0; }
+.fluss { display: flex; align-items: stretch; gap: .5rem; margin: .8rem 0; }
+.fluss > div { flex: 1; background: var(--ruhend-bg); border-radius: 8px; padding: .6rem .7rem; font-size: .9rem; }
+.fluss > div.meins { background: #fff3e0; outline: 2px solid var(--offen); }
+.fluss b { display: block; margin-bottom: .2rem; }
+.fluss > i { align-self: center; font-style: normal; font-size: 1.4rem; color: var(--grau); }
+.zeitstrahl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 1rem 0; border-top: 4px solid var(--akzent); }
+.zp { position: relative; padding: .8rem .5rem 0 0; font-size: .85rem; }
+.zp::before { content: ""; position: absolute; top: -10px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--akzent); border: 3px solid #fff; }
+.zp b { display: block; font: 700 1rem var(--mono); }
+.zp.frist b { color: #b3261e; font-size: 1.15rem; } .zp.frist::before { background: #b3261e; width: 20px; height: 20px; top: -12px; }
+.zp.grau { color: var(--grau); } .zp.grau::before { background: var(--ruhend); }
+@media (max-width: 700px) {
+  .uinhalt { margin-left: 0; }
+  .fluss { flex-direction: column; } .fluss > i { transform: rotate(90deg); }
+  .zeitstrahl { grid-template-columns: 1fr; border-top: 0; border-left: 4px solid var(--akzent); padding-left: .9rem; }
+  .zp { padding: .2rem 0 .8rem; } .zp::before { top: .3rem; left: -1.55rem; }
+  .zp.frist::before { left: -1.65rem; top: .2rem; }
+}

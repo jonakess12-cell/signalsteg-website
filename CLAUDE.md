@@ -28,6 +28,7 @@ Stand: 02.12.2026
 - `dateien.json` – Dateiübersicht (Firmenordner, 00_Kurs, fehlende Datenraum-Unterlagen) → Seite `#/dateien` mit Suche; erzeugt per Skript aus den ZIPs
 - Aufgaben in `daten.json` haben optional `pruefen[]` (Prüfschritte, auf der Karte aufklappbar)
 - `entwurf_protokoll_ute.md` – Lernprotokoll Ute (Menü „Ute-Protokoll“)
+- `ute.json` – Reiter **„★ Ute: Schritt für Schritt“** (`#/ute`, seit 07.12.2026): 7 Schritte zum Abhaken (Gruppenaufgabe → Teil 4 → Zusammenhang mit den anderen → Lösung einfach erklärt → selbst prüfen → Folien/Vortrag → Freigeben/Abgeben), dazu alle Dateien und Termine. Banner auf Startseite, im Ordner Ute und bei Teil 4 der Prüfungsseite. Haken nur im Browser (localStorage).
 - `q_*` – Original-Unterlagen als Prüf-Dateien (58 Stück) · `bild_*.png` – Diagramme
 - Freigabe: Knopf öffnet GitHub „new file“ mit `freigabe_<id>.json` vorausgefüllt → Commit. Website liest Freigaben über die öffentliche GitHub-API (Root-Listing). `status.json` nur für Sonderfälle.
 - Freigeben können nur Collaborators des Repos. Ansehen kann jeder mit Link.
