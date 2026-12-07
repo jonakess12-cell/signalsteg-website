@@ -1,427 +1,521 @@
 {
- "titel": "Prüfungsleistung: Mieterhöhungen prüfen und Option beantworten",
- "auftrag": "q_00_Pruefungsleistung_Signalsteg.pdf",
- "abgabe": "2026-12-17T18:00:00+01:00",
- "vortrag": "2026-12-18",
- "frage": "Welche der Mieterhöhungen von 2021 bis 2025 deckt die Wertsicherungsklausel des Vertrags, wie viel Nettomiete wurde zu viel gezahlt, und soll Signalsteg der Verwaltung die Option jetzt zusagen oder offenlassen?",
- "anlass": "Raumlot hat am 03.11.2026 geschrieben, man gehe davon aus, dass Signalsteg die Verlängerungsoption nutzt (+5 Jahre). Vorher will Signalsteg wissen, ob die Erhöhungen seit 2021 zum Vertrag passen und was eine Zusage bedeutet.",
- "termine": [
-  [
-   "02.12.2026",
-   "Ausgabe des Auftrags, Uhrzeit für den 18.12. wird gelost"
-  ],
-  [
-   "bis 06.12.",
-   "Jede Person: eigenen Teil mit KI lösen lassen (Zahl, Rechenweg, Befund, Fundstellen)"
-  ],
-  [
-   "bis 10.12.",
-   "Jede Person: jede Zahl selbst im Original prüfen (Anleitung unten), Vergleichsstelle KI ↔ Unterlage festhalten"
-  ],
-  [
-   "11.12.",
-   "Gruppe: Entscheidung Teil 5 (A oder B) besprechen"
-  ],
-  [
-   "14.12., 13:00–16:15",
-   "Fragestunde online – offene Fragen mitnehmen (Kurschat Objektwelt geht immer)"
-  ],
-  [
-   "15.12.",
-   "Folien fertig, höchstens 12 insgesamt, Name an jedem Teil"
-  ],
-  [
-   "16.12.",
-   "Probevortrag mit Stoppuhr: 18–22 Min. gesamt, jede Person 3–5 Min."
-  ],
-  [
-   "17.12., vor 18:00",
-   "PL_05_Signalsteg.pdf + Vortragsdatei in 91_Abgabe/Signalsteg_Messtechnik/"
-  ],
-  [
-   "18.12.",
-   "Vortrag (45 Min.: 5 Aufbau, 20 Vortrag, 10 Fragen, 5 Abbau, 5 Bewertung) – Laptop mit Unterlagen mitbringen"
-  ]
- ],
- "pflicht": [
-  "Die Zahl mit Rechenweg und der Befund in einem Satz (Teil 5: dazu Entscheidung A/B und Ort im Haus)",
-  "Zu jeder Zahl und Aussage: Dokumentnummer und Seite/Abschnitt/Tabellenblatt direkt auf der Folie",
-  "Eine Vergleichsstelle mit drei Angaben: Antwort der KI · Stelle in der Unterlage · Urteil (stimmt / widerspricht / nicht belegt)",
-  "Name der Person am Teil, rund 4 Minuten Vortrag",
-  "Fehlt eine Angabe in den Unterlagen: sagen und zeigen, wo gesucht wurde – das zählt als richtiger Befund"
- ],
- "bewertung": [
-  [
-   "15",
-   "Ergebnis und Belege",
-   "je Teil 3: 2 für richtige Zahl + Befund mit Weg, 1 für Dokumentnummer und Seite an jeder Zahl"
-  ],
-  [
-   "7",
-   "Einsatz und Prüfung der KI",
-   "je Teil 1 für die Vergleichsstelle, 2 für die vollständige KI-Tabelle auf der letzten Folie"
-  ],
-  [
-   "5",
-   "Fragen",
-   "je Person 1 für die richtige Antwort zum eigenen Teil (ohne Hilfe der anderen)"
-  ],
-  [
-   "3",
-   "Vortrag",
-   "18–22 Min. · jede Person 3–5 Min. · max. 12 Folien und PDF vor der Frist im Ordner"
-  ]
- ],
- "teile": [
-  {
-   "nr": 1,
-   "person": "ismail",
-   "titel": "Index und Schwelle",
-   "fragen": [
-    "In welchem Jahr liegt der Index erstmals mehr als 10 % über dem Stand bei Beginn? Schwelle in Punkten, Abstand in % für 2021, 2022, 2023.",
-    "Sind die beiden Indexbriefe an Signalsteg gerichtet, und was sagt der Vertrag dazu zu?"
-   ],
-   "annahmen": "Stand bei Beginn = Januar 2020; gerechnet wird mit dem Januarwert jedes Jahres.",
-   "unterlagen": [
-    {
-     "nr": "03.04.018",
-     "titel": "Gewerbemietvertrag MV 02/2019, § 5",
-     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
-    },
-    {
-     "nr": "07.24.02.016",
-     "titel": "Indexberechnung Raumlot vom 16.12.2020",
-     "datei": "q_07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf"
-    },
-    {
-     "nr": "07.24.03.006",
-     "titel": "Indexberechnung Meldepfad vom 15.12.2022",
-     "datei": "q_07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf"
-    }
-   ],
-   "pruefen": [
-    "Vertrag 03.04.018 § 5 öffnen: Welcher Index, welches Basisjahr, ab wie viel Prozent darf angepasst werden, und muss die Erhöhung mitgeteilt werden (an wen, wie)? Satz notieren.",
-    "Indexberechnung 07.24.02.016 öffnen: Januarwert 2020 ablesen = Stand bei Beginn.",
-    "Schwelle selbst rechnen: Januarwert 2020 × 1,10. Mit der KI-Zahl vergleichen.",
-    "Januarwerte 2021, 2022, 2023 aus den beiden Indexbriefen ablesen. Abstand selbst rechnen: (Jahreswert ÷ Januar 2020 − 1) × 100.",
-    "Erstes Jahr bestimmen, in dem der Abstand über 10 % liegt (nicht genau 10 %).",
-    "Adressfeld beider Indexbriefe ansehen: Steht dort Signalsteg oder jemand anderes (z. B. eine andere Firma)? Mit der Zusage in § 5 vergleichen.",
-    "Für die Folie: an jede Zahl Dokumentnummer + Seite schreiben; eine Stelle als Vergleich KI ↔ Unterlage festhalten."
-   ]
-  },
-  {
-   "nr": 2,
-   "person": "petra",
-   "titel": "Mehrzahlung 2021 und 2022",
-   "fragen": [
-    "Wie viel Nettomiete wurde 2021 und 2022 zusammen mehr gezahlt, als § 4 nennt? Um wie viel % lag die Monatsmiete 2022 über § 4?",
-    "Was verlangt § 5 für eine Erhöhung, und zeigen die drei Unterlagen einen Grund dafür?"
-   ],
-   "annahmen": "Nur Spalte „Miete netto“, zwölf Monate je Jahr; das Jahr steht im Blattnamen des Jahresauszugs (nicht im Dateinamen!).",
-   "unterlagen": [
-    {
-     "nr": "03.04.018",
-     "titel": "Gewerbemietvertrag MV 02/2019, § 4 und § 5",
-     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
-    },
-    {
-     "nr": "03.11.04.006",
-     "titel": "Mietkonto Jahresauszug 2021 (Datei vom 18.01.2022)",
-     "datei": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
-    },
-    {
-     "nr": "03.11.04.025",
-     "titel": "Mietkonto Jahresauszug 2022 (Datei vom 25.01.2023)",
-     "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
-    }
-   ],
-   "pruefen": [
-    "Vertrag § 4: Monatsmiete netto notieren (genau die Zahl im Vertrag, nicht nachgerechnet).",
-    "Excel 03.11.04.006 öffnen, Blattnamen prüfen (muss 2021 sein), Spalte „Miete netto“ – Monatswerte ansehen, Jahressumme bilden.",
-    "Gleiches für 03.11.04.025 (Blatt 2022).",
-    "Mehrzahlung selbst rechnen: (Summe 2021 − 12 × § 4) + (Summe 2022 − 12 × § 4).",
-    "Prozent selbst rechnen: (Monatsmiete 2022 ÷ Miete § 4 − 1) × 100.",
-    "§ 5 lesen: Was muss vorliegen, damit erhöht werden darf? In allen drei Unterlagen nach einem Grund suchen (Indexmitteilung, Vermerk). Findet sich keiner: „nicht belegt“ + Suchorte nennen.",
-    "Für die Folie: Dokumentnummer + Tabellenblatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
-   ]
-  },
-  {
-   "nr": 3,
-   "person": "konrad",
-   "titel": "Miete gegen Chronik",
-   "fragen": [
-    "Um wie viel Euro und wie viel % liegt die Jahresnettomiete 2025 über der von 2022?",
-    "Welche Jahresnettomiete 2025 ergäbe sich aus der Chronik im Firmenbriefing?"
-   ],
-   "annahmen": "Summenzeile der Spalte „Miete netto“; das Jahr steht im Blattnamen.",
-   "unterlagen": [
-    {
-     "nr": "03.11.04.025",
-     "titel": "Mietkonto Jahresauszug 2022",
-     "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
-    },
-    {
-     "nr": "03.11.06.008",
-     "titel": "Mietkonto Jahresauszug 2025 (Datei vom 12.01.2026)",
-     "datei": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
-    },
-    {
-     "nr": "Firmenbriefing",
-     "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
-     "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
-    }
-   ],
-   "pruefen": [
-    "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
-    "Excel 03.11.06.008: Blatt 2025, Summenzeile „Miete netto“ ablesen.",
-    "Differenz in € und in % selbst rechnen: (2025 ÷ 2022 − 1) × 100.",
-    "Firmenbriefing Abschnitt 15 lesen: Welche Erhöhungen nennt die Chronik (Prozent, Jahre)? Daraus die Jahresmiete 2025 selbst nachrechnen.",
-    "Befund in einem Satz: Passt die Darstellung in der Chronik zu den belegten Zahlen?",
-    "Für die Folie: Dokumentnummer + Blatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
-   ]
-  },
-  {
-   "nr": 4,
-   "person": "ute",
-   "titel": "Frist der Option",
-   "fragen": [
-    "Bis zu welchem Tag muss die Optionserklärung spätestens beim Vermieter zugehen?",
-    "Nennt das Firmenbriefing den Mietbeginn so wie Vertrag und Übergabeprotokoll – und um wie viele Tage verschöbe sich die Frist mit dem Datum des Briefings?"
-   ],
-   "annahmen": "Zählen ab dem Beginn im Vertrag: Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, die Frist endet am gleichen Kalendertag ein Jahr früher.",
-   "unterlagen": [
-    {
-     "nr": "03.04.018",
-     "titel": "Gewerbemietvertrag MV 02/2019, § 3",
-     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
-    },
-    {
-     "nr": "03.13.02.025",
-     "titel": "Übergabeprotokoll Mietfläche vom 01.01.2020, Seite 1 (Scan ohne Textschicht)",
-     "datei": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
-    },
-    {
-     "nr": "Firmenbriefing",
-     "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
-     "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
-    }
-   ],
-   "pruefen": [
-    "Vertrag 03.04.018 § 3 öffnen: Mietbeginn, feste Laufzeit (10 Jahre) und Regel zur Option (Dauer, Form, Zugang beim Vermieter) notieren.",
-    "Übergabeprotokoll 03.13.02.025 Seite 1 öffnen. Es ist ein Scan ohne Text – Datum selbst ablesen. Liest die KI es nicht, Seite als Bild (Bildschirmfoto) hochladen.",
-    "Firmenbriefing Abschnitt 15 Chronik: Welches Datum steht dort für Mietbeginn/Einzug?",
-    "Frist selbst rechnen: letzter Tag des 10. Jahres ab Vertragsbeginn = Ende der festen Zeit; Frist = gleicher Kalendertag ein Jahr früher. Im Kalender nachzählen.",
-    "Dieselbe Rechnung mit dem Datum aus dem Briefing; Unterschied in Tagen zählen.",
-    "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
-    "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
-   ],
-   "entwurf": "pl_teil4.md",
-   "loesung": {
-    "ergebnis": "Die Optionserklärung muss spätestens am 31.12.2028 beim Vermieter zugehen. Die Chronik im Firmenbriefing nennt den 06.01.2020 statt des 01.01.2020. Damit verschöbe sich die Frist um 5 Tage auf den 05.01.2029.",
-    "befund": "Vertrag und Übergabeprotokoll stimmen überein (01.01.2020), die Chronik im Briefing weicht um 5 Tage ab.",
-    "schritte": [
-     {
-      "aussage": "Mietbeginn laut Vertrag",
-      "wert": "01.01.2020, „dem Tag der Übergabe“",
-      "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
-      "seite": 1,
-      "stelle": "03.04.018, § 3, Seite 1",
-      "pruefen": "PDF öffnet auf Seite 1, die Stelle ist gelb markiert. Unter „§ 3 Mietzeit und Verlängerungsoption“ den ersten Satz lesen. Steht dort „beginnt am 01.01.2020, dem Tag der Übergabe“?",
-      "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
-     },
-     {
-      "aussage": "Laufzeit und Option",
-      "wert": "zehn Jahre fest, Option einmal fünf Jahre, spätestens zwölf Monate vor Ablauf, Zugang beim Vermieter zählt",
-      "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
-      "seite": 1,
-      "stelle": "03.04.018, § 3, Seite 1",
-      "pruefen": "Gleicher Absatz, Sätze 2 bis 4: „zehn Jahre“, „fünf Jahre“, „zwölf Monate vor Ablauf“, „Zugang der Optionserklärung beim Vermieter“.",
-      "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
-     },
-     {
-      "aussage": "Übergabe laut Protokoll",
-      "wert": "01.01.2020, Übergabe zum Mietbeginn",
-      "quelle": "m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf",
-      "seite": 1,
-      "stelle": "03.13.02.025, Seite 1",
-      "pruefen": "Die Stelle ist gelb markiert. Der Scan hat keine Textschicht, also mit dem Auge lesen: oben „Stuttgart, 01.01.2020“ und der Satz „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“",
-      "original": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
-     },
-     {
-      "aussage": "Mietbeginn laut Briefing (Chronik)",
-      "wert": "06.01.2020, „Signalsteg bezieht die Mietfläche“",
-      "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
-      "seite": 9,
-      "stelle": "Firmenbriefing, Abschnitt 15, Seite 9",
-      "pruefen": "PDF öffnet auf Seite 9, die Stelle ist markiert. In der Chronik (Abschnitt 15, neueste Einträge oben) weit unten den Eintrag „06.01.2020 Signalsteg bezieht die Mietfläche …“ suchen.",
-      "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
-     },
-     {
-      "aussage": "Gegenprobe: Briefing Abschnitt 16",
-      "wert": "01.01.2020, Tag der Übergabe",
-      "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
-      "seite": 9,
-      "stelle": "Firmenbriefing, Abschnitt 16, Seite 9",
-      "pruefen": "Gleiche Seite weiter unten, Tabelle „Unser Mietvertrag“: Zeile „Mietbeginn 01.01.2020“. Das Briefing widerspricht sich also selbst.",
-      "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
-     },
-     {
-      "aussage": "Ende der festen Zeit",
-      "wert": "31.12.2029",
-      "quelle": "",
-      "stelle": "Rechnung nach § 3",
-      "pruefen": "Selbst zählen: Jahr 1 läuft vom 01.01.2020 bis 31.12.2020, Jahr 10 vom 01.01.2029 bis 31.12.2029."
-     },
-     {
-      "aussage": "Frist der Option",
-      "wert": "31.12.2028",
-      "quelle": "",
-      "stelle": "Rechnung nach § 3",
-      "pruefen": "Gleicher Kalendertag ein Jahr früher als das Ende: 31.12.2029 wird zu 31.12.2028."
-     },
-     {
-      "aussage": "Frist mit Briefing-Datum",
-      "wert": "05.01.2029, also 5 Tage später",
-      "quelle": "",
-      "stelle": "Rechnung",
-      "pruefen": "Ab dem 06.01.2020 endet Jahr 10 am 05.01.2030, die Frist liegt dann am 05.01.2029. Vom 31.12.2028 bis 05.01.2029 sind es 5 Tage (1. bis 5. Januar)."
-     }
+  "titel": "Prüfungsleistung: Mieterhöhungen prüfen und Option beantworten",
+  "auftrag": "q_00_Pruefungsleistung_Signalsteg.pdf",
+  "abgabe": "2026-12-17T18:00:00+01:00",
+  "vortrag": "2026-12-18",
+  "frage": "Welche der Mieterhöhungen von 2021 bis 2025 deckt die Wertsicherungsklausel des Vertrags, wie viel Nettomiete wurde zu viel gezahlt, und soll Signalsteg der Verwaltung die Option jetzt zusagen oder offenlassen?",
+  "anlass": "Raumlot hat am 03.11.2026 geschrieben, man gehe davon aus, dass Signalsteg die Verlängerungsoption nutzt (+5 Jahre). Vorher will Signalsteg wissen, ob die Erhöhungen seit 2021 zum Vertrag passen und was eine Zusage bedeutet.",
+  "termine": [
+    [
+      "02.12.2026",
+      "Ausgabe des Auftrags, Uhrzeit für den 18.12. wird gelost"
+    ],
+    [
+      "bis 06.12.",
+      "Jede Person: eigenen Teil mit KI lösen lassen (Zahl, Rechenweg, Befund, Fundstellen)"
+    ],
+    [
+      "bis 10.12.",
+      "Jede Person: jede Zahl selbst im Original prüfen (Anleitung unten), Vergleichsstelle KI ↔ Unterlage festhalten"
+    ],
+    [
+      "11.12.",
+      "Gruppe: Entscheidung Teil 5 (A oder B) besprechen"
+    ],
+    [
+      "14.12., 13:00–16:15",
+      "Fragestunde online – offene Fragen mitnehmen (Kurschat Objektwelt geht immer)"
+    ],
+    [
+      "15.12.",
+      "Folien fertig, höchstens 12 insgesamt, Name an jedem Teil"
+    ],
+    [
+      "16.12.",
+      "Probevortrag mit Stoppuhr: 18–22 Min. gesamt, jede Person 3–5 Min."
+    ],
+    [
+      "17.12., vor 18:00",
+      "PL_05_Signalsteg.pdf + Vortragsdatei in 91_Abgabe/Signalsteg_Messtechnik/"
+    ],
+    [
+      "18.12.",
+      "Vortrag (45 Min.: 5 Aufbau, 20 Vortrag, 10 Fragen, 5 Abbau, 5 Bewertung) – Laptop mit Unterlagen mitbringen"
     ]
-   },
-   "folien": "PL_05_Signalsteg_Teil4_Ute.pptx"
-  },
-  {
-   "nr": 5,
-   "person": "marco",
-   "titel": "Empfehlung",
-   "fragen": [
-    "Wie viel Nettomiete bindet sich Signalsteg, wenn die Option für ihre ganze Dauer genutzt wird, und um wie viel € liegt das über derselben Rechnung mit der Miete aus § 4?",
-    "Was hat die Verwaltung dazu geschrieben? Dann Entscheidung A (jetzt zusagen) oder B (offenlassen und begründet mitteilen) in einem Satz."
-   ],
-   "annahmen": "Monatsmiete aus der Rent Roll, ohne weitere Anpassung. Signalsteg will sich nicht früher binden als nötig und nicht, solange eine eigene Forderung offen ist. Ort zeigen: 1. OG, Büro West (MEH-0032), Räume 1073–1082.",
-   "unterlagen": [
+  ],
+  "pflicht": [
+    "Die Zahl mit Rechenweg und der Befund in einem Satz (Teil 5: dazu Entscheidung A/B und Ort im Haus)",
+    "Zu jeder Zahl und Aussage: Dokumentnummer und Seite/Abschnitt/Tabellenblatt direkt auf der Folie",
+    "Eine Vergleichsstelle mit drei Angaben: Antwort der KI · Stelle in der Unterlage · Urteil (stimmt / widerspricht / nicht belegt)",
+    "Name der Person am Teil, rund 4 Minuten Vortrag",
+    "Fehlt eine Angabe in den Unterlagen: sagen und zeigen, wo gesucht wurde – das zählt als richtiger Befund"
+  ],
+  "bewertung": [
+    [
+      "15",
+      "Ergebnis und Belege",
+      "je Teil 3: 2 für richtige Zahl + Befund mit Weg, 1 für Dokumentnummer und Seite an jeder Zahl"
+    ],
+    [
+      "7",
+      "Einsatz und Prüfung der KI",
+      "je Teil 1 für die Vergleichsstelle, 2 für die vollständige KI-Tabelle auf der letzten Folie"
+    ],
+    [
+      "5",
+      "Fragen",
+      "je Person 1 für die richtige Antwort zum eigenen Teil (ohne Hilfe der anderen)"
+    ],
+    [
+      "3",
+      "Vortrag",
+      "18–22 Min. · jede Person 3–5 Min. · max. 12 Folien und PDF vor der Frist im Ordner"
+    ]
+  ],
+  "teile": [
     {
-     "nr": "03.04.018",
-     "titel": "Gewerbemietvertrag MV 02/2019, § 3",
-     "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+      "nr": 1,
+      "person": "ismail",
+      "titel": "Index und Schwelle",
+      "fragen": [
+        "In welchem Jahr liegt der Index erstmals mehr als 10 % über dem Stand bei Beginn? Schwelle in Punkten, Abstand in % für 2021, 2022, 2023.",
+        "Sind die beiden Indexbriefe an Signalsteg gerichtet, und was sagt der Vertrag dazu zu?"
+      ],
+      "annahmen": "Stand bei Beginn = Januar 2020; gerechnet wird mit dem Januarwert jedes Jahres.",
+      "unterlagen": [
+        {
+          "nr": "03.04.018",
+          "titel": "Gewerbemietvertrag MV 02/2019, § 5",
+          "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "07.24.02.016",
+          "titel": "Indexberechnung Raumlot vom 16.12.2020",
+          "datei": "q_07.24.02.016_2020-12-16_Indexberechnung_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "07.24.03.006",
+          "titel": "Indexberechnung Meldepfad vom 15.12.2022",
+          "datei": "q_07.24.03.006_2022-12-15_Indexberechnung_Meldepfad.pdf"
+        }
+      ],
+      "pruefen": [
+        "Vertrag 03.04.018 § 5 öffnen: Welcher Index, welches Basisjahr, ab wie viel Prozent darf angepasst werden, und muss die Erhöhung mitgeteilt werden (an wen, wie)? Satz notieren.",
+        "Indexberechnung 07.24.02.016 öffnen: Januarwert 2020 ablesen = Stand bei Beginn.",
+        "Schwelle selbst rechnen: Januarwert 2020 × 1,10. Mit der KI-Zahl vergleichen.",
+        "Januarwerte 2021, 2022, 2023 aus den beiden Indexbriefen ablesen. Abstand selbst rechnen: (Jahreswert ÷ Januar 2020 − 1) × 100.",
+        "Erstes Jahr bestimmen, in dem der Abstand über 10 % liegt (nicht genau 10 %).",
+        "Adressfeld beider Indexbriefe ansehen: Steht dort Signalsteg oder jemand anderes (z. B. eine andere Firma)? Mit der Zusage in § 5 vergleichen.",
+        "Für die Folie: an jede Zahl Dokumentnummer + Seite schreiben; eine Stelle als Vergleich KI ↔ Unterlage festhalten."
+      ]
     },
     {
-     "nr": "11.12.03.039",
-     "titel": "Rent Roll zum 04.11.2026",
-     "datei": "q_11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf"
+      "nr": 2,
+      "person": "petra",
+      "titel": "Mehrzahlung 2021 und 2022",
+      "fragen": [
+        "Wie viel Nettomiete wurde 2021 und 2022 zusammen mehr gezahlt, als § 4 nennt? Um wie viel % lag die Monatsmiete 2022 über § 4?",
+        "Was verlangt § 5 für eine Erhöhung, und zeigen die drei Unterlagen einen Grund dafür?"
+      ],
+      "annahmen": "Nur Spalte „Miete netto“, zwölf Monate je Jahr; das Jahr steht im Blattnamen des Jahresauszugs (nicht im Dateinamen!).",
+      "unterlagen": [
+        {
+          "nr": "03.04.018",
+          "titel": "Gewerbemietvertrag MV 02/2019, § 4 und § 5",
+          "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "03.11.04.006",
+          "titel": "Mietkonto Jahresauszug 2021 (Datei vom 18.01.2022)",
+          "datei": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+        },
+        {
+          "nr": "03.11.04.025",
+          "titel": "Mietkonto Jahresauszug 2022 (Datei vom 25.01.2023)",
+          "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+        }
+      ],
+      "pruefen": [
+        "Vertrag § 4: Monatsmiete netto notieren (genau die Zahl im Vertrag, nicht nachgerechnet).",
+        "Excel 03.11.04.006 öffnen, Blattnamen prüfen (muss 2021 sein), Spalte „Miete netto“ – Monatswerte ansehen, Jahressumme bilden.",
+        "Gleiches für 03.11.04.025 (Blatt 2022).",
+        "Mehrzahlung selbst rechnen: (Summe 2021 − 12 × § 4) + (Summe 2022 − 12 × § 4).",
+        "Prozent selbst rechnen: (Monatsmiete 2022 ÷ Miete § 4 − 1) × 100.",
+        "§ 5 lesen: Was muss vorliegen, damit erhöht werden darf? In allen drei Unterlagen nach einem Grund suchen (Indexmitteilung, Vermerk). Findet sich keiner: „nicht belegt“ + Suchorte nennen.",
+        "Für die Folie: Dokumentnummer + Tabellenblatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+      ],
+      "entwurf": "pl_teil2.md",
+      "loesung": {
+        "werkzeug": "ChatGPT",
+        "ergebnis": "3.054,72 € Mehrzahlung netto (2021: 426,24 €; 2022: 2.628,48 €); Monatsmiete 2022 gegenüber § 4: +3,71 %.",
+        "befund": "Die drei Unterlagen belegen keinen Erhöhungsgrund nach § 5: konkrete Indexveränderung von mehr als 10 % seit Mietbeginn und entsprechende Anpassungserklärung mit Anpassungsrechnung und Indexmitteilung fehlen als Nachweis.",
+        "schritte": [
+          {
+            "aussage": "Vertragsmiete",
+            "wert": "5.902,28 € monatlich",
+            "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+            "seite": 1,
+            "stelle": "03.04.018, S. 1, § 4",
+            "pruefen": "Ausdrücklich genannten Monatsbetrag ablesen, nicht mit gerundetem Quadratmeterpreis rechnen."
+          },
+          {
+            "aussage": "Nettomiete 2021",
+            "wert": "5.937,80 € monatlich; 71.253,60 € jährlich",
+            "quelle": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.006, Mietkonto Jahresauszug 2021, B2:B14",
+            "pruefen": "B1 = Miete netto; alle zwölf Monate in B2:B13 und Jahressumme B14 kontrollieren. Dateidatum liegt im Folgejahr."
+          },
+          {
+            "aussage": "Nettomiete 2022",
+            "wert": "6.121,32 € monatlich; 73.455,84 € jährlich",
+            "quelle": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.025, Mietkonto Jahresauszug 2022, B2:B14",
+            "pruefen": "Zwölf Monatswerte und Jahressumme prüfen; leeres Blatt Tabelle1 ignorieren."
+          },
+          {
+            "aussage": "Zahlungsstatus",
+            "wert": "Alle Sollstellungen bezahlt, keine offenen Posten",
+            "quelle": "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.006, Kopfdaten A8",
+            "pruefen": "Auch im Auszug 2022 Kopfdaten A8 prüfen; Mieter und Vertragsnummer abgleichen."
+          },
+          {
+            "aussage": "Zahlungsstatus 2022",
+            "wert": "Alle Sollstellungen bezahlt",
+            "quelle": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.025, Kopfdaten A8",
+            "pruefen": "Bestätigung im Original nachlesen."
+          },
+          {
+            "aussage": "Mehrzahlung 2021",
+            "wert": "(5.937,80 − 5.902,28) × 12 = 426,24 €",
+            "quelle": "",
+            "stelle": "§ 4 und Auszug 2021",
+            "pruefen": "Selbst nachrechnen."
+          },
+          {
+            "aussage": "Mehrzahlung 2022",
+            "wert": "(6.121,32 − 5.902,28) × 12 = 2.628,48 €",
+            "quelle": "",
+            "stelle": "§ 4 und Auszug 2022",
+            "pruefen": "Selbst nachrechnen."
+          },
+          {
+            "aussage": "Gesamtmehrzahlung",
+            "wert": "426,24 + 2.628,48 = 3.054,72 €",
+            "quelle": "",
+            "stelle": "Kontrollrechnung",
+            "pruefen": "71.253,60 + 73.455,84 − 24 × 5.902,28 = 3.054,72 €. Keine Betriebskosten oder USt."
+          },
+          {
+            "aussage": "Prozentabweichung 2022",
+            "wert": "(6.121,32 − 5.902,28) / 5.902,28 × 100 = 3,71 %",
+            "quelle": "",
+            "stelle": "§ 4 und Auszug 2022",
+            "pruefen": "Bezugsgröße § 4, nicht 2021; am Ende runden."
+          },
+          {
+            "aussage": "Voraussetzungen § 5",
+            "wert": "VPI Deutschland, Basis 2010 = 100; mehr als 10 % seit Beginn; proportional; Folgemonat nach Erklärung; Anpassungsrechnung mit Indexmitteilung",
+            "quelle": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
+            "seite": 1,
+            "stelle": "03.04.018, S. 1, § 5",
+            "pruefen": "Vertragswortlaut vollständig lesen."
+          },
+          {
+            "aussage": "Nachweisgrenze",
+            "wert": "Erhöhungsgrund in diesen drei Unterlagen nicht belegt",
+            "quelle": "",
+            "stelle": "§§ 4–5 und beide Mietkonten",
+            "pruefen": "Nach Indexstand, Erklärung und Indexmitteilung suchen. Kein gesicherter Rückzahlungsanspruch allein aus Mehrzahlung."
+          },
+          {
+            "aussage": "KI-Vergleich",
+            "wert": "ChatGPT: Jahresnettomiete 2022 = 73.455,84 €",
+            "quelle": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
+            "stelle": "03.11.04.025, Jahresauszug 2022, B14",
+            "pruefen": "B14 und 12 × 6.121,32 € vergleichen; persönliches Urteil erst nach eigener Prüfung eintragen."
+          }
+        ]
+      }
     },
     {
-     "nr": "Postfach Nr. 6",
-     "titel": "Mail der Verwaltung vom 03.11.2026 zur Verlängerungsoption",
-     "datei": "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt"
+      "nr": 3,
+      "person": "konrad",
+      "titel": "Miete gegen Chronik",
+      "fragen": [
+        "Um wie viel Euro und wie viel % liegt die Jahresnettomiete 2025 über der von 2022?",
+        "Welche Jahresnettomiete 2025 ergäbe sich aus der Chronik im Firmenbriefing?"
+      ],
+      "annahmen": "Summenzeile der Spalte „Miete netto“; das Jahr steht im Blattnamen.",
+      "unterlagen": [
+        {
+          "nr": "03.11.04.025",
+          "titel": "Mietkonto Jahresauszug 2022",
+          "datei": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+        },
+        {
+          "nr": "03.11.06.008",
+          "titel": "Mietkonto Jahresauszug 2025 (Datei vom 12.01.2026)",
+          "datei": "q_03.11.06.008_2026-01-12_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx"
+        },
+        {
+          "nr": "Firmenbriefing",
+          "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
+          "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+        }
+      ],
+      "pruefen": [
+        "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
+        "Excel 03.11.06.008: Blatt 2025, Summenzeile „Miete netto“ ablesen.",
+        "Differenz in € und in % selbst rechnen: (2025 ÷ 2022 − 1) × 100.",
+        "Firmenbriefing Abschnitt 15 lesen: Welche Erhöhungen nennt die Chronik (Prozent, Jahre)? Daraus die Jahresmiete 2025 selbst nachrechnen.",
+        "Befund in einem Satz: Passt die Darstellung in der Chronik zu den belegten Zahlen?",
+        "Für die Folie: Dokumentnummer + Blatt/Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+      ]
+    },
+    {
+      "nr": 4,
+      "person": "ute",
+      "titel": "Frist der Option",
+      "fragen": [
+        "Bis zu welchem Tag muss die Optionserklärung spätestens beim Vermieter zugehen?",
+        "Nennt das Firmenbriefing den Mietbeginn so wie Vertrag und Übergabeprotokoll – und um wie viele Tage verschöbe sich die Frist mit dem Datum des Briefings?"
+      ],
+      "annahmen": "Zählen ab dem Beginn im Vertrag: Die feste Zeit endet mit dem letzten Tag des zehnten Jahres, die Frist endet am gleichen Kalendertag ein Jahr früher.",
+      "unterlagen": [
+        {
+          "nr": "03.04.018",
+          "titel": "Gewerbemietvertrag MV 02/2019, § 3",
+          "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "03.13.02.025",
+          "titel": "Übergabeprotokoll Mietfläche vom 01.01.2020, Seite 1 (Scan ohne Textschicht)",
+          "datei": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "Firmenbriefing",
+          "titel": "Firmenbriefing Signalsteg, Abschnitt 15 Chronik",
+          "datei": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+        }
+      ],
+      "pruefen": [
+        "Vertrag 03.04.018 § 3 öffnen: Mietbeginn, feste Laufzeit (10 Jahre) und Regel zur Option (Dauer, Form, Zugang beim Vermieter) notieren.",
+        "Übergabeprotokoll 03.13.02.025 Seite 1 öffnen. Es ist ein Scan ohne Text – Datum selbst ablesen. Liest die KI es nicht, Seite als Bild (Bildschirmfoto) hochladen.",
+        "Firmenbriefing Abschnitt 15 Chronik: Welches Datum steht dort für Mietbeginn/Einzug?",
+        "Frist selbst rechnen: letzter Tag des 10. Jahres ab Vertragsbeginn = Ende der festen Zeit; Frist = gleicher Kalendertag ein Jahr früher. Im Kalender nachzählen.",
+        "Dieselbe Rechnung mit dem Datum aus dem Briefing; Unterschied in Tagen zählen.",
+        "Befund in einem Satz: Stimmt das Briefing mit Vertrag und Protokoll überein?",
+        "Für die Folie: Dokumentnummer + Seite/Paragraf an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage (Protokoll im Ute-Protokoll)."
+      ],
+      "entwurf": "pl_teil4.md",
+      "loesung": {
+        "ergebnis": "Die Optionserklärung muss spätestens am 31.12.2028 beim Vermieter zugehen. Die Chronik im Firmenbriefing nennt den 06.01.2020 statt des 01.01.2020. Damit verschöbe sich die Frist um 5 Tage auf den 05.01.2029.",
+        "befund": "Vertrag und Übergabeprotokoll stimmen überein (01.01.2020), die Chronik im Briefing weicht um 5 Tage ab.",
+        "schritte": [
+          {
+            "aussage": "Mietbeginn laut Vertrag",
+            "wert": "01.01.2020, „dem Tag der Übergabe“",
+            "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
+            "seite": 1,
+            "stelle": "03.04.018, § 3, Seite 1",
+            "pruefen": "PDF öffnet auf Seite 1, die Stelle ist gelb markiert. Unter „§ 3 Mietzeit und Verlängerungsoption“ den ersten Satz lesen. Steht dort „beginnt am 01.01.2020, dem Tag der Übergabe“?",
+            "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+          },
+          {
+            "aussage": "Laufzeit und Option",
+            "wert": "zehn Jahre fest, Option einmal fünf Jahre, spätestens zwölf Monate vor Ablauf, Zugang beim Vermieter zählt",
+            "quelle": "m_Teil4_Mietvertrag_03.04.018.pdf",
+            "seite": 1,
+            "stelle": "03.04.018, § 3, Seite 1",
+            "pruefen": "Gleicher Absatz, Sätze 2 bis 4: „zehn Jahre“, „fünf Jahre“, „zwölf Monate vor Ablauf“, „Zugang der Optionserklärung beim Vermieter“.",
+            "original": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+          },
+          {
+            "aussage": "Übergabe laut Protokoll",
+            "wert": "01.01.2020, Übergabe zum Mietbeginn",
+            "quelle": "m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf",
+            "seite": 1,
+            "stelle": "03.13.02.025, Seite 1",
+            "pruefen": "Die Stelle ist gelb markiert. Der Scan hat keine Textschicht, also mit dem Auge lesen: oben „Stuttgart, 01.01.2020“ und der Satz „Übergabe der Mietflächen am 01.01.2020. Anlass war die Übergabe zum Mietbeginn.“",
+            "original": "q_03.13.02.025_2020-01-01_Uebergabeprotokoll_Mietflaeche_Raumlot_Objektmanagement.pdf"
+          },
+          {
+            "aussage": "Mietbeginn laut Briefing (Chronik)",
+            "wert": "06.01.2020, „Signalsteg bezieht die Mietfläche“",
+            "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
+            "seite": 9,
+            "stelle": "Firmenbriefing, Abschnitt 15, Seite 9",
+            "pruefen": "PDF öffnet auf Seite 9, die Stelle ist markiert. In der Chronik (Abschnitt 15, neueste Einträge oben) weit unten den Eintrag „06.01.2020 Signalsteg bezieht die Mietfläche …“ suchen.",
+            "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+          },
+          {
+            "aussage": "Gegenprobe: Briefing Abschnitt 16",
+            "wert": "01.01.2020, Tag der Übergabe",
+            "quelle": "m_Teil4_Firmenbriefing_S9.pdf",
+            "seite": 9,
+            "stelle": "Firmenbriefing, Abschnitt 16, Seite 9",
+            "pruefen": "Gleiche Seite weiter unten, Tabelle „Unser Mietvertrag“: Zeile „Mietbeginn 01.01.2020“. Das Briefing widerspricht sich also selbst.",
+            "original": "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+          },
+          {
+            "aussage": "Ende der festen Zeit",
+            "wert": "31.12.2029",
+            "quelle": "",
+            "stelle": "Rechnung nach § 3",
+            "pruefen": "Selbst zählen: Jahr 1 läuft vom 01.01.2020 bis 31.12.2020, Jahr 10 vom 01.01.2029 bis 31.12.2029."
+          },
+          {
+            "aussage": "Frist der Option",
+            "wert": "31.12.2028",
+            "quelle": "",
+            "stelle": "Rechnung nach § 3",
+            "pruefen": "Gleicher Kalendertag ein Jahr früher als das Ende: 31.12.2029 wird zu 31.12.2028."
+          },
+          {
+            "aussage": "Frist mit Briefing-Datum",
+            "wert": "05.01.2029, also 5 Tage später",
+            "quelle": "",
+            "stelle": "Rechnung",
+            "pruefen": "Ab dem 06.01.2020 endet Jahr 10 am 05.01.2030, die Frist liegt dann am 05.01.2029. Vom 31.12.2028 bis 05.01.2029 sind es 5 Tage (1. bis 5. Januar)."
+          }
+        ]
+      },
+      "folien": "PL_05_Signalsteg_Teil4_Ute.pptx"
+    },
+    {
+      "nr": 5,
+      "person": "marco",
+      "titel": "Empfehlung",
+      "fragen": [
+        "Wie viel Nettomiete bindet sich Signalsteg, wenn die Option für ihre ganze Dauer genutzt wird, und um wie viel € liegt das über derselben Rechnung mit der Miete aus § 4?",
+        "Was hat die Verwaltung dazu geschrieben? Dann Entscheidung A (jetzt zusagen) oder B (offenlassen und begründet mitteilen) in einem Satz."
+      ],
+      "annahmen": "Monatsmiete aus der Rent Roll, ohne weitere Anpassung. Signalsteg will sich nicht früher binden als nötig und nicht, solange eine eigene Forderung offen ist. Ort zeigen: 1. OG, Büro West (MEH-0032), Räume 1073–1082.",
+      "unterlagen": [
+        {
+          "nr": "03.04.018",
+          "titel": "Gewerbemietvertrag MV 02/2019, § 3",
+          "datei": "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "11.12.03.039",
+          "titel": "Rent Roll zum 04.11.2026",
+          "datei": "q_11.12.03.039_2026-11-04_Rent_Roll_Raumlot_Objektmanagement.pdf"
+        },
+        {
+          "nr": "Postfach Nr. 6",
+          "titel": "Mail der Verwaltung vom 03.11.2026 zur Verlängerungsoption",
+          "datei": "q_06_2026-11-03_Mietverhaeltnis_MV_02_2019_Verlaengerungsoption.txt"
+        }
+      ],
+      "pruefen": [
+        "Vertrag § 3: Wie lange läuft die Option (Jahre)?",
+        "Rent Roll 11.12.03.039: Zeile Signalsteg / MEH-0032 suchen, Monatsmiete netto ablesen.",
+        "Bindung selbst rechnen: Monatsmiete × 12 × Optionsjahre. Dasselbe mit der Miete aus § 4. Differenz bilden.",
+        "Mail Nr. 6 lesen: Was nimmt die Verwaltung an, bis wann will sie eine Antwort?",
+        "Entscheidung A/B in der Gruppe mit allen fünf Ergebnissen begründen (Frist aus Teil 4, offene Forderung aus Teil 2).",
+        "Ort im 3D-Modell oder Geschossplan auf der Folie zeigen (1. OG, Büro West, Räume 1073–1082).",
+        "Für die Folie: Dokumentnummer + Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
+      ]
     }
-   ],
-   "pruefen": [
-    "Vertrag § 3: Wie lange läuft die Option (Jahre)?",
-    "Rent Roll 11.12.03.039: Zeile Signalsteg / MEH-0032 suchen, Monatsmiete netto ablesen.",
-    "Bindung selbst rechnen: Monatsmiete × 12 × Optionsjahre. Dasselbe mit der Miete aus § 4. Differenz bilden.",
-    "Mail Nr. 6 lesen: Was nimmt die Verwaltung an, bis wann will sie eine Antwort?",
-    "Entscheidung A/B in der Gruppe mit allen fünf Ergebnissen begründen (Frist aus Teil 4, offene Forderung aus Teil 2).",
-    "Ort im 3D-Modell oder Geschossplan auf der Folie zeigen (1. OG, Büro West, Räume 1073–1082).",
-    "Für die Folie: Dokumentnummer + Seite an jede Zahl, eine Vergleichsstelle KI ↔ Unterlage."
-   ]
-  }
- ],
- "kiTabelle": [
-  {
-   "teil": 1,
-   "person": "ismail",
-   "werkzeug": "",
-   "wofuer": "",
-   "geprueft": ""
-  },
-  {
-   "teil": 2,
-   "person": "petra",
-   "werkzeug": "",
-   "wofuer": "",
-   "geprueft": ""
-  },
-  {
-   "teil": 3,
-   "person": "konrad",
-   "werkzeug": "",
-   "wofuer": "",
-   "geprueft": ""
-  },
-  {
-   "teil": 4,
-   "person": "ute",
-   "werkzeug": "Claude, Projekt mit unseren Unterlagen (Scan als Bild gelesen)",
-   "wofuer": "Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist und Verschiebung berechnet",
-   "geprueft": "_Ute: jede Stelle im Original nachgesehen, Rechnung im Kalender nachgezählt_"
-  },
-  {
-   "teil": 5,
-   "person": "marco",
-   "werkzeug": "",
-   "wofuer": "",
-   "geprueft": ""
-  }
- ],
- "einstieg": [
-  {
-   "h": "1. Wer wir sind",
-   "p": [
-    "Im Kursspiel sind wir die Firma Signalsteg Messtechnik. Signalsteg hat kein eigenes Gebäude, sondern mietet ein Büro: im „Haus am Bogenfeld“ in Stuttgart, 1. Stock, Büro West.",
-    "Das Haus gehört der Firma Kantbogen (die Vermieterin). Um die Verwaltung kümmert sich für Kantbogen die Firma Raumlot. Raumlot schickt die Rechnungen und schreibt uns Briefe."
-   ]
-  },
-  {
-   "h": "2. Der Mietvertrag",
-   "p": [
-    "Signalsteg und Kantbogen haben 2019 einen Mietvertrag unterschrieben. Darin steht unter anderem:"
-   ],
-   "li": [
-    "Die Miete beginnt am 01.01.2020.",
-    "Der Vertrag läuft 10 Jahre fest, also bis Ende 2029. So lange kann keiner kündigen.",
-    "Danach darf Signalsteg allein entscheiden, ob es 5 Jahre länger bleibt (das nennt man Option). Wer verlängern will, muss das spätestens 12 Monate vor Vertragsende schriftlich sagen. Wer zu spät kommt, verliert das Recht.",
-    "Die Miete darf nur steigen, wenn die Preise (der Verbraucherpreisindex) seit Mietbeginn um mehr als 10 % gestiegen sind, und Signalsteg muss das mitgeteilt bekommen."
-   ]
-  },
-  {
-   "h": "3. Was gerade passiert",
-   "li": [
-    "Am 03.11.2026 schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Raumlot will eine Zusage.",
-    "Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen. Unklar ist, ob der Vertrag das erlaubt. Vielleicht hat Signalsteg jahrelang zu viel gezahlt.",
-    "Signalsteg will deshalb nicht blind zusagen. Erst soll geklärt werden: Waren die Erhöhungen erlaubt? Wie viel wurde zu viel gezahlt? Müssen wir uns jetzt überhaupt schon entscheiden?"
-   ]
-  },
-  {
-   "h": "4. Wer was klärt",
-   "li": [
-    "Teil 1, Ismail: Wann durfte die Miete laut Vertrag überhaupt steigen?",
-    "Teil 2, Petra: Wie viel hat Signalsteg 2021 und 2022 zu viel gezahlt?",
-    "Teil 3, Konrad: Stimmt die Darstellung der Mieterhöhungen in unseren Firmenunterlagen?",
-    "Teil 4, Ute: Bis wann muss Signalsteg sich spätestens entscheiden?",
-    "Teil 5, Marco: Soll Signalsteg jetzt zusagen oder abwarten? Das entscheidet die Gruppe gemeinsam."
-   ]
-  },
-  {
-   "h": "5. So läuft die Prüfung ab",
-   "li": [
-    "Jede Person löst ihren Teil mit KI und prüft danach jede Zahl selbst im Original.",
-    "Auf die Folien gehören je Teil: die Zahl mit Rechenweg, der Befund in einem Satz, an jeder Zahl die Fundstelle (Dokumentnummer und Seite) und eine Stelle, an der man die Antwort der KI mit der Unterlage verglichen hat.",
-    "Die letzte Folie zeigt für alle fünf, welches KI-Werkzeug wofür genutzt und wie geprüft wurde.",
-    "Höchstens 12 Folien für die ganze Gruppe, an jedem Teil der Name. Abgabe als PDF und PPTX bis 17.12.2026, 18 Uhr.",
-    "Vortrag am 18.12.: jede Person rund 4 Minuten, zusammen 18 bis 22 Minuten. Danach bekommt jede Person eine Frage zu ihrem Teil und beantwortet sie allein. Laptop mit den Unterlagen mitbringen.",
-    "Es gibt 30 Punkte, 5 hängen an jedem Teil. Bewertet werden richtige Zahl und Befund, Fundstellen, die Prüfung der KI, die Antwort auf die Frage und die Zeit."
-   ]
-  },
-  {
-   "h": "6. Nächste Schritte",
-   "li": [
-    "Alle: euren Teil unten öffnen, die 2 bis 3 Unterlagen holen, mit eurer KI lösen und jede Zahl im Original prüfen.",
-    "Ute: Teil 4 ist als Entwurf fertig, mit Lösungsseite, markierten Quellen, 2 Folien und Sprechtext. Ute prüft und gibt frei.",
-    "11.12.: gemeinsam über Teil 5 entscheiden (zusagen oder abwarten).",
-    "15.12.: alle Folien in eine Datei PL_05_Signalsteg zusammenführen, letzte Folie mit der KI-Tabelle, höchstens 12 Folien.",
-    "16.12.: Probevortrag mit Stoppuhr. 17.12. vor 18 Uhr: PDF und PPTX in 91_Abgabe/Signalsteg_Messtechnik/ ablegen."
-   ]
-  }
- ]
+  ],
+  "kiTabelle": [
+    {
+      "teil": 1,
+      "person": "ismail",
+      "werkzeug": "",
+      "wofuer": "",
+      "geprueft": ""
+    },
+    {
+      "teil": 2,
+      "person": "petra",
+      "werkzeug": "ChatGPT, Projekt mit Originalunterlagen",
+      "wofuer": "Nettomieten berechnet, Vertragsklauseln geprüft, Befund und Kontrollrechnung erstellt.",
+      "geprueft": "KI-seitiger Quellenabgleich und Gegenrechnung; persönliche Originalprüfung noch zu bestätigen."
+    },
+    {
+      "teil": 3,
+      "person": "konrad",
+      "werkzeug": "",
+      "wofuer": "",
+      "geprueft": ""
+    },
+    {
+      "teil": 4,
+      "person": "ute",
+      "werkzeug": "Claude, Projekt mit unseren Unterlagen (Scan als Bild gelesen)",
+      "wofuer": "Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist und Verschiebung berechnet",
+      "geprueft": "_Ute: jede Stelle im Original nachgesehen, Rechnung im Kalender nachgezählt_"
+    },
+    {
+      "teil": 5,
+      "person": "marco",
+      "werkzeug": "",
+      "wofuer": "",
+      "geprueft": ""
+    }
+  ],
+  "einstieg": [
+    {
+      "h": "1. Wer wir sind",
+      "p": [
+        "Im Kursspiel sind wir die Firma Signalsteg Messtechnik. Signalsteg hat kein eigenes Gebäude, sondern mietet ein Büro: im „Haus am Bogenfeld“ in Stuttgart, 1. Stock, Büro West.",
+        "Das Haus gehört der Firma Kantbogen (die Vermieterin). Um die Verwaltung kümmert sich für Kantbogen die Firma Raumlot. Raumlot schickt die Rechnungen und schreibt uns Briefe."
+      ]
+    },
+    {
+      "h": "2. Der Mietvertrag",
+      "p": [
+        "Signalsteg und Kantbogen haben 2019 einen Mietvertrag unterschrieben. Darin steht unter anderem:"
+      ],
+      "li": [
+        "Die Miete beginnt am 01.01.2020.",
+        "Der Vertrag läuft 10 Jahre fest, also bis Ende 2029. So lange kann keiner kündigen.",
+        "Danach darf Signalsteg allein entscheiden, ob es 5 Jahre länger bleibt (das nennt man Option). Wer verlängern will, muss das spätestens 12 Monate vor Vertragsende schriftlich sagen. Wer zu spät kommt, verliert das Recht.",
+        "Die Miete darf nur steigen, wenn die Preise (der Verbraucherpreisindex) seit Mietbeginn um mehr als 10 % gestiegen sind, und Signalsteg muss das mitgeteilt bekommen."
+      ]
+    },
+    {
+      "h": "3. Was gerade passiert",
+      "li": [
+        "Am 03.11.2026 schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Raumlot will eine Zusage.",
+        "Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen. Unklar ist, ob der Vertrag das erlaubt. Vielleicht hat Signalsteg jahrelang zu viel gezahlt.",
+        "Signalsteg will deshalb nicht blind zusagen. Erst soll geklärt werden: Waren die Erhöhungen erlaubt? Wie viel wurde zu viel gezahlt? Müssen wir uns jetzt überhaupt schon entscheiden?"
+      ]
+    },
+    {
+      "h": "4. Wer was klärt",
+      "li": [
+        "Teil 1, Ismail: Wann durfte die Miete laut Vertrag überhaupt steigen?",
+        "Teil 2, Petra: Wie viel hat Signalsteg 2021 und 2022 zu viel gezahlt?",
+        "Teil 3, Konrad: Stimmt die Darstellung der Mieterhöhungen in unseren Firmenunterlagen?",
+        "Teil 4, Ute: Bis wann muss Signalsteg sich spätestens entscheiden?",
+        "Teil 5, Marco: Soll Signalsteg jetzt zusagen oder abwarten? Das entscheidet die Gruppe gemeinsam."
+      ]
+    },
+    {
+      "h": "5. So läuft die Prüfung ab",
+      "li": [
+        "Jede Person löst ihren Teil mit KI und prüft danach jede Zahl selbst im Original.",
+        "Auf die Folien gehören je Teil: die Zahl mit Rechenweg, der Befund in einem Satz, an jeder Zahl die Fundstelle (Dokumentnummer und Seite) und eine Stelle, an der man die Antwort der KI mit der Unterlage verglichen hat.",
+        "Die letzte Folie zeigt für alle fünf, welches KI-Werkzeug wofür genutzt und wie geprüft wurde.",
+        "Höchstens 12 Folien für die ganze Gruppe, an jedem Teil der Name. Abgabe als PDF und PPTX bis 17.12.2026, 18 Uhr.",
+        "Vortrag am 18.12.: jede Person rund 4 Minuten, zusammen 18 bis 22 Minuten. Danach bekommt jede Person eine Frage zu ihrem Teil und beantwortet sie allein. Laptop mit den Unterlagen mitbringen.",
+        "Es gibt 30 Punkte, 5 hängen an jedem Teil. Bewertet werden richtige Zahl und Befund, Fundstellen, die Prüfung der KI, die Antwort auf die Frage und die Zeit."
+      ]
+    },
+    {
+      "h": "6. Nächste Schritte",
+      "li": [
+        "Alle: euren Teil unten öffnen, die 2 bis 3 Unterlagen holen, mit eurer KI lösen und jede Zahl im Original prüfen.",
+        "Ute: Teil 4 ist als Entwurf fertig, mit Lösungsseite, markierten Quellen, 2 Folien und Sprechtext. Ute prüft und gibt frei.",
+        "11.12.: gemeinsam über Teil 5 entscheiden (zusagen oder abwarten).",
+        "15.12.: alle Folien in eine Datei PL_05_Signalsteg zusammenführen, letzte Folie mit der KI-Tabelle, höchstens 12 Folien.",
+        "16.12.: Probevortrag mit Stoppuhr. 17.12. vor 18 Uhr: PDF und PPTX in 91_Abgabe/Signalsteg_Messtechnik/ ablegen."
+      ]
+    }
+  ]
 }
