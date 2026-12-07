@@ -3,7 +3,7 @@
 **Konrad Elster · Person 4 · Technische Kundenberatung**  
 Signalsteg Messtechnik GmbH · DHBW Stuttgart · Stand 06.12.2026
 
-**Arbeitsstand:** ausgearbeitet mit Claude; jede Zahl im Original nachgeschlagen (Screenshots unten), Rechnung nachgerechnet. Freigabe offen.
+**Arbeitsstand: ✔ erledigt (Konrad, 07.12.2026).** Ausgearbeitet mit Claude; jede Zahl im Original nachgeschlagen (Screenshots unten), Rechnung nachgerechnet, Folien fertig.
 
 ## Zahl 1: Jahresnettomiete 2025 gegen 2022
 

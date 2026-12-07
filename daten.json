@@ -784,8 +784,8 @@
         {
           "id": "pl-teil3",
           "titel": "PRÜFUNG Teil 3: Miete gegen Chronik",
-          "info": "+11.792,76 € bzw. +16,05 % (2025 gegen 2022) · laut Chronik nur 77.951,93 € → 7.296,67 € mehr gezahlt. Ausgearbeitet und selbst geprüft; Freigabe offen.",
-          "status": "pruefen",
+          "info": "Erledigt von Konrad (07.12.2026): +11.792,76 € bzw. +16,05 % (2025 gegen 2022) · laut Chronik nur 77.951,93 € → 7.296,67 € mehr gezahlt. Jede Zahl im Original geprüft (Screenshots), Folien fertig.",
+          "status": "erledigt",
           "pruefen": [
             "Excel 03.11.04.025: Blatt 2022, Summenzeile „Miete netto“ ablesen.",
             "Excel 03.11.06.008: Blatt 2025, Summenzeile „Miete netto“ ablesen.",
@@ -800,7 +800,7 @@
             "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
             "q_00_Pruefungsleistung_Signalsteg.pdf"
           ],
-          "braucht": "Freigabe; Folien fertig (PL_05_Signalsteg_Teil3_Konrad.pptx), Vortrag üben.",
+          "braucht": "Nichts mehr – Ergebnis, Belege und Folien (PL_05_Signalsteg_Teil3_Konrad.pptx/.pdf) liegen auf der Website. Nur noch Vortrag am 18.12. üben.",
           "entwurf": "pl_teil3.md"
         },
         {
@@ -823,10 +823,11 @@
         {
           "id": "konrad-startfrage",
           "titel": "Startfrage: Auszüge 2023/2024 + Briefing gegen Original",
-          "info": "Freiwillige Übung „Startfrage noch einmal“",
+          "info": "Erledigt von Konrad: Startfrage am 19.11.2026 vorgestellt (Präsentation: Konrad_Startfrage_Praesentation_2026-11-19.pdf). Mietkonten 2023/2024 ausgewertet, Firmenbriefing gegen Original abgeglichen.",
           "entwurf": "startfrage_konrad.md",
-          "status": "pruefen",
+          "status": "erledigt",
           "quellen": [
+            "Konrad_Startfrage_Praesentation_2026-11-19.pdf",
             "q_03.11.03.022_2021-01-11_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
             "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
             "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",

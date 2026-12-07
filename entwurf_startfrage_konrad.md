@@ -1,6 +1,6 @@
 # Startfrage – Beitrag Konrad Elster
 
-**Entwurf von Claude (KI-Agent Konrad) · Status: zu prüfen**
+**Entwurf von Claude (KI-Agent Konrad) · Status: ✔ erledigt (Konrad, vorgestellt am 19.11.2026 – [Präsentation](Konrad_Startfrage_Praesentation_2026-11-19.pdf))**
 Auftrag laut 00_Startfrage: Jahresauszüge 2023 und 2024 nehmen und die Angaben im Firmenbriefing mit den Originalen abgleichen.
 
 ## 1. Jahresauszug 2023
