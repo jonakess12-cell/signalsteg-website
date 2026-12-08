@@ -470,7 +470,7 @@
         {
           "id": "petra-agent",
           "titel": "KI-Agent Petra einrichten",
-          "info": "Projektanweisung prüfen und ins eigene KI-Projekt übernehmen",
+          "info": "Rollenprofil, Vollmachten und aktueller Prüfungsauftrag am 08.12.2026 abgeglichen; Funktionstest dokumentiert.",
           "entwurf": "agent_petra.md",
           "status": "pruefen",
           "quellen": [
@@ -478,16 +478,17 @@
             "q_Personenbriefing_Petra_Sander.pdf"
           ],
           "pruefen": [
-            "Personenbriefing Petra Sander öffnen (Prüf-Datei): Ausbildung, Eintrittsdatum und Funktion mit dem Abschnitt „Rolle“ vergleichen.",
-            "Abschnitt „Grenzen“ gegen das Personenbriefing halten: Welche Vollmachten hat die Figur wirklich (Unterschrift, Beauftragung)?",
-            "Abschnitt „Gerade gültig“ ist seit 02.12. veraltet – durch die eigene Prüfungsaufgabe (Seite „Prüfung“) ersetzen.",
-            "Text in dein eigenes KI-Projekt kopieren, Briefings hochladen und eine Testfrage stellen: Antwortet die KI mit Fundstelle?"
-          ]
+            "Personenbriefing S. 1–2: Funktion, Eintritt und Qualifikationen abgleichen.",
+            "Keine eigene Freigabegrenze (S. 2); Firmenbriefing S. 13: Marco allein vertretungsberechtigt.",
+            "Aktuellen Prüfungsauftrag und ruhende Aufgaben abgleichen.",
+            "Projektanweisung übernehmen; Testantwort mit Fundstelle § 4 kontrollieren."
+          ],
+          "braucht": "Aktualisierte Anweisung im bestehenden Projekt prüfen/übernehmen und persönlich bestätigen."
         },
         {
           "id": "petra-startfrage",
           "titel": "Startfrage: Auszüge 2020/2021 + Fläche",
-          "info": "Freiwillige Übung „Startfrage noch einmal“",
+          "info": "Freiwillig: 263.644,38 € Gesamtzahlungen 2020/21, 40.699,50 € USt, Fläche 659,28 m². Centabweichung bei USt 2020 dokumentiert.",
           "entwurf": "startfrage_petra.md",
           "status": "pruefen",
           "quellen": [
@@ -500,21 +501,39 @@
             "q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf",
             "q_03.10.02.017_2026-11-03_Flaechenspiegel_Raumlot_Objektmanagement.pdf",
             "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
+          ],
+          "braucht": "Persönliche Stichprobe und freiwillige Freigabe.",
+          "pruefen": [
+            "03.11.03.022, Jahresauszug 2020, B2:E14 und Kopfdaten A8 prüfen.",
+            "03.11.04.006, Jahresauszug 2021, B2:E14 und Kopfdaten A8 prüfen.",
+            "03.10.02.017, S. 1, 1. OG Büro West, Signalsteg mit § 1 abgleichen.",
+            "USt Jan–Jun 2020: 9.221,82 × 0,19 = 1.752,1458; Auszug 1.752,14 €, kaufmännisch gerundet 1.752,15 €. Ursache offen."
           ]
         },
         {
           "id": "petra-skript",
           "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-          "info": "Skript kommt vom Dozenten im Kurschat",
+          "info": "Werkzeuge-Factsheet vom 02.12. ausgewertet; Lernnotizen erstellt.",
           "status": "offen",
-          "braucht": "Das Skript „Arbeitsplatz mit KI“ (PDF aus dem Kurschat) – dann macht Claude eine Zusammenfassung mit den wichtigsten Punkten."
+          "braucht": "Separates Skript „Arbeitsplatz mit KI“ aus dem Kurschat fehlt weiterhin.",
+          "entwurf": "skript_petra.md",
+          "pruefen": [
+            "Lernnotizen mit Factsheet abgleichen.",
+            "Separates Skript beschaffen und ergänzen; bis dahin nicht freigeben."
+          ]
         },
         {
           "id": "petra-protokoll",
           "titel": "Lernprotokoll protokoll_Person2 führen",
-          "info": "Eintrag 1: was ich übernehme, was ich bis wann liefere, eine offene Frage",
-          "status": "offen",
-          "braucht": "Ein paar Stichworte, was du mit der KI gemacht hast – Claude füllt die Vorlage, du ergänzt nur deine Einschätzung."
+          "info": "Lernprotokoll mit Startfrage, Prüfungsteil 2, KI-Arbeitsplatz und Quellen erstellt.",
+          "status": "pruefen",
+          "braucht": "Persönliche Reflexion bestätigen und bei Bedarf an offizielle Vorlage anpassen.",
+          "entwurf": "protokoll_petra.md",
+          "pruefen": [
+            "Einträge mit dem eigenen Arbeitsablauf abgleichen.",
+            "Vorgeschlagene persönliche Reflexion bestätigen oder ändern.",
+            "Offizielle Vorlage aus 0_Allgemein/05_Vorlagen abgleichen, falls verfügbar."
+          ]
         },
         {
           "id": "petra-a015",
