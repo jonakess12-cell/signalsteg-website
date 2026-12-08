@@ -1,6 +1,71 @@
 # Arbeitsplatz mit KI – Lernnotizen Petra
 
-**Stand 08.12.2026 · Vorlesung vom 02.12. und Factsheet ausgewertet.** Grundlagen: 20261203_Werkzeuge_Factsheet.pdf, S. 1, und 20261202_Vorlesungsskript_Vom-Arbeitsplatz-zur-Prüfungsleistung.pdf (29 Seiten), insbesondere S. 4, 10–11, 13–21 und 24–28. Das frühere, auf S. 4 und 11 ausdrücklich als Skript 2 bezeichnete Arbeitsplatzskript liegt weiterhin nicht separat vor.
+**Stand 08.12.2026 · Alle drei Kursunterlagen KI-seitig ausgewertet; persönliche Durcharbeitung offen.**
+
+Grundlagen: Skript 2, 20261120_Input_Arbeitsplatz_mit_KI.pdf (40 Seiten, laut Titelfolie zur Sitzung vom 19.11.2026); Vorlesung vom 02.12.2026 (29 Seiten); Werkzeuge-Factsheet (Stand 02.12.2026).
+
+## Skript 2 – Euer Arbeitsplatz mit KI
+
+### 1. Wo wir stehen (S. 4–6)
+
+Ziel ist ein nachvollziehbarer Arbeitsprozess: Ergebnis mit Rechnung und Quelle, erste und geprüfte KI-Antwort vergleichen, Grenzen der Unterlagen nennen. Vier Stufen: 1 Chat, 2 Projekt mit festen Anweisungen und Dateien, 3 angebundener Ordner mit lesendem und schreibendem KI-Zugriff, 4 wiederverwendbare bzw. geplante Abläufe. Erwartet war Stufe 2 bis 02.12.; Stufe 3 ausprobieren, wenn möglich; Stufe 4 freiwillig. Petra arbeitet in einem Projekt (Stufe 2); Lesen und Schreiben im GitHub-Repository wurde praktisch erprobt (Aspekt von Stufe 3). Anbindung des vorgesehenen privaten SharePoint-Gruppenspeichers ist nicht nachgewiesen.
+
+### 2. Ein Weg durch den Auftrag (S. 8–14)
+
+Vorschlag in zehn Schritten: Daten beschaffen, Überblick über den Index, Firmenbeziehungen klären, Teilfragen einzeln bearbeiten, Originale gegenlesen, Ergebnisse festhalten, Vorlage holen, Gliederung entwickeln, Folien ausarbeiten und gegenlesen, Arbeitsstand fortschreiben. Bei Abweichung gilt das Original (S. 11). Erste KI-Antwort aufheben (S. 24).
+
+Anwendung Teil 2: Drei Originalunterlagen gezielt ausgewählt; §§ 4–5 und Nettomietspalten getrennt ausgewertet; Rechnung gegen Jahresbeträge geprüft; Originalvergleich am 08.12. persönlich bestätigt; Entwurf und KI-Zeile aktualisiert; zwei Folien im Gruppenstil erstellt.
+
+### 3. Arbeitsplatz der Firma (S. 16–19)
+
+| Soll laut Skript | Ist / Handlungsbedarf Signalsteg |
+|---|---|
+| START: Firma, Rollen, Arbeitsregeln | Rollenbezogene Anweisungen vorhanden; gesonderte aktuelle START-Datei im privaten Gruppenordner nicht einsehbar. |
+| Gedaechtnis_der_Gruppe: Ergebnisse, Entscheidungen, Quellen, offene Fragen | CLAUDE.md und strukturierte Entwürfe im Repository vorhanden; gemeinsamen verbindlichen Stand in SharePoint abgleichen. |
+| quellen: unveränderte Originale | Für Teil 2 Originalunterlagen verwendet; private gemeinsame Ablage und Trennung von Bearbeitungen prüfen. |
+| arbeit / ergebnisse | Entwürfe und Freigaben logisch getrennt; fertige Teil-2-Folien lokal vorhanden, Gruppen-Endfassung noch zusammenzuführen. |
+| briefings | Wiederverwendbare Projektanweisung vorhanden; separate aufgabenspezifische Briefings gemäß S. 22 sinnvoll. |
+| protokoll_Person1 bis 5 | Entwurf Person 2 erstellt; persönliche Reflexion und offizielle Vorlage noch abgleichen. |
+| Fassungen nachvollziehbar | Git-Commitverlauf vorhanden; Datums-/Versionsnamen bei Abgabedokumenten nach Kursvorgabe. |
+
+**Wesentliche Abweichung (S. 17):** Der vorgesehene Gruppenspeicher soll nur für die fünf Gruppenmitglieder sichtbar sein. Ein öffentliches GitHub-Repository erfüllt diese Vertraulichkeitsvorgabe nicht. Empfehlung: Mit der Gruppe Zugriffsrechte klären, Originale, Zwischenstände und interne Rollenbriefings ausschließlich berechtigt im privaten Gruppenspeicher führen. Öffentliche Veröffentlichung nur nach ausdrücklicher Berechtigung. Keine Änderung der Repository-Sichtbarkeit ohne Abstimmung.
+
+### 4. Kontext und Briefing (S. 21–24)
+
+Dauerhafte Regeln in der Projektanweisung; veränderlicher Arbeitsstand im Gedächtnis; nur der jeweilige Auftrag im Briefing. Ein gutes Briefing umfasst Lage, Ziel, Unterlagen, Form und Grenzen. Neue Arbeitsschritte in einem Projektchat beginnen und kurze Abschlussnotiz mit Ergebnissen, Quellen, offenen Punkten und nächstem Schritt in der gemeinsamen Ablage sichern. Eine Person pflegt den verbindlichen Gruppenstand, alle nutzen dieselbe Fassung.
+
+Wiederverwendbares Briefing Teil 2:
+- Lage: Petra verantwortet Standortkosten.
+- Ziel: Mehrzahlungen 2021/22, Prozentabweichung 2022 und Nachweis nach § 5.
+- Unterlagen: ausschließlich 03.04.018, 03.11.04.006, 03.11.04.025.
+- Form: Ausgangszahlen, Rechenweg, Befund, konkrete Fundstellen und KI-Originalvergleich.
+- Grenzen: nur Nettomiete und 12 Monate je Jahr, nichts erfinden, fehlender Nachweis ist kein gesicherter Rückzahlungsanspruch.
+
+### 5. Präsentation (S. 26–29)
+
+Eine klare Aussage je Folie, Zahl und Fundstelle, kurze natürliche Sätze, wenig Gestaltungselemente, keine überflüssigen Platzhalter. Jede Person erklärt frei, was sie selbst geprüft hat. Inhalt vor Gestaltung. Teil-2-Folien im einheitlichen Gruppenstil liegen vor; tatsächlichen Namen ergänzen und Probevortrag durchführen. Die konkrete Abgabe richtet sich nach dem neueren Prüfungsauftrag vom 02.12.
+
+### 6. Was noch geht (S. 31–34)
+
+Wiederkehrende Schritte können als Skill (Anleitung als Datei) gespeichert werden. Agenten bearbeiten mehrstufige Aufträge; vor Einrichtung Wiederholbarkeit, Prüfbarkeit und Kontingent abwägen. Optionale Funktionen sind nicht erforderlich. Anbieterübersicht auf S. 31 ist eine zeitgebundene Kursangabe, keine aktuelle Produktprüfung.
+
+### 7. Erwartungen und Selbsttest (S. 36–39)
+
+Erwartet: Arbeitsplatz weiterentwickeln und Skript durcharbeiten. Die drei Übungen (Startfrage, Zählerfehler, Akte Abfluss) waren freiwillig. Alte Aufgabenblätter werden nicht allein durch dieses Skript reaktiviert. Bei fehlenden Unterlagen zuerst Index prüfen, dann mit Fundstelle im Kurschat fragen.
+
+| Selbsttest S. 38 | Antwortentwurf aus dokumentiertem Arbeitsablauf |
+|---|---|
+| Was musste neu erklärt werden? | Die konkrete Teilfrage, die drei Quellen, die persönliche Bestätigung. |
+| Was war wiederverwendbar? | Projektkontext, Rollenbriefing, Quellen und Rechenmethodik aus der Startfrage. |
+| Abstimmung? | Einheitliche Foliengestaltung, Aufgabenaufteilung, gemeinsame KI-Tabelle. |
+| Dateitransfer? | Gemeinsames Repository für Entwürfe und Freigaben; PowerPoint als Datei; SharePoint-Zugriff durch KI nicht bestätigt. |
+| Was gehört in die Projektanweisung? | Quellenregel, Nachweisgrenze, Trennung von Entwurf und persönlicher Freigabe, Abschlussnotiz. |
+| Zeitaufwand? | Nicht gemessen; keine Dauer erfinden. |
+| Was künftig vereinfachen? | Wiederverwendbare Briefings, Quellen-Checkliste und Arbeitsstand automatisch als Entwurf fortschreiben; Freigabe bleibt persönlich. |
+
+Selbsttest durch den Bearbeiter persönlich bestätigen oder anpassen.
+
+
 
 ## Kernaussagen des Factsheets
 
@@ -69,4 +134,4 @@ Maximal 30 Gruppenpunkte. Kein tatsächliches Prüfungsergebnis vorwegnehmen. We
 
 ### Offene Fragen und Grenzen
 
-Die Vorlesungsfolien nennen auf S. 13, 17 und 20 maximal zwölf Folien, ohne ausdrückliche Deckblatt-Ausnahme. Mündlich mitgeteilte Abweichung zur Deckblattzählung gegebenenfalls bei der Fragestunde bestätigen. Die Markt- und Rechtsnachrichten S. 5–8 sind kursbezogene Angaben vom 02.12.; nicht unabhängig überprüft. Das frühere Skript 2 bleibt als separate Quelle offen. Keine vollständige persönliche Durcharbeitung des Skripts durch den Bearbeiter behaupten.
+Die Vorlesungsfolien nennen auf S. 13, 17 und 20 maximal zwölf Folien, ohne ausdrückliche Deckblatt-Ausnahme. Mündlich mitgeteilte Abweichung zur Deckblattzählung gegebenenfalls bei der Fragestunde bestätigen. Die Markt- und Rechtsnachrichten S. 5–8 sind kursbezogene Angaben vom 02.12.; nicht unabhängig überprüft. Skript 2 liegt nun vollständig vor und ist KI-seitig ausgewertet. Persönliche Durcharbeitung und Bestätigung des Selbsttests bleiben offen.
