@@ -9,16 +9,44 @@
    "h": "Die Gruppenaufgabe verstehen",
    "ziel": "Du weißt, welche Frage die ganze Gruppe beantworten soll und wer welchen Teil macht.",
    "bloecke": [
-    { "typ": "p", "t": "Signalsteg mietet ein Büro im Haus am Bogenfeld. Vermieterin ist **Kantbogen**, die Verwaltung macht **Raumlot**. Der Mietvertrag läuft 10 Jahre fest (bis Ende 2029). Danach darf Signalsteg **einmal um 5 Jahre verlängern** – das heißt „Option“." },
-    { "typ": "p", "t": "Am **03.11.2026** schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen, und es ist unklar, ob der Vertrag das erlaubt." },
-    { "typ": "kasten", "t": "**Die Frage an die Gruppe:** Waren die Mieterhöhungen 2021–2025 erlaubt? Wie viel wurde zu viel gezahlt? Und soll Signalsteg die Verlängerung **jetzt zusagen (A)** oder **offenlassen (B)**?" },
-    { "typ": "teile" },
-    { "typ": "li", "items": [
-     "**Abgabe:** 17.12.2026 bis 18:00 Uhr, höchstens 12 Folien für alle zusammen, als PDF und PPTX.",
-     "**Vortrag:** 18.12.2026, jede Person rund 4 Minuten. Danach bekommt jede Person **eine Frage zu ihrem Teil** und antwortet allein.",
-     "**Bewertung:** 30 Punkte, davon hängen 5 an deinem Teil (Ergebnis, Fundstellen, Prüfung der KI, Antwort auf die Frage, Zeit)."
-    ] },
-    { "typ": "links", "items": [ ["Auftrag als PDF (Original)", "q_00_Pruefungsleistung_Signalsteg.pdf", 1], ["Alle Teile auf der Prüfungsseite", "#/pruefung", 0] ] }
+    {
+     "typ": "p",
+     "t": "Signalsteg mietet ein Büro im Haus am Bogenfeld. Vermieterin ist **Kantbogen**, die Verwaltung macht **Raumlot**. Der Mietvertrag läuft 10 Jahre fest (bis Ende 2029). Danach darf Signalsteg **einmal um 5 Jahre verlängern** – das heißt „Option“."
+    },
+    {
+     "typ": "p",
+     "t": "Am **03.11.2026** schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen, und es ist unklar, ob der Vertrag das erlaubt."
+    },
+    {
+     "typ": "kasten",
+     "t": "**Die Frage an die Gruppe:** Waren die Mieterhöhungen 2021–2025 erlaubt? Wie viel wurde zu viel gezahlt? Und soll Signalsteg die Verlängerung **jetzt zusagen (A)** oder **offenlassen (B)**?"
+    },
+    {
+     "typ": "teile"
+    },
+    {
+     "typ": "li",
+     "items": [
+      "**Abgabe:** 17.12.2026 bis 18:00 Uhr, höchstens 12 Folien für alle zusammen, als PDF und PPTX.",
+      "**Vortrag:** 18.12.2026, jede Person rund 4 Minuten. Danach bekommt jede Person **eine Frage zu ihrem Teil** und antwortet allein.",
+      "**Bewertung:** 30 Punkte, davon hängen 5 an deinem Teil (Ergebnis, Fundstellen, Prüfung der KI, Antwort auf die Frage, Zeit)."
+     ]
+    },
+    {
+     "typ": "links",
+     "items": [
+      [
+       "Auftrag als PDF (Original)",
+       "q_00_Pruefungsleistung_Signalsteg.pdf",
+       1
+      ],
+      [
+       "Alle Teile auf der Prüfungsseite",
+       "#/pruefung",
+       0
+      ]
+     ]
+    }
    ]
   },
   {
@@ -26,11 +54,24 @@
    "h": "Deine Aufgabe: Teil 4 „Frist der Option“",
    "ziel": "Du kannst die zwei Fragen deines Teils in eigenen Worten sagen.",
    "bloecke": [
-    { "typ": "p", "t": "Ute ist bei Signalsteg für **Qualitätskoordination** zuständig: Sie prüft Fristen und ob Dokumente stimmen. Deshalb bekommt sie die Frist." },
-    { "typ": "fragen" },
-    { "typ": "kasten", "t": "**Rechenregel aus dem Auftrag:** Ab dem Beginn im Vertrag zählen. Die feste Zeit endet am letzten Tag des 10. Jahres. Die Frist endet am gleichen Kalendertag **ein Jahr früher**." },
-    { "typ": "p", "t": "**Du brauchst nur diese 3 Unterlagen:**" },
-    { "typ": "unterlagen" }
+    {
+     "typ": "p",
+     "t": "Ute ist bei Signalsteg für **Qualitätskoordination** zuständig: Sie prüft Fristen und ob Dokumente stimmen. Deshalb bekommt sie die Frist."
+    },
+    {
+     "typ": "fragen"
+    },
+    {
+     "typ": "kasten",
+     "t": "**Rechenregel aus dem Auftrag:** Ab dem Beginn im Vertrag zählen. Die feste Zeit endet am letzten Tag des 10. Jahres. Die Frist endet am gleichen Kalendertag **ein Jahr früher**."
+    },
+    {
+     "typ": "p",
+     "t": "**Du brauchst nur diese 3 Unterlagen:**"
+    },
+    {
+     "typ": "unterlagen"
+    }
    ]
   },
   {
@@ -38,19 +79,56 @@
    "h": "Was dein Teil mit den anderen zu tun hat",
    "ziel": "Du kannst erklären, warum Teil 4 für die Entscheidung der Gruppe wichtig ist.",
    "bloecke": [
-    { "typ": "fluss", "items": [
-     ["Teil 1–3: Geld", "Ismail, Petra, Konrad klären, ob die Erhöhungen erlaubt waren und wie viel zu viel gezahlt wurde."],
-     ["Teil 4: Zeit", "Du klärst, **wie lange Signalsteg mit der Antwort warten darf**."],
-     ["Teil 5: Entscheidung", "Marco nimmt beides und empfiehlt: jetzt zusagen (A) oder offenlassen (B)."]
-    ] },
-    { "typ": "tabelle", "kopf": ["Wer", "Was dein Ergebnis für sie bedeutet"], "zeilen": [
-     ["**Marco (Teil 5)**", "Braucht deine Frist direkt: Sie steht im Auftrag als Grund für die Entscheidung. Bis zum 31.12.2028 sind es noch gut 2 Jahre, also **muss Signalsteg heute nicht zusagen**. Das stützt Option B – entscheiden tut aber die Gruppe am 11.12."],
-     ["**Konrad (Teil 3)**", "Nutzt dieselbe Quelle wie du: die **Chronik im Firmenbriefing, Abschnitt 15**. Du hast dort einen falschen Mietbeginn gefunden (06.01. statt 01.01.2020). Sag Konrad Bescheid: Die Chronik ist keine verlässliche Quelle."],
-     ["**Petra (Teil 2)**", "Findet heraus, ob Signalsteg Geld zurückfordern kann. Solange so eine Forderung offen ist, will Signalsteg sich nicht binden – deine Frist zeigt, dass dafür Zeit ist."],
-     ["**Ismail (Teil 1)**", "Kein direkter Bezug. Ismail nutzt wie du den Mietvertrag (dort § 5, du § 3)."],
-     ["**Alle**", "Deine 2 Folien kommen in die gemeinsame Datei PL_05_Signalsteg (max. 12 Folien). Deine Zeile kommt in die **KI-Tabelle auf der letzten Folie**."]
-    ] },
-    { "typ": "kasten", "t": "**Merksatz für den Vortrag:** „Die Teile 1 bis 3 klären das Geld, mein Teil klärt die Zeit. Weil die Frist erst am 31.12.2028 endet, kann Signalsteg erst die Forderung klären und muss Raumlot heute nicht zusagen.“" }
+    {
+     "typ": "fluss",
+     "items": [
+      [
+       "Teil 1–3: Geld",
+       "Ismail, Petra, Konrad klären, ob die Erhöhungen erlaubt waren und wie viel zu viel gezahlt wurde."
+      ],
+      [
+       "Teil 4: Zeit",
+       "Du klärst, **wie lange Signalsteg mit der Antwort warten darf**."
+      ],
+      [
+       "Teil 5: Entscheidung",
+       "Marco nimmt beides und empfiehlt: jetzt zusagen (A) oder offenlassen (B)."
+      ]
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Wer",
+      "Was dein Ergebnis für sie bedeutet"
+     ],
+     "zeilen": [
+      [
+       "**Marco (Teil 5)**",
+       "Braucht deine Frist direkt: Sie steht im Auftrag als Grund für die Entscheidung. Bis zum 31.12.2028 sind es noch gut 2 Jahre, also **muss Signalsteg heute nicht zusagen**. Das stützt Option B – entscheiden tut aber die Gruppe am 11.12."
+      ],
+      [
+       "**Konrad (Teil 3)**",
+       "Nutzt dieselbe Quelle wie du: die **Chronik im Firmenbriefing, Abschnitt 15**. Du hast dort einen falschen Mietbeginn gefunden (06.01. statt 01.01.2020). Sag Konrad Bescheid: Die Chronik ist keine verlässliche Quelle."
+      ],
+      [
+       "**Petra (Teil 2)**",
+       "Findet heraus, ob Signalsteg Geld zurückfordern kann. Solange so eine Forderung offen ist, will Signalsteg sich nicht binden – deine Frist zeigt, dass dafür Zeit ist."
+      ],
+      [
+       "**Ismail (Teil 1)**",
+       "Kein direkter Bezug. Ismail nutzt wie du den Mietvertrag (dort § 5, du § 3)."
+      ],
+      [
+       "**Alle**",
+       "Deine 2 Folien kommen in die gemeinsame Datei PL_05_Signalsteg (max. 12 Folien). Deine Zeile kommt in die **KI-Tabelle auf der letzten Folie**."
+      ]
+     ]
+    },
+    {
+     "typ": "kasten",
+     "t": "**Merksatz für den Vortrag:** „Die Teile 1 bis 3 klären das Geld, mein Teil klärt die Zeit. Weil die Frist erst am 31.12.2028 endet, kann Signalsteg erst die Forderung klären und muss Raumlot heute nicht zusagen.“"
+    }
    ]
   },
   {
@@ -58,25 +136,65 @@
    "h": "Die Lösung verstehen",
    "ziel": "Du kannst das Ergebnis und den Rechenweg ohne Zettel erklären.",
    "bloecke": [
-    { "typ": "kasten", "gross": 1, "t": "Die Erklärung zur Verlängerung muss **spätestens am 31.12.2028** beim Vermieter angekommen sein." },
-    { "typ": "zeitstrahl", "punkte": [
-     ["01.01.2020", "Mietbeginn (Vertrag § 3 und Übergabeprotokoll)", ""],
-     ["31.12.2028", "Letzter Tag für die Optionserklärung", "frist"],
-     ["31.12.2029", "Ende der 10 festen Jahre", ""],
-     ["31.12.2034", "Ende, wenn Signalsteg verlängert (+5 Jahre)", "grau"]
-    ] },
-    { "typ": "p", "t": "**Rechenweg in 3 Sätzen:**" },
-    { "typ": "ol", "items": [
-     "Die Miete beginnt am **01.01.2020** (Vertrag § 3, Seite 1; Übergabeprotokoll, Seite 1).",
-     "10 Jahre fest: Jahr 1 geht vom 01.01.2020 bis 31.12.2020, Jahr 10 vom 01.01.2029 bis **31.12.2029**.",
-     "Die Frist liegt am gleichen Kalendertag ein Jahr früher: **31.12.2028**."
-    ] },
-    { "typ": "kasten", "warn": 1, "t": "**Der Stolperstein:** Im Firmenbriefing steht in der Chronik (Abschnitt 15, Seite 9) der **06.01.2020**. Wer damit rechnet, kommt auf den **05.01.2029**, also **5 Tage zu spät** – und Signalsteg würde die Option verlieren. Auf derselben Seite (Abschnitt 16) steht wieder der 01.01.2020: Das Briefing widerspricht sich selbst." },
-    { "typ": "p", "t": "**Befund in einem Satz:** Vertrag und Übergabeprotokoll nennen den 01.01.2020, die Chronik im Firmenbriefing weicht mit dem 06.01.2020 um 5 Tage ab." },
-    { "typ": "li", "items": [
-     "**Was heißt „Zugang“?** Die Erklärung muss beim Vermieter **angekommen** sein. Abschicken reicht nicht. Das Risiko trägt Signalsteg.",
-     "**Praxis-Tipp (nicht nötig für die Folie):** Der 31.12.2028 ist ein Sonntag. Die Erklärung also rechtzeitig vorher per Einschreiben schicken."
-    ] }
+    {
+     "typ": "kasten",
+     "gross": 1,
+     "t": "Die Erklärung zur Verlängerung muss **spätestens am 31.12.2028** beim Vermieter angekommen sein."
+    },
+    {
+     "typ": "zeitstrahl",
+     "punkte": [
+      [
+       "01.01.2020",
+       "Mietbeginn (Vertrag § 3 und Übergabeprotokoll)",
+       ""
+      ],
+      [
+       "31.12.2028",
+       "Letzter Tag für die Optionserklärung",
+       "frist"
+      ],
+      [
+       "31.12.2029",
+       "Ende der 10 festen Jahre",
+       ""
+      ],
+      [
+       "31.12.2034",
+       "Ende, wenn Signalsteg verlängert (+5 Jahre)",
+       "grau"
+      ]
+     ]
+    },
+    {
+     "typ": "p",
+     "t": "**Rechenweg in 3 Sätzen:**"
+    },
+    {
+     "typ": "ol",
+     "items": [
+      "Die Miete beginnt am **01.01.2020** (Vertrag § 3, Seite 1; Übergabeprotokoll, Seite 1).",
+      "10 Jahre fest: Jahr 1 geht vom 01.01.2020 bis 31.12.2020, Jahr 10 vom 01.01.2029 bis **31.12.2029**.",
+      "Die Frist liegt am gleichen Kalendertag ein Jahr früher: **31.12.2028**."
+     ]
+    },
+    {
+     "typ": "kasten",
+     "warn": 1,
+     "t": "**Der Stolperstein:** Im Firmenbriefing steht in der Chronik (Abschnitt 15, Seite 9) der **06.01.2020**. Wer damit rechnet, kommt auf den **05.01.2029**, also **5 Tage zu spät** – und Signalsteg würde die Option verlieren. Auf derselben Seite (Abschnitt 16) steht wieder der 01.01.2020: Das Briefing widerspricht sich selbst."
+    },
+    {
+     "typ": "p",
+     "t": "**Befund in einem Satz:** Vertrag und Übergabeprotokoll nennen den 01.01.2020, die Chronik im Firmenbriefing weicht mit dem 06.01.2020 um 5 Tage ab."
+    },
+    {
+     "typ": "li",
+     "items": [
+      "**Was heißt „Zugang“?** Die Erklärung muss beim Vermieter **angekommen** sein. Abschicken reicht nicht. Das Risiko trägt Signalsteg.",
+      "**Praxis-Tipp (nicht nötig für die Folie):** Der 31.12.2028 ist ein Sonntag. Die Erklärung also rechtzeitig vorher per Einschreiben schicken.",
+      "**Zweiter Stolperstein (für Fragen am 18.12.):** Im [Mietvertrag, Seite 3](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=3) hat nur Jonas Heller (Vermieterseite) unterschrieben. Bei Marco Schaper steht nur der Name, eine Unterschrift fehlt – auch in der Word-Fassung. Das Firmenbriefing behauptet dagegen, Marco habe unterschrieben und der Scan sei unterschrieben. Ob unsere eigene Ausfertigung unterschrieben ist, lässt sich mit den Unterlagen nicht belegen. Die als Anlage 5 genannte „Heilungsklausel“ liegt nicht vor. **Für deine Rechnung ändert das nichts**, weil der Auftrag vorgibt, ab dem Beginn im Vertrag zu zählen."
+     ]
+    }
    ]
   },
   {
@@ -84,15 +202,48 @@
    "h": "Die Lösung selbst prüfen",
    "ziel": "Du hast jede Stelle mit eigenen Augen im Original gesehen. Erst dann darfst du auf der Folie „stimmt“ schreiben.",
    "bloecke": [
-    { "typ": "p", "t": "Die Lösungsseite zeigt **8 Punkte**. Jeder Punkt hat einen Knopf, der die Quelle **gelb markiert auf der richtigen Seite** öffnet. Du schaust nach und setzt den Haken. Dauer: etwa 30 Minuten." },
-    { "typ": "links", "items": [ ["Lösungsseite öffnen und 8 Punkte abhaken", "#/loesung/4", 1] ] },
-    { "typ": "p", "t": "**Markierte Quellen** (Stelle gelb hervorgehoben):" },
-    { "typ": "links", "items": [
-     ["Mietvertrag § 3, Seite 1", "m_Teil4_Mietvertrag_03.04.018.pdf#page=1", 0],
-     ["Übergabeprotokoll, Seite 1", "m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf#page=1", 0],
-     ["Firmenbriefing, Seite 9", "m_Teil4_Firmenbriefing_S9.pdf#page=9", 0]
-    ] },
-    { "typ": "kasten", "t": "**Achtung beim Übergabeprotokoll:** Es ist ein Scan ohne Text. Das Datum musst du **mit dem Auge** lesen. Genau das ist deine „Vergleichsstelle“: Was hat die KI gesagt – was steht wirklich da – stimmt es?" }
+    {
+     "typ": "p",
+     "t": "Die Lösungsseite zeigt **8 Punkte**. Jeder Punkt hat einen Knopf, der die Quelle **gelb markiert auf der richtigen Seite** öffnet. Du schaust nach und setzt den Haken. Dauer: etwa 30 Minuten."
+    },
+    {
+     "typ": "links",
+     "items": [
+      [
+       "Lösungsseite öffnen und 8 Punkte abhaken",
+       "#/loesung/4",
+       1
+      ]
+     ]
+    },
+    {
+     "typ": "p",
+     "t": "**Markierte Quellen** (Stelle gelb hervorgehoben):"
+    },
+    {
+     "typ": "links",
+     "items": [
+      [
+       "Mietvertrag § 3, Seite 1",
+       "m_Teil4_Mietvertrag_03.04.018.pdf#page=1",
+       0
+      ],
+      [
+       "Übergabeprotokoll, Seite 1",
+       "m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf#page=1",
+       0
+      ],
+      [
+       "Firmenbriefing, Seite 9",
+       "m_Teil4_Firmenbriefing_S9.pdf#page=9",
+       0
+      ]
+     ]
+    },
+    {
+     "typ": "kasten",
+     "t": "**Achtung beim Übergabeprotokoll:** Es ist ein Scan ohne Text. Das Datum musst du **mit dem Auge** lesen. Genau das ist deine „Vergleichsstelle“: Was hat die KI gesagt – was steht wirklich da – stimmt es?"
+    }
    ]
   },
   {
@@ -100,22 +251,86 @@
    "h": "Folien und Vortrag vorbereiten",
    "ziel": "Du kannst deine 2 Folien in rund 4 Minuten frei vortragen und die typischen Fragen allein beantworten.",
    "bloecke": [
-    { "typ": "links", "items": [ ["Folien herunterladen (PPTX)", "PL_05_Signalsteg_Teil4_Ute.pptx", 1], ["Folien als PDF ansehen", "PL_05_Signalsteg_Teil4_Ute.pdf", 0] ] },
-    { "typ": "tabelle", "kopf": ["Folie", "Inhalt", "Zeit"], "zeilen": [
-     ["1", "Die 3 Unterlagen mit Datum und Fundstelle, groß die Frist 31.12.2028, darunter der Rechenweg und der Befund", "ca. 2,5 Min."],
-     ["2", "Links: So bin ich vorgegangen. Rechts: Vergleich KI ↔ Unterlage ↔ Urteil", "ca. 1,5 Min."]
-    ] },
-    { "typ": "p", "t": "**Sprechtext** steht in PowerPoint unter jeder Folie in den Notizen und im [Entwurf, Abschnitt 7](#/entwurf/pl_teil4.md). In eigene Worte bringen!" },
-    { "typ": "p", "t": "**Fragen, die am 18.12. kommen können:**" },
-    { "typ": "tabelle", "kopf": ["Frage", "Deine Antwort"], "zeilen": [
-     ["Woher kommen die 10 Jahre?", "Mietvertrag 03.04.018, § 3, Seite 1: „läuft fest über zehn Jahre“."],
-     ["Warum nicht ab dem 6. Januar?", "Der Auftrag sagt: ab dem Beginn im Vertrag zählen. Das Übergabeprotokoll bestätigt den 1. Januar."],
-     ["Was heißt „Zugang beim Vermieter“?", "Die Erklärung muss angekommen sein. Abschicken reicht nicht."],
-     ["Wer ist der Vermieter?", "Kantbogen Bestand GmbH, vertreten durch Raumlot."],
-     ["Bis wann ginge die Verlängerung?", "5 Jahre länger, also bis 31.12.2034."],
-     ["Zeig die Zahl im Original!", "Mietvertrag öffnen, § 3 auf Seite 1: „beginnt am 01.01.2020“."]
-    ] },
-    { "typ": "p", "t": "**Deine Zeile für die KI-Tabelle (letzte Folie):** Claude, Projekt mit unseren Unterlagen · Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist berechnet · Jede Stelle im Original nachgelesen, Scan selbst gelesen, Frist im Kalender nachgezählt." }
+    {
+     "typ": "links",
+     "items": [
+      [
+       "Folien herunterladen (PPTX)",
+       "PL_05_Signalsteg_Teil4_Ute.pptx",
+       1
+      ],
+      [
+       "Folien als PDF ansehen",
+       "PL_05_Signalsteg_Teil4_Ute.pdf",
+       0
+      ]
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Folie",
+      "Inhalt",
+      "Zeit"
+     ],
+     "zeilen": [
+      [
+       "1",
+       "Die 3 Unterlagen mit Datum und Fundstelle, groß die Frist 31.12.2028, darunter der Rechenweg und der Befund",
+       "ca. 2,5 Min."
+      ],
+      [
+       "2",
+       "Links: So bin ich vorgegangen. Rechts: Vergleich KI ↔ Unterlage ↔ Urteil",
+       "ca. 1,5 Min."
+      ]
+     ]
+    },
+    {
+     "typ": "p",
+     "t": "**Sprechtext** steht in PowerPoint unter jeder Folie in den Notizen und im [Entwurf, Abschnitt 7](#/entwurf/pl_teil4.md). In eigene Worte bringen!"
+    },
+    {
+     "typ": "p",
+     "t": "**Fragen, die am 18.12. kommen können:**"
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Frage",
+      "Deine Antwort"
+     ],
+     "zeilen": [
+      [
+       "Woher kommen die 10 Jahre?",
+       "Mietvertrag 03.04.018, § 3, Seite 1: „läuft fest über zehn Jahre“."
+      ],
+      [
+       "Warum nicht ab dem 6. Januar?",
+       "Der Auftrag sagt: ab dem Beginn im Vertrag zählen. Das Übergabeprotokoll bestätigt den 1. Januar."
+      ],
+      [
+       "Was heißt „Zugang beim Vermieter“?",
+       "Die Erklärung muss angekommen sein. Abschicken reicht nicht."
+      ],
+      [
+       "Wer ist der Vermieter?",
+       "Kantbogen Bestand GmbH, vertreten durch Raumlot."
+      ],
+      [
+       "Bis wann ginge die Verlängerung?",
+       "5 Jahre länger, also bis 31.12.2034."
+      ],
+      [
+       "Zeig die Zahl im Original!",
+       "Mietvertrag öffnen, § 3 auf Seite 1: „beginnt am 01.01.2020“."
+      ]
+     ]
+    },
+    {
+     "typ": "p",
+     "t": "**Deine Zeile für die KI-Tabelle (letzte Folie):** Claude, Projekt mit unseren Unterlagen · Daten aus Vertrag, Protokoll und Briefing herausgesucht, Frist berechnet · Jede Stelle im Original nachgelesen, Scan selbst gelesen, Frist im Kalender nachgezählt."
+    }
    ]
   },
   {
@@ -123,22 +338,46 @@
    "h": "Freigeben und an die Gruppe geben",
    "ziel": "Dein Teil ist freigegeben und liegt bei der Person, die die Gesamtdatei baut.",
    "bloecke": [
-    { "typ": "ol", "items": [
-     "Im [Ute-Protokoll](#/entwurf/protokoll_ute.md) die _kursiven_ Felder mit deiner eigenen Einschätzung ausfüllen (das Urteil bei der Vergleichsstelle).",
-     "Im [Entwurf Teil 4](#/entwurf/pl_teil4.md) oben auf **„Freigeben“** klicken und auf GitHub **„Commit changes“**.",
-     "Deine 2 Folien und die Zeile für die KI-Tabelle an die Person schicken, die am **15.12.** die Gesamtdatei PL_05_Signalsteg baut.",
-     "Konrad Bescheid geben: Die Chronik im Firmenbriefing hat einen falschen Mietbeginn."
-    ] }
+    {
+     "typ": "ol",
+     "items": [
+      "Im [Ute-Protokoll](#/entwurf/protokoll_ute.md) die _kursiven_ Felder mit deiner eigenen Einschätzung ausfüllen (das Urteil bei der Vergleichsstelle).",
+      "Im [Entwurf Teil 4](#/entwurf/pl_teil4.md) oben auf **„Freigeben“** klicken und auf GitHub **„Commit changes“**.",
+      "Deine 2 Folien und die Zeile für die KI-Tabelle an die Person schicken, die am **15.12.** die Gesamtdatei PL_05_Signalsteg baut.",
+      "Konrad Bescheid geben: Die Chronik im Firmenbriefing hat einen falschen Mietbeginn."
+     ]
+    }
    ]
   }
  ],
  "termine": [
-  ["bis 10.12.", "Lösung prüfen (Schritt 5)"],
-  ["11.12.", "Gruppe entscheidet Teil 5 (A oder B) – deine Frist mitbringen"],
-  ["14.12., 13:00–16:15", "Fragestunde online – offene Fragen mitnehmen"],
-  ["15.12.", "Folien in die Gesamtdatei geben"],
-  ["16.12.", "Probevortrag mit Stoppuhr"],
-  ["17.12., vor 18:00", "Abgabe PDF und PPTX in 91_Abgabe/Signalsteg_Messtechnik/"],
-  ["18.12.", "Vortrag + deine Frage allein beantworten"]
+  [
+   "bis 10.12.",
+   "Lösung prüfen (Schritt 5)"
+  ],
+  [
+   "11.12.",
+   "Gruppe entscheidet Teil 5 (A oder B) – deine Frist mitbringen"
+  ],
+  [
+   "14.12., 13:00–16:15",
+   "Fragestunde online – offene Fragen mitnehmen"
+  ],
+  [
+   "15.12.",
+   "Folien in die Gesamtdatei geben"
+  ],
+  [
+   "16.12.",
+   "Probevortrag mit Stoppuhr"
+  ],
+  [
+   "17.12., vor 18:00",
+   "Abgabe PDF und PPTX in 91_Abgabe/Signalsteg_Messtechnik/"
+  ],
+  [
+   "18.12.",
+   "Vortrag + deine Frage allein beantworten"
+  ]
  ]
 }
