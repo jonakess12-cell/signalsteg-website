@@ -234,7 +234,7 @@
             "wert": "ChatGPT: Jahresnettomiete 2022 = 73.455,84 €",
             "quelle": "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
             "stelle": "03.11.04.025, Jahresauszug 2022, B14",
-            "pruefen": "B14 und 12 × 6.121,32 € vergleichen; persönliches Urteil erst nach eigener Prüfung eintragen."
+            "pruefen": "B14 und 12 × 6.121,32 € verglichen; persönliches Prüfurteil: stimmt (bestätigt am 08.12.2026)."
           }
         ]
       }
@@ -484,9 +484,9 @@
     {
       "teil": 2,
       "person": "petra",
-      "werkzeug": "ChatGPT, Projekt mit Originalunterlagen",
-      "wofuer": "Nettomieten berechnet, Vertragsklauseln geprüft, Befund und Kontrollrechnung erstellt.",
-      "geprueft": "KI-seitiger Quellenabgleich und Gegenrechnung; persönliche Originalprüfung noch zu bestätigen."
+      "werkzeug": "ChatGPT, Projekt mit Originalunterlagen; GitHub zur gemeinsamen Dokumentation",
+      "wofuer": "Mehrzahlungen und Prozentabweichung berechnet, Vertragsklauseln §§ 4–5 analysiert, Fehlerquellen untersucht.",
+      "geprueft": "Originalunterlagen selbst eingesehen, Mietbeträge und Vertragswortlaut abgeglichen, Rechnungen eigenständig nachgerechnet – bestätigt am 08.12.2026. Urteil: stimmt."
     },
     {
       "teil": 3,
