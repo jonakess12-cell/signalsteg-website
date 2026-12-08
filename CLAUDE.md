@@ -67,3 +67,5 @@ Stand: 02.12.2026
 - Signalsteg eicht nicht, kalibriert nicht akkreditiert; Messwerte nur mit Ort, Zeitraum, Gerät, Kalibrierstand.
 - Unterschrift/Freigabe nach außen nur Marco. Entwürfe gelten erst nach Freigabe auf der Website.
 - „Agenten“ = Projektanweisungen je Figur (entwurf_agent_*.md) für eigene KI-Projekte + Claude in diesem Projekt, das Entwürfe für alle schreibt. Keine autonom laufenden Agenten.
+
+- **Teil 2 (Petra), Freigabe 08.12.2026:** Bearbeiter hat persönliche Originalkontrolle aller drei Unterlagen und eigenständige Nachrechnung ausdrücklich bestätigt. Prüfurteil: stimmt. Entwurf, KI-Zeile und Aufgabeninfo aktualisiert. Zwei Folien erstellt; Namenseintrag, Vortragsprobe und ggf. Abgleich mit nicht vorliegenden PDF-Fassungen der Mietkonten bleiben offen. Freigabe auf Wunsch des Bearbeiters über `freigabe_pl-teil2.json`. Andere Teile unverändert.
