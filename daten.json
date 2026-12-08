@@ -447,7 +447,7 @@
         {
           "id": "pl-teil2",
           "titel": "PRÜFUNG Teil 2: Mehrzahlung 2021 und 2022",
-          "info": "3.054,72 € Mehrzahlung netto · +3,71 % gegenüber § 4. Ergebnis ausgearbeitet; persönliche Prüfung und Freigabe offen.",
+          "info": "3.054,72 € Mehrzahlung netto · +3,71 % gegenüber § 4. Originalkontrolle und Nachrechnung am 08.12.2026 persönlich bestätigt.",
           "status": "pruefen",
           "pruefen": [
             "Vertrag § 4: Monatsmiete netto notieren (genau die Zahl im Vertrag, nicht nachgerechnet).",
@@ -464,7 +464,7 @@
             "q_03.11.04.025_2023-01-25_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
             "q_00_Pruefungsleistung_Signalsteg.pdf"
           ],
-          "braucht": "Originale selbst kontrollieren, KI-Prüfurteil dokumentieren, Folien erstellen und Vortrag üben.",
+          "braucht": "Vortrag üben und tatsächlichen Namen auf den Folien ergänzen.",
           "entwurf": "pl_teil2.md"
         },
         {
