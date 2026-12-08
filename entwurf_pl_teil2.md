@@ -3,7 +3,7 @@
 **Petra Sander · Person 2 · Standortleitung Messtechnik**  
 Signalsteg Messtechnik GmbH · DHBW Stuttgart · Stand 08.12.2026
 
-**Arbeitsstand:** fachlich ausgearbeitet und durch ChatGPT erneut an den Originaldateien geprüft (08.12.2026). Persönliche Originalkontrolle durch den Bearbeiter und Freigabe noch zu bestätigen.
+**Arbeitsstand:** fachlich ausgearbeitet und durch ChatGPT erneut an den Originaldateien geprüft (08.12.2026). Persönliche Originalkontrolle und Nachrechnung am 08.12.2026 durch den Bearbeiter bestätigt; zur Freigabe autorisiert.
 
 ## Aufgabenstellung
 
@@ -48,7 +48,7 @@ Die Mehrzahlung gegenüber der ursprünglichen Vertragsmiete ist kein bereits ab
 
 ## KI-Vergleich
 
-KI-Antwort: Jahresnettomiete 2022 = 73.455,84 €. Original: 03.11.04.025, Mietkonto Jahresauszug 2022, B14. Gegenrechnung: B2:B13 jeweils 6.121,32 € × 12. **KI-seitiges Prüfurteil: Stimmt.** Am 08.12.2026 wurden die beiden Excel-Originaldateien einschließlich sämtlicher Monatszeilen, Summen und Kopfdaten sowie der Vertragswortlaut erneut durch ChatGPT geprüft. Die Gegenrechnung bestätigt 73.455,84 €. Der Bearbeiter hat den Vertragsauszug (§§ 4–5) im Original geöffnet und im Chat vorgelegt. **Persönliches Prüfurteil:** Bestätigung der eigenen Kontrolle beider Mietkonten und der Nachrechnung steht noch aus.
+KI-Antwort: Jahresnettomiete 2022 = 73.455,84 €. Original: 03.11.04.025, Mietkonto Jahresauszug 2022, B14. Gegenrechnung: B2:B13 jeweils 6.121,32 € × 12. **KI-seitiges Prüfurteil: Stimmt.** Am 08.12.2026 wurden die beiden Excel-Originaldateien einschließlich sämtlicher Monatszeilen, Summen und Kopfdaten sowie der Vertragswortlaut erneut durch ChatGPT geprüft. Die Gegenrechnung bestätigt 73.455,84 €. Der Bearbeiter hat den Vertragsauszug (§§ 4–5) im Original geöffnet und im Chat vorgelegt. **Persönliches Prüfurteil: Stimmt.** Der Bearbeiter (Petra Sander, Teil 2) hat am 08.12.2026 bestätigt, alle drei Originalunterlagen persönlich kontrolliert, die Mietbeträge und Vertragsregelungen abgeglichen und die Berechnungen eigenständig nachgerechnet zu haben.
 
 ## Mögliche versteckte Fallen
 
@@ -69,7 +69,7 @@ Folie A: Ergebnisse, Monatsbeträge, Jahresdifferenzen, Prozentrechnung, Quellen
 
 Als Standortleitung Messtechnik prüfe ich die Nettomieten 2021 und 2022. Die Vergleichsbasis ist der ausdrücklich in § 4 genannte Betrag von 5.902,28 Euro im Monat. Die Mietkonten wurden im jeweiligen Folgejahr erstellt; maßgeblich sind die Blattnamen. 2021 stehen in der Nettomietspalte monatlich 5.937,80 Euro. Daraus folgen 35,52 Euro monatliche und 426,24 Euro jährliche Mehrzahlung. 2022 sind es 6.121,32 Euro monatlich, also 219,04 Euro monatliche und 2.628,48 Euro jährliche Mehrzahlung. Zusammen ergeben sich 3.054,72 Euro. Eine Gegenrechnung über beide Jahressummen bestätigt die Differenz. Laut Kopfdaten wurden die Sollstellungen bezahlt. Betriebskosten und Umsatzsteuer gehören nicht in diese Berechnung.
 
-Die prozentuale Abweichung 2022 bezieht sich auf den ursprünglichen Vertragsbetrag, nicht auf 2021: 219,04 Euro geteilt durch 5.902,28 Euro mal 100 ergeben 3,71 Prozent. § 5 verlangt dagegen eine Veränderung des Verbraucherpreisindex um mehr als zehn Prozent gegenüber Mietbeginn. Die Indexprüfung findet jährlich statt, eine Anpassung erfolgt proportional und wird ab dem ersten Tag des Monats nach der Erklärung wirksam. Der Mieter erhält die Anpassungsrechnung mit Indexmitteilung. Diese konkreten Nachweise finden sich in meinen drei Unterlagen nicht. Somit ist eine Mehrzahlung gegenüber § 4 feststellbar, aber kein abschließend nachgewiesener Rückzahlungsanspruch. Als KI-Vergleich dient der Jahresbetrag 2022 in B14. Nach eigener Kontrolle den tatsächlich durchgeführten Vergleich und das Urteil erklären.
+Die prozentuale Abweichung 2022 bezieht sich auf den ursprünglichen Vertragsbetrag, nicht auf 2021: 219,04 Euro geteilt durch 5.902,28 Euro mal 100 ergeben 3,71 Prozent. § 5 verlangt dagegen eine Veränderung des Verbraucherpreisindex um mehr als zehn Prozent gegenüber Mietbeginn. Die Indexprüfung findet jährlich statt, eine Anpassung erfolgt proportional und wird ab dem ersten Tag des Monats nach der Erklärung wirksam. Der Mieter erhält die Anpassungsrechnung mit Indexmitteilung. Diese konkreten Nachweise finden sich in meinen drei Unterlagen nicht. Somit ist eine Mehrzahlung gegenüber § 4 feststellbar, aber kein abschließend nachgewiesener Rückzahlungsanspruch. Als KI-Vergleich dient der Jahresbetrag 2022 in B14. Die persönliche Prüfung wurde am 08.12.2026 bestätigt; Urteil: stimmt.
 
 ## Fachfragen
 
@@ -84,12 +84,13 @@ Die prozentuale Abweichung 2022 bezieht sich auf den ursprünglichen Vertragsbet
 
 ## Für die Prüfung
 
-- [ ] Vertrag S. 1 §§ 4–5 persönlich lesen.
-- [ ] Beide Excel-Dateien öffnen, B2:B14 und Kopfdaten A8 kontrollieren.
-- [ ] Rechnung selbst wiederholen, KI-Vergleich mit eigenem Urteil dokumentieren.
+- [x] Vertrag S. 1 §§ 4–5 persönlich gelesen.
+- [x] Beide Excel-Dateien geöffnet, B2:B14 und Kopfdaten A8 kontrolliert.
+- [x] Rechnung selbst wiederholt, KI-Vergleich mit eigenem Urteil dokumentiert.
 - [ ] PDF-Fassungen der Mietkonten soweit vorhanden abgleichen; hier nicht verfügbar.
-- [ ] Zwei Folien erstellen, vier Minuten Vortrag üben, KI-Tabelle abschließen.
+- [x] Zwei Folien erstellt; KI-Tabellenzeile dokumentiert.
+- [ ] Vortrag üben und tatsächlichen Namen auf den Folien ergänzen.
 
-KI-Tabelle: ChatGPT, Projekt mit Originalunterlagen; GitHub zur gemeinsamen Dokumentation; Berechnung der Mehrzahlungen, Prozentrechnung und Vertragsprüfung; KI-seitige Kontrolle von Monatszeilen, Summen, Kopfdaten und Vertragswortlaut am 08.12.2026; persönliche Prüfung noch zu bestätigen.
+KI-Tabelle: ChatGPT, Projekt mit Originalunterlagen; GitHub zur gemeinsamen Dokumentation; Berechnung der Mehrzahlungen, Prozentrechnung und Vertragsprüfung; KI-seitige Kontrolle von Monatszeilen, Summen, Kopfdaten und Vertragswortlaut am 08.12.2026; persönliche Prüfung der Originale und Nachrechnung durch den Bearbeiter am 08.12.2026 bestätigt; Urteil: stimmt.
 
 Abgabe 17.12.2026, 18 Uhr, gemeinsame Präsentation maximal 12 Folien. Vortrag 18.12.2026. Abgabename PL_05_Signalsteg.pdf und ggf. identische Vortragsdatei.
