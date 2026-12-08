@@ -513,15 +513,15 @@
         {
           "id": "petra-skript",
           "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-          "info": "Vorlesung 02.12. (29 Seiten) und Werkzeuge-Factsheet ausgewertet; Abgabekontrolle mit Bewertungskriterien ergänzt.",
+          "info": "Skript 2 (40 S.), Vorlesung 02.12. (29 S.) und Factsheet vollständig KI-seitig ausgewertet; sieben Selbsttestfragen und Abgabekontrolle dokumentiert.",
           "status": "pruefen",
-          "braucht": "Lernnotizen persönlich durchgehen. Früheres Skript 2 „Arbeitsplatz mit KI“ ist in der neuen Vorlesung ausdrücklich als eigene Quelle genannt und liegt nicht separat vor.",
+          "braucht": "Lernnotizen und Selbsttest persönlich durchgehen; private gemeinsame Ablage mit der Gruppe klären (Skript 2, S. 17).",
           "entwurf": "skript_petra.md",
           "pruefen": [
-            "Vorlesung S. 11: vier Bausteine mit Arbeitsplatz abgleichen.",
-            "S. 17–21: Bewertung, Fundstellen, KI-Vergleich, Name und gemeinsame Schlussfolie kontrollieren.",
-            "S. 14, 18, 24: Termine, Laptop mit Originalunterlagen und Vortragsdauer beachten.",
-            "Früheres Skript 2 separat nachreichen, falls weiterhin gefordert; persönliche Durcharbeitung bestätigen."
+            "Skript 2 S. 6, 16–19: Stufen, START, Gedächtnis und private Ablage abgleichen.",
+            "Skript 2 S. 21–24: Projektanweisung, Gruppengedächtnis und Briefing unterscheiden.",
+            "Skript 2 S. 38: sieben Selbsttestantworten persönlich bestätigen oder anpassen.",
+            "Vorlesung 02.12. S. 17–21: Prüfungsanforderungen und Abgabekontrolle beachten."
           ]
         },
         {
