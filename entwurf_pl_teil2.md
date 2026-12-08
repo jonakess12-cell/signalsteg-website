@@ -1,9 +1,9 @@
 # Prüfungsleistung Teil 2 – Mehrzahlung 2021 und 2022
 
 **Petra Sander · Person 2 · Standortleitung Messtechnik**  
-Signalsteg Messtechnik GmbH · DHBW Stuttgart · Stand 07.12.2026
+Signalsteg Messtechnik GmbH · DHBW Stuttgart · Stand 08.12.2026
 
-**Arbeitsstand:** fachlich ausgearbeitet; persönliche Originalkontrolle und Freigabe offen.
+**Arbeitsstand:** fachlich ausgearbeitet und durch ChatGPT erneut an den Originaldateien geprüft (08.12.2026). Persönliche Originalkontrolle durch den Bearbeiter und Freigabe noch zu bestätigen.
 
 ## Aufgabenstellung
 
@@ -40,7 +40,7 @@ Beide Kopfdaten: B4 Mieterin Signalsteg, B5 MV 02/2019, A8 alle Sollstellungen b
 
 ## Vertragsprüfung
 
-[03.04.018, S. 1, § 5](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1): jährliche Prüfung des VPI Deutschland (Basis 2010 = 100), Veränderung um mehr als 10 % gegenüber Beginn, Änderung im gleichen Verhältnis, wirksam ab dem ersten Tag des Monats nach Erklärung, Anpassungsrechnung mit Indexmitteilung. In §§ 4–5 und beiden Mietkonten (Kopfdaten und Jahresauszugsblätter) ist keine konkrete Indexentwicklung oder entsprechende Anpassungserklärung/Indexmitteilung belegt. Tabelle1 in 2022 ist leer.
+[03.04.018, S. 1, § 5](q_03.04.018_2019-10-18_Gewerbemietvertrag_Raumlot_Objektmanagement.pdf#page=1): jährliche Prüfung des VPI Deutschland (Basis 2010 = 100), Veränderung um mehr als 10 % gegenüber Beginn, Änderung im gleichen Verhältnis, wirksam ab dem ersten Tag des Monats nach Erklärung, Anpassungsrechnung mit Indexmitteilung. Die in § 5 genannte mindestens zehnjährige feste Vertragslaufzeit ist durch §§ 3 und 5 belegt. In §§ 4–5 und beiden Mietkonten (Kopfdaten und Jahresauszugsblätter) ist keine konkrete Indexentwicklung oder entsprechende Anpassungserklärung/Indexmitteilung belegt. Tabelle1 in 2022 ist leer.
 
 **Befund:** Die drei vorliegenden Unterlagen belegen keinen Erhöhungsgrund nach § 5, weil weder eine Indexveränderung von mehr als 10 % gegenüber Mietbeginn noch die zugehörige Anpassungserklärung mit Anpassungsrechnung und Indexmitteilung nachgewiesen sind.
 
@@ -48,7 +48,7 @@ Die Mehrzahlung gegenüber der ursprünglichen Vertragsmiete ist kein bereits ab
 
 ## KI-Vergleich
 
-KI-Antwort: Jahresnettomiete 2022 = 73.455,84 €. Original: 03.11.04.025, Mietkonto Jahresauszug 2022, B14. Gegenrechnung: B2:B13 jeweils 6.121,32 € × 12. KI-seitiges Urteil: stimmt. Persönliches Urteil: nach eigener Kontrolle eintragen.
+KI-Antwort: Jahresnettomiete 2022 = 73.455,84 €. Original: 03.11.04.025, Mietkonto Jahresauszug 2022, B14. Gegenrechnung: B2:B13 jeweils 6.121,32 € × 12. **KI-seitiges Prüfurteil: Stimmt.** Am 08.12.2026 wurden die beiden Excel-Originaldateien einschließlich sämtlicher Monatszeilen, Summen und Kopfdaten sowie der Vertragswortlaut erneut durch ChatGPT geprüft. Die Gegenrechnung bestätigt 73.455,84 €. Der Bearbeiter hat den Vertragsauszug (§§ 4–5) im Original geöffnet und im Chat vorgelegt. **Persönliches Prüfurteil:** Bestätigung der eigenen Kontrolle beider Mietkonten und der Nachrechnung steht noch aus.
 
 ## Mögliche versteckte Fallen
 
@@ -90,6 +90,6 @@ Die prozentuale Abweichung 2022 bezieht sich auf den ursprünglichen Vertragsbet
 - [ ] PDF-Fassungen der Mietkonten soweit vorhanden abgleichen; hier nicht verfügbar.
 - [ ] Zwei Folien erstellen, vier Minuten Vortrag üben, KI-Tabelle abschließen.
 
-KI-Tabelle: ChatGPT, Projekt mit Originalunterlagen; Berechnung und Vertragsprüfung; KI-seitige Kontrolle von Monatszeilen, Summen, Kopfdaten und Vertragswortlaut; persönliche Prüfung noch offen.
+KI-Tabelle: ChatGPT, Projekt mit Originalunterlagen; GitHub zur gemeinsamen Dokumentation; Berechnung der Mehrzahlungen, Prozentrechnung und Vertragsprüfung; KI-seitige Kontrolle von Monatszeilen, Summen, Kopfdaten und Vertragswortlaut am 08.12.2026; persönliche Prüfung noch zu bestätigen.
 
 Abgabe 17.12.2026, 18 Uhr, gemeinsame Präsentation maximal 12 Folien. Vortrag 18.12.2026. Abgabename PL_05_Signalsteg.pdf und ggf. identische Vortragsdatei.
