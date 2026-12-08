@@ -513,13 +513,15 @@
         {
           "id": "petra-skript",
           "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-          "info": "Werkzeuge-Factsheet vom 02.12. ausgewertet; Lernnotizen erstellt.",
-          "status": "offen",
-          "braucht": "Separates Skript „Arbeitsplatz mit KI“ aus dem Kurschat fehlt weiterhin.",
+          "info": "Vorlesung 02.12. (29 Seiten) und Werkzeuge-Factsheet ausgewertet; Abgabekontrolle mit Bewertungskriterien ergänzt.",
+          "status": "pruefen",
+          "braucht": "Lernnotizen persönlich durchgehen. Früheres Skript 2 „Arbeitsplatz mit KI“ ist in der neuen Vorlesung ausdrücklich als eigene Quelle genannt und liegt nicht separat vor.",
           "entwurf": "skript_petra.md",
           "pruefen": [
-            "Lernnotizen mit Factsheet abgleichen.",
-            "Separates Skript beschaffen und ergänzen; bis dahin nicht freigeben."
+            "Vorlesung S. 11: vier Bausteine mit Arbeitsplatz abgleichen.",
+            "S. 17–21: Bewertung, Fundstellen, KI-Vergleich, Name und gemeinsame Schlussfolie kontrollieren.",
+            "S. 14, 18, 24: Termine, Laptop mit Originalunterlagen und Vortragsdauer beachten.",
+            "Früheres Skript 2 separat nachreichen, falls weiterhin gefordert; persönliche Durcharbeitung bestätigen."
           ]
         },
         {
