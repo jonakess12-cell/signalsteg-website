@@ -469,10 +469,10 @@
         },
         {
           "id": "petra-agent",
-          "titel": "KI-Agent Petra einrichten",
-          "info": "Rollenprofil, Vollmachten und aktueller Prüfungsauftrag am 08.12.2026 abgeglichen; Funktionstest dokumentiert.",
+          "titel": "KI-Agent Petra: Anweisung und Funktionstest",
+          "info": "Projektanweisung erstellt, auf den Prüfungsauftrag und Skript 2 abgestimmt; Funktionstest dokumentiert. KI-seitige Einrichtung abgeschlossen. Übernahme in die persönlichen Projekteinstellungen ggf. noch erforderlich.",
           "entwurf": "agent_petra.md",
-          "status": "pruefen",
+          "status": "erledigt",
           "quellen": [
             "q_Firmenbriefing_Signalsteg_Messtechnik.pdf",
             "q_Personenbriefing_Petra_Sander.pdf"
@@ -482,15 +482,14 @@
             "Keine eigene Freigabegrenze (S. 2); Firmenbriefing S. 13: Marco allein vertretungsberechtigt.",
             "Aktuellen Prüfungsauftrag und ruhende Aufgaben abgleichen.",
             "Projektanweisung übernehmen; Testantwort mit Fundstelle § 4 kontrollieren."
-          ],
-          "braucht": "Aktualisierte Anweisung im bestehenden Projekt prüfen/übernehmen und persönlich bestätigen."
+          ]
         },
         {
           "id": "petra-startfrage",
-          "titel": "Startfrage: Auszüge 2020/2021 + Fläche",
-          "info": "Freiwillig: 263.644,38 € Gesamtzahlungen 2020/21, 40.699,50 € USt, Fläche 659,28 m². Centabweichung bei USt 2020 dokumentiert.",
+          "titel": "Startfrage: KI-Ausarbeitung (freiwillig)",
+          "info": "2020/21 und Flächenabgleich ausgewertet; die Summen erneut geprüft. USt-Rundungsabweichung dokumentiert. Freiwillige Übung; kein persönliches Prüfurteil ohne eigene Stichprobe.",
           "entwurf": "startfrage_petra.md",
-          "status": "pruefen",
+          "status": "erledigt",
           "quellen": [
             "q_03.11.03.022_2021-01-11_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
             "q_03.11.04.006_2022-01-18_Mietkonto_Jahresauszug_Raumlot_Objektman.xlsx",
@@ -502,7 +501,6 @@
             "q_03.10.02.017_2026-11-03_Flaechenspiegel_Raumlot_Objektmanagement.pdf",
             "q_Firmenbriefing_Signalsteg_Messtechnik.pdf"
           ],
-          "braucht": "Persönliche Stichprobe und freiwillige Freigabe.",
           "pruefen": [
             "03.11.03.022, Jahresauszug 2020, B2:E14 und Kopfdaten A8 prüfen.",
             "03.11.04.006, Jahresauszug 2021, B2:E14 und Kopfdaten A8 prüfen.",
@@ -512,10 +510,9 @@
         },
         {
           "id": "petra-skript",
-          "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-          "info": "Skript 2 (40 S.), Vorlesung 02.12. (29 S.) und Factsheet vollständig KI-seitig ausgewertet; sieben Selbsttestfragen und Abgabekontrolle dokumentiert.",
-          "status": "pruefen",
-          "braucht": "Lernnotizen und Selbsttest persönlich durchgehen; private gemeinsame Ablage mit der Gruppe klären (Skript 2, S. 17).",
+          "titel": "Arbeitsplatz mit KI: Skriptauswertung",
+          "info": "Alle drei Kursunterlagen ausgewertet, sieben Selbsttestfragen vorbereitet und Anforderungen abgeglichen. Die persönliche Durcharbeitung ist separat unter Abschlusskontrolle aufgeführt.",
+          "status": "erledigt",
           "entwurf": "skript_petra.md",
           "pruefen": [
             "Skript 2 S. 6, 16–19: Stufen, START, Gedächtnis und private Ablage abgleichen.",
@@ -526,15 +523,30 @@
         },
         {
           "id": "petra-protokoll",
-          "titel": "Lernprotokoll protokoll_Person2 führen",
-          "info": "Lernprotokoll mit Startfrage, Prüfungsteil 2, KI-Arbeitsplatz und Quellen erstellt.",
-          "status": "pruefen",
-          "braucht": "Persönliche Reflexion bestätigen und bei Bedarf an offizielle Vorlage anpassen.",
+          "titel": "Lernprotokoll Person 2: Ausarbeitung",
+          "info": "Lernprotokoll erstellt und mit bestätigter Teil-2-Prüfung vervollständigt. Persönliche Reflexion und Vorlagenabgleich separat unter Abschlusskontrolle.",
+          "status": "erledigt",
           "entwurf": "protokoll_petra.md",
           "pruefen": [
             "Einträge mit dem eigenen Arbeitsablauf abgleichen.",
             "Vorgeschlagene persönliche Reflexion bestätigen oder ändern.",
             "Offizielle Vorlage aus 0_Allgemein/05_Vorlagen abgleichen, falls verfügbar."
+          ]
+        },
+        {
+          "id": "petra-abschluss-persoenlich",
+          "titel": "Persönliche Abschlusskontrolle (keine weitere KI-Bearbeitung)",
+          "info": "Nur eigene Durcharbeitung, Reflexion und Vortragsvorbereitung. Prüfungsteil 2 ist bereits persönlich geprüft und freigegeben. Keine erneute Freigabe erforderlich.",
+          "status": "offen",
+          "braucht": "Lernnotizen/Selbsttest durchgehen; persönliche Reflexion bestätigen oder anpassen; Projektanweisung bei Bedarf übernehmen; vollständigen Namen in den Folien ergänzen, Vortrag üben und Folien an die Gruppe geben.",
+          "pruefen": [
+            "Lernnotizen zu Skript 2 lesen, sieben Selbsttestantworten mit dem eigenen Ablauf abgleichen.",
+            "Lernprotokoll auf persönliche Richtigkeit prüfen; offizielle Vorlage bei Verfügbarkeit abgleichen.",
+            "Aktualisierte Agentenanweisung im Projekt hinterlegen, falls sie dort noch fehlt.",
+            "Bei Nutzung der freiwilligen Startfrage als freigegebenes Ergebnis: eigene Stichprobe aus 2020/21 und Flächenspiegel nachholen; sonst freiwillig belassen.",
+            "Eigenen vollständigen Namen in die zwei Folien eintragen und 3–5 Minuten Vortrag proben.",
+            "Originaldateien zum Vortrag verfügbar halten; gemeinsame Präsentation und PDF mit der Gruppe bis 17.12.2026, 18 Uhr in 91_Abgabe ablegen.",
+            "Private Gruppenablage mit allen fünf abstimmen; keine neuen Originale im öffentlichen Repository veröffentlichen."
           ]
         },
         {
