@@ -106,6 +106,12 @@
       "zustaendig": "Ismail",
       "datum": "17.12.2026",
       "hinweis": "Auf Patricks Wunsch administrativ abgehakt; keine persönliche Freigabe, Durcharbeitung oder Originalprüfung durch Ismail bestätigt."
+    },
+    "g-zaehler": {
+      "status": "erledigt",
+      "zustaendig": "Gruppe",
+      "datum": "17.12.2026",
+      "hinweis": "Zählerfehler-Übung anhand der hochgeladenen Originalunterlagen fachlich ausgearbeitet. Prüfprotokoll und Originalnachweise als PDF erstellt. Persönliche Kontrolle, Gruppenreflexion und Ablage im Gruppenspeicher nicht bestätigt."
     }
   }
 }
