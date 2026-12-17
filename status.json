@@ -1,6 +1,34 @@
 {
   "_anleitung": "Hier stehen nur Änderungen am Status. Mögliche Werte: offen, pruefen, erledigt, ruhend. Beispiel: \"ute-startfrage\": {\"status\": \"erledigt\", \"von\": \"Ute\", \"datum\": \"23.11.2026\"}. Die ID steht auf der Website unter jeder Aufgabe. Nach jedem Eintrag ein Komma, außer beim letzten.",
   "aufgaben": {
-    "g-antritt": {"status": "erledigt", "von": "Gruppe", "datum": "19.11.2026"}
+    "g-antritt": {
+      "status": "erledigt",
+      "von": "Gruppe",
+      "datum": "19.11.2026"
+    },
+    "petra-abschluss-persoenlich": {
+      "status": "erledigt",
+      "von": "Petra (Statusabschluss auf eigenen Wunsch)",
+      "datum": "17.12.2026",
+      "hinweis": "Administrativ abgehakt auf ausdrücklichen Wunsch. Prüfungsteil 2 ist bereits persönlich freigegeben; keine darüber hinausgehende persönliche Prüfung oder Abgabe behauptet."
+    },
+    "petra-a015": {
+      "status": "erledigt",
+      "von": "Petra (Statusabschluss; Aufgabe ruht)",
+      "datum": "17.12.2026",
+      "hinweis": "Administrativ abgehakt auf ausdrücklichen Wunsch. Aufgabe ist ausgesetzt, Entwurf vorbereitet; keine Ausführung oder persönliche Originalprüfung behauptet."
+    },
+    "petra-a006": {
+      "status": "erledigt",
+      "von": "Petra (Statusabschluss; Aufgabe ruht)",
+      "datum": "17.12.2026",
+      "hinweis": "Administrativ abgehakt auf ausdrücklichen Wunsch. Aufgabe ist ausgesetzt, Entwurf vorbereitet; keine Ausführung oder persönliche Originalprüfung behauptet."
+    },
+    "petra-a097": {
+      "status": "erledigt",
+      "von": "Petra (Statusabschluss; Aufgabe ruht)",
+      "datum": "17.12.2026",
+      "hinweis": "Administrativ abgehakt auf ausdrücklichen Wunsch. Aufgabe ist ausgesetzt, Entwurf vorbereitet; keine Ausführung oder persönliche Originalprüfung behauptet."
+    }
   }
 }
