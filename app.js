@@ -19,7 +19,8 @@ let FREI = {};     // freigabe-Dateien: id -> {von, datum}
 let apiOk = true;
 let P = null;      // pruefung.json
 let DAT = null;    // dateien.json (wird bei Bedarf geladen)
-let U = null;      // ute.json (Reiter Ute)
+let W = null;      // weg.json (Schritt für Schritt, für alle gleich)
+const WP = {};     // weg_<id>.json je Person (optional)
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const chip = st => `<span class="chip ${st}">${STATUS[st]?.kurz ?? st}</span>`;
@@ -29,13 +30,13 @@ const heute = () => new Date().toLocaleDateString('de-DE', { day: '2-digit', mon
 
 async function laden() {
   const t = Date.now();
-  const [d, s, p, u] = await Promise.all([
+  const [d, s, p, w] = await Promise.all([
     fetch(`daten.json?t=${t}`).then(r => r.json()),
     fetch(`status.json?t=${t}`).then(r => r.json()).catch(() => ({})),
     fetch(`pruefung.json?t=${t}`).then(r => r.json()).catch(() => null),
-    fetch(`ute.json?t=${t}`).then(r => r.json()).catch(() => null)
+    fetch(`weg.json?t=${t}`).then(r => r.json()).catch(() => null)
   ]);
-  P = p; U = u;
+  P = p; W = w;
   D = d; S = { ...((s && s.aufgaben) || {}) };
   await freigabenLaden();
   document.getElementById('stand').textContent = `Stand der Inhalte: ${D.stand} · nächste Sitzung: ${D.naechsteSitzung}`;
@@ -82,9 +83,9 @@ function chipsFuer(list) {
 
 function nav() {
   const h = location.hash;
-  const links = [['#/', 'Übersicht'], ['#/ute', '★ Ute: Schritt für Schritt'], ['#/pruefung', 'Prüfung'], ['#/dateien', 'Dateien'], ['#/entwurf/protokoll_ute.md', 'Ute-Protokoll'], ['#/anleitung', 'So prüfst du'], ['#/person/gemeinsam', 'Gemeinsam'], ...D.personen.map(p => [`#/person/${p.id}`, p.name.split(' ')[0]])];
+  const links = [['#/', 'Übersicht'], ['#/weg', 'Schritt für Schritt'], ['#/pruefung', 'Prüfung'], ['#/dateien', 'Dateien'], ['#/protokolle', 'Lernprotokolle'], ['#/anleitung', 'So prüfst du'], ['#/person/gemeinsam', 'Gemeinsam'], ...D.personen.map(p => [`#/person/${p.id}`, p.name.split(' ')[0]])];
   document.getElementById('nav').innerHTML = links.map(([href, t]) =>
-    `<a href="${href}" class="${(h === href || (href === '#/' && (h === '' || h === '#/'))) ? 'aktiv' : ''}">${t}</a>`).join('');
+    `<a href="${href}" class="${(h === href || (href !== '#/' && h.startsWith(href + '/')) || (href === '#/' && (h === '' || h === '#/'))) ? 'aktiv' : ''}">${t}</a>`).join('');
 }
 
 function route() {
@@ -94,7 +95,9 @@ function route() {
   if (teil === 'person') app.innerHTML = seitePerson(arg);
   else if (teil === 'entwurf') { app.innerHTML = '<p class="laden">Lade Entwurf …</p>'; seiteEntwurf(arg); }
   else if (teil === 'anleitung') app.innerHTML = seiteAnleitung();
-  else if (teil === 'ute') { app.innerHTML = seiteUte(); uteHaken(); }
+  else if (teil === 'ute') { location.replace('#/weg/ute'); return; }
+  else if (teil === 'weg') { if (arg) { app.innerHTML = '<p class="laden">Lade Anleitung …</p>'; seiteWeg(arg); } else app.innerHTML = seiteWegAuswahl(); }
+  else if (teil === 'protokolle') app.innerHTML = seiteProtokolle();
   else if (teil === 'pruefung') app.innerHTML = seitePruefung(arg);
   else if (teil === 'loesung') { app.innerHTML = seiteLoesung(+arg); loesungHaken(+arg); }
   else if (teil === 'dateien') { app.innerHTML = '<p class="laden">Lade Dateiübersicht …</p>'; seiteDateien(decodeURIComponent(arg || '')); }
@@ -127,7 +130,7 @@ function seiteStart() {
     </div>
   </section>
 
-  ${uteBanner()}
+  ${wegBanner()}
   ${pruefungBanner()}
 
   <div class="hinweis">
@@ -183,7 +186,7 @@ function seiteAnleitung() {
   <h2>Website gemeinsam bearbeiten</h2>
   <div class="karte schritte"><ol>
     <li><b>Ansehen</b> kann jede Person mit dem Link – ohne Konto.</li>
-    <li><b>Bearbeiten</b> geht nur mit einem kostenlosen GitHub-Konto (github.com → Sign up). Den Benutzernamen an Ute schicken.</li>
+    <li><b>Bearbeiten</b> geht nur mit einem kostenlosen GitHub-Konto (github.com → Sign up). Den Benutzernamen an Ute schicken (ihr gehört das Repository der Website).</li>
     <li>Ute lädt ein: <a href="${GH}/settings/access" target="_blank" rel="noopener">Repository → Settings → Collaborators → Add people</a> → Name eingeben. Die Einladung kommt per Mail und muss angenommen werden.</li>
     <li>Danach: auf der Website bei einem Entwurf <b>„auf GitHub bearbeiten“</b> klicken (oder auf GitHub eine Datei öffnen → Stift-Symbol), ändern, unten <b>„Commit changes“</b>. Nach 1–2 Minuten ist es online.</li>
     <li>Eigene Ergebnisse zur Prüfung und die Zeile für die KI-Tabelle stehen in <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">pruefung.json</a>. Nur den Text zwischen den Anführungszeichen ändern.</li>
@@ -263,7 +266,7 @@ function seitePerson(id) {
   <a class="zurueck" href="#/">← Übersicht</a>
   <div class="kopf"><div>${kopf}</div><a class="knopf" href="#/anleitung">So prüfst du</a></div>
   ${apiOk ? '' : '<div class="hinweis warn">Freigaben konnten gerade nicht von GitHub gelesen werden (zu viele Abrufe). In einer Stunde neu laden.</div>'}
-  ${id === 'ute' ? uteBanner() : ''}
+  ${istG ? '' : wegBanner(id)}
   <h2>Aktuelle Aufgaben</h2>
   <div class="spalten">${spalte('offen', 'Zu erledigen')}${spalte('pruefen', 'Zu prüfen')}${spalte('erledigt', 'Erledigt')}</div>
   ${ruhend.length ? `<p style="color:var(--grau);font-size:.85rem">Ruhend: ${ruhend.map(a => esc(a.titel)).join(', ')}</p>` : ''}
@@ -373,8 +376,7 @@ function seitePruefung(nr) {
   const teile = P.teile.map(t => {
     const p = person(t.person) || { name: t.person };
     const ki = (P.kiTabelle || []).find(k => k.teil === t.nr) || {};
-    const ute = t.person === 'ute';
-    return `<section class="karte pteil ${ute ? 'meins' : ''}" id="teil${t.nr}">
+    return `<section class="karte pteil" id="teil${t.nr}">
       <div class="pkopf"><span class="pnr">Teil ${t.nr}</span><h2>${esc(t.titel)}</h2><span>→ <a href="#/person/${esc(t.person)}">${esc(p.name)}</a></span></div>
       <div class="raster2">
         <div><h3>Was gefragt ist</h3><ol>${t.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol>
@@ -382,11 +384,10 @@ function seitePruefung(nr) {
           <h3>Unterlagen (nur diese!)</h3><ul class="knapp">${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul></div>
         <div><h3>So prüfst du das Ergebnis der KI</h3><ol class="pruefliste">${t.pruefen.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>
       </div>
-      ${ute && U ? `<a class="pbanner klein ute" href="#/ute"><div><b>★ Ute: Schritt-für-Schritt-Anleitung öffnen →</b><br><span>Gruppenaufgabe, dein Teil, Zusammenhang, Lösung, Prüfung, Folien – in der richtigen Reihenfolge</span></div></a>` : ''}
+      ${W ? `<a class="pbanner klein weg" href="#/weg/${esc(t.person)}"><div><b>Schritt für Schritt: ${esc(p.name)} →</b><br><span>Gruppenaufgabe, eigener Teil, Zusammenhang, Lösung, Prüfung, Folien – in der richtigen Reihenfolge</span></div></a>` : ''}
       ${t.loesung ? `<a class="pbanner klein" href="#/loesung/${t.nr}"><div><b>Lösung mit Quellen prüfen →</b><br><span>${esc(t.loesung.ergebnis)}</span></div></a>` : ''}
       <div class="pstatus">${t.entwurf
         ? `<b>Stand:</b> Entwurf mit Ergebnis, Rechenweg, Fundstellen, Folienvorschlag und Sprechtext liegt vor – <a class="knopf voll" href="#/entwurf/${encodeURIComponent(t.entwurf)}">Entwurf Teil ${t.nr} öffnen und prüfen</a>`
-        : ute ? `<b>Stand:</b> Claude bearbeitet Teil 4 als Entwurf.`
         : `<b>Stand:</b> bearbeitet ${esc(p.name.split(' ')[0])} selbst. Zahl, Rechenweg und Befund hier eintragen: <a href="${GH}/edit/${BRANCH}/pruefung.json" target="_blank" rel="noopener">auf GitHub bearbeiten</a>.`}
         ${ki.werkzeug ? `<br><b>KI-Tabelle:</b> ${esc(ki.werkzeug)} · ${esc(ki.wofuer)}` : ''}</div>
     </section>`;
@@ -508,83 +509,154 @@ function loesungHaken(nr) {
 }
 
 
-/* ---------- Reiter Ute: Schritt-für-Schritt-Anleitung (ute.json) ---------- */
-function uteBanner() {
-  if (!U) return '';
-  return `<a class="pbanner ute" href="#/ute">
-    <div class="pzahl"><b>★</b><span>Ute</span></div>
-    <div><div class="agent">UTE – HIER ANFANGEN</div>
-      <h2 style="margin:.1rem 0 .3rem">Schritt für Schritt durch die Prüfung</h2>
-      <p style="margin:0">Erst die Gruppenaufgabe, dann dein Teil 4, der Zusammenhang mit den anderen, die Lösung einfach erklärt, Prüfen, Folien und Abgabe → <u>Anleitung öffnen</u></p></div>
-  </a>`;
+/* ---------- Schritt für Schritt (weg.json + optional weg_<id>.json) – für alle Personen gleich ---------- */
+function teilVon(id) { return P ? P.teile.find(t => t.person === id) : null; }
+function wegStand(id) {
+  let st = {}; try { st = JSON.parse(localStorage.getItem('weg_' + id) || (id === 'ute' ? localStorage.getItem('ute_schritte') : null) || '{}'); } catch {}
+  return st;
+}
+function wegBanner(id) {
+  if (!W || !P) return '';
+  if (id) {
+    const t = teilVon(id); if (!t) return '';
+    return `<a class="pbanner weg" href="#/weg/${esc(id)}"><div class="pzahl"><b>${t.nr}</b><span>Teil</span></div>
+      <div><div class="agent">SCHRITT FÜR SCHRITT</div><h2 style="margin:.1rem 0 .3rem">Teil ${t.nr} „${esc(t.titel)}“</h2>
+      <p style="margin:0">7 Schritte von der Gruppenaufgabe bis zur Abgabe → <u>Anleitung öffnen</u></p></div></a>`;
+  }
+  return `<div class="pbanner weg ohnelink"><div class="pzahl"><b>7</b><span>Schritte</span></div>
+    <div><div class="agent">SCHRITT FÜR SCHRITT DURCH DIE PRÜFUNG</div>
+      <p style="margin:.2rem 0 .5rem">Für jede Person gleich aufgebaut. Wähle deine Person:</p>
+      <div class="leiste">${P.teile.map(t => { const p = person(t.person) || { name: t.person };
+        return `<a class="knopf" href="#/weg/${esc(t.person)}">Teil ${t.nr} · ${esc(p.name.split(' ')[0])}</a>`; }).join('')}</div></div></div>`;
 }
 
-function uteBlock(b) {
-  const T = P && P.teile.find(x => x.nr === 4);
+function wegBlock(b, ctx) {
+  const t = ctx.t;
   switch (b.typ) {
     case 'p': return `<p>${inline(b.t)}</p>`;
     case 'li': return `<ul class="knapp">${b.items.map(x => `<li>${inline(x)}</li>`).join('')}</ul>`;
     case 'ol': return `<ol class="knapp">${b.items.map(x => `<li>${inline(x)}</li>`).join('')}</ol>`;
     case 'kasten': return `<div class="ukasten ${b.warn ? 'warn' : ''} ${b.gross ? 'gross' : ''}">${inline(b.t)}</div>`;
-    case 'links': return `<div class="leiste">${b.items.map(([t, h, voll]) =>
-      `<a class="knopf ${voll ? 'voll' : ''}" href="${h.startsWith('#') ? h : encodeURI(h)}" ${h.startsWith('#') ? '' : 'target="_blank" rel="noopener"'}>${esc(t)}</a>`).join('')}</div>`;
+    case 'links': return `<div class="leiste">${b.items.map(([tx, h, voll]) =>
+      `<a class="knopf ${voll ? 'voll' : ''}" href="${h.startsWith('#') ? h : encodeURI(h)}" ${h.startsWith('#') ? '' : 'target="_blank" rel="noopener"'}>${esc(tx)}</a>`).join('')}</div>`;
     case 'tabelle': return `<div class="scroll"><table><thead><tr>${b.kopf.map(k => `<th>${esc(k)}</th>`).join('')}</tr></thead><tbody>${b.zeilen.map(z => `<tr>${z.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    case 'fluss': return `<div class="fluss">${b.items.map(([h, t], i) => `<div class="${i === 1 ? 'meins' : ''}"><b>${esc(h)}</b><span>${inline(t)}</span></div>`).join('<i>→</i>')}</div>`;
-    case 'zeitstrahl': return `<div class="zeitstrahl">${b.punkte.map(([d, t, c]) => `<div class="zp ${c}"><b>${esc(d)}</b><span>${esc(t)}</span></div>`).join('')}</div>`;
-    case 'teile': return P ? `<div class="scroll"><table><thead><tr><th>Teil</th><th>Wer</th><th>Klärt die Frage</th></tr></thead><tbody>${
-      P.teile.map(t => { const q = ((P.einstieg || []).find(e => e.h.startsWith('4.')) || { li: [] }).li[t.nr - 1] || t.titel;
-        return `<tr class="${t.person === 'ute' ? 'meinezeile' : ''}"><td><b>${t.nr}</b></td><td>${esc((person(t.person) || {}).name || t.person)}${t.person === 'ute' ? ' <b>(du)</b>' : ''}</td><td>${esc(q.replace(/^Teil \d, \w+: /, ''))}</td></tr>`; }).join('')}</tbody></table></div>` : '';
-    case 'fragen': return T ? `<ol class="ufragen">${T.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol>` : '';
-    case 'unterlagen': return T ? `<ul class="knapp">${T.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul>` : '';
+    case 'fluss': {
+      const items = b.items || W.fluss, hi = t.nr <= 3 ? 0 : t.nr === 4 ? 1 : 2;
+      return `<div class="fluss">${items.map(([h, x], i) => `<div class="${i === hi ? 'meins' : ''}"><b>${esc(h)}</b><span>${inline(x)}</span></div>`).join('<i>→</i>')}</div>`;
+    }
+    case 'zeitstrahl': return `<div class="zeitstrahl">${b.punkte.map(([d, x, c]) => `<div class="zp ${c}"><b>${esc(d)}</b><span>${esc(x)}</span></div>`).join('')}</div>`;
+    case 'teile': {
+      const ein = ((P.einstieg || []).find(e => e.h.startsWith('4.')) || { li: [] }).li;
+      return `<div class="scroll"><table><thead><tr><th>Teil</th><th>Wer</th><th>Klärt die Frage</th></tr></thead><tbody>${
+        P.teile.map(x => { const q = (ein[x.nr - 1] || x.titel).replace(/^Teil \d, \w+: /, '');
+          return `<tr class="${x.nr === t.nr ? 'meinezeile' : ''}"><td><b>${x.nr}</b></td><td><a href="#/weg/${esc(x.person)}">${esc((person(x.person) || {}).name || x.person)}</a></td><td>${esc(q)}</td></tr>`; }).join('')}</tbody></table></div>`;
+    }
+    case 'fragen': return `<ol class="ufragen">${t.fragen.map(f => `<li>${esc(f)}</li>`).join('')}</ol>`;
+    case 'unterlagen': return `<ul class="knapp">${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul>`;
     default: return '';
   }
 }
 
-function seiteUte() {
-  if (!U) return '<p>ute.json konnte nicht geladen werden.</p>';
-  const tage = Math.max(0, tageBis(P ? P.abgabe : '2026-12-17T18:00:00+01:00'));
-  const bisFrist = Math.ceil((new Date('2028-12-31') - new Date()) / 86400000);
-  const pl = alleAufgaben().find(a => a.id === 'pl-teil4');
-  const plSt = pl ? stOf(pl) : 'pruefen';
-  const schritte = U.schritte.map((s, i) => `
+/* Schritte, die nicht in weg_<id>.json stehen, werden aus pruefung.json gebaut – für alle gleich. */
+function wegStandard(id, t, p) {
+  const ki = (P.kiTabelle || []).find(k => k.teil === t.nr) || {};
+  const prot = alleAufgaben().find(a => a.id === `${id}-protokoll`);
+  const L = t.loesung;
+  return {
+    gruppe: W.gruppe,
+    teil: [
+      { typ: 'p', t: `**${p.name}** ist bei Signalsteg zuständig für **${p.funktion}** und bearbeitet Teil ${t.nr}.` },
+      { typ: 'fragen' },
+      { typ: 'kasten', t: `**Vorgabe aus dem Auftrag:** ${t.annahmen}` },
+      { typ: 'p', t: '**Du brauchst nur diese Unterlagen:**' },
+      { typ: 'unterlagen' }],
+    zusammenhang: [{ typ: 'fluss' }, { typ: 'teile' },
+      { typ: 'p', t: 'Die Ergebnisse von Teil 1 bis 4 fließen in Teil 5 ein. Alle Teile kommen in **eine** Datei PL_05_Signalsteg (höchstens 12 Folien), und jede Person hat **eine Zeile in der KI-Tabelle** auf der letzten Folie.' }],
+    loesung: L ? [
+      { typ: 'kasten', gross: 1, t: `**Ergebnis:** ${L.ergebnis}` },
+      ...(L.befund ? [{ typ: 'kasten', warn: 1, t: `**Befund:** ${L.befund}` }] : []),
+      { typ: 'links', items: [['Lösung mit Quellen öffnen', `#/loesung/${t.nr}`, 1], ...(t.entwurf ? [['Ausführlicher Entwurf', `#/entwurf/${t.entwurf}`, 0]] : [])] }]
+      : [{ typ: 'kasten', warn: 1, t: `Für Teil ${t.nr} ist auf der Website noch **keine Lösung eingetragen**. Ergebnis, Rechenweg und Befund mit Fundstellen in pruefung.json eintragen oder im Chat an Claude geben.` },
+         { typ: 'links', items: [['pruefung.json auf GitHub bearbeiten', `${GH}/edit/${BRANCH}/pruefung.json`, 0]] }],
+    pruefen: [
+      { typ: 'p', t: 'Diese Prüfschritte stehen auch auf der Prüfungsseite. Jede Zahl der KI im Original nachsehen und selbst nachrechnen.' },
+      { typ: 'ol', items: t.pruefen },
+      ...(L ? [{ typ: 'links', items: [[`Lösungsseite Teil ${t.nr} abhaken`, `#/loesung/${t.nr}`, 1]] }] : [])],
+    folien: [
+      ...(t.folien ? [{ typ: 'links', items: [['Folien herunterladen (PPTX)', t.folien, 1], ['Folien als PDF ansehen', t.folien.replace(/\.pptx$/, '.pdf'), 0]] }]
+        : [{ typ: 'kasten', warn: 1, t: 'Noch **keine Folien** hinterlegt. 2 Folien nach Kursvorlage: Ergebnis mit Fundstellen und „KI-Antwort geprüft“.' }]),
+      ki.werkzeug ? { typ: 'tabelle', kopf: ['Werkzeug', 'Wofür', 'Wie geprüft'], zeilen: [[ki.werkzeug, ki.wofuer || '', ki.geprueft || '']] }
+        : { typ: 'kasten', warn: 1, t: '**Zeile in der KI-Tabelle fehlt noch** (Werkzeug · Wofür · Wie geprüft).' }],
+    abgeben: [{ typ: 'ol', items: W.abgeben.map((x, i) => i === 0 && prot && prot.entwurf ? x.replace('(Menü „Lernprotokolle“)', `([öffnen](#/entwurf/${prot.entwurf}))`) : i === 1 && t.entwurf ? x.replace('Den Entwurf deines Teils', `Den [Entwurf Teil ${t.nr}](#/entwurf/${t.entwurf})`) : x) }]
+  };
+}
+
+function seiteWegAuswahl() {
+  if (!W || !P) return '<p>weg.json oder pruefung.json konnte nicht geladen werden.</p>';
+  return `
+  <a class="zurueck" href="#/">← Übersicht</a>
+  <div class="kopf"><div><h1>${esc(W.titel)}</h1><p class="meta">${esc(W.intro)}</p></div>
+    <div class="pzahl klein"><b>${Math.max(0, tageBis(P.abgabe))}</b><span>Tage bis zur Abgabe</span></div></div>
+  <div class="ordner">${P.teile.map(t => { const p = person(t.person) || { name: t.person, funktion: '' };
+    const n = Object.values(wegStand(t.person)).filter(Boolean).length;
+    return `<a class="mappe" href="#/weg/${esc(t.person)}"><div class="nr">Teil ${t.nr}</div><h3>${esc(p.name)}</h3><p>${esc(t.titel)}</p>
+      <div class="balken"><i style="width:${n / W.schritte.length * 100}%;background:var(--akzent)"></i></div>
+      <p style="font-size:.8rem;margin:.3rem 0 0">${n} von ${W.schritte.length} Schritten (in diesem Browser)</p></a>`; }).join('')}</div>`;
+}
+
+async function seiteWeg(id) {
+  const app = document.getElementById('app');
+  const t = teilVon(id), p = person(id);
+  if (!W || !t || !p) { app.innerHTML = `<p>Keine Anleitung für „${esc(id)}“. <a href="#/weg">Zur Auswahl</a></p>`; return; }
+  if (!(id in WP)) WP[id] = await fetch(`weg_${id}.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (location.hash.replace(/^#\/?/, '') !== `weg/${id}`) return;
+  const X = WP[id] || {}, eigen = X.schritte || {}, std = wegStandard(id, t, p);
+  const ctx = { t, p };
+  const tage = Math.max(0, tageBis(P.abgabe));
+  const entw = t.entwurf ? alleAufgaben().find(a => a.entwurf === t.entwurf) : null;
+  const titelVon = s => s.h.replace('{nr}', t.nr).replace('{titel}', t.titel);
+  const ankern = sid => `document.getElementById('u-${sid}').scrollIntoView({behavior:'smooth'});return false`;
+  const schritte = W.schritte.map((s, i) => `
     <section class="uschritt" id="u-${s.id}">
       <div class="ukopf">
         <label class="haken"><input type="checkbox" data-u="${s.id}"><span>${i + 1}</span></label>
-        <div><h2>${esc(s.h)}</h2><p class="uziel"><b>Ziel:</b> ${esc(s.ziel)}</p></div>
+        <div><h2>${esc(titelVon(s))}</h2><p class="uziel"><b>Ziel:</b> ${esc(s.ziel)}</p></div>
       </div>
-      <div class="uinhalt">${s.bloecke.map(uteBlock).join('')}
-        <p class="ufertig">Erledigt? Haken links setzen${i + 1 < U.schritte.length ? ` und weiter mit <a href="#/ute" onclick="document.getElementById('u-${U.schritte[i + 1].id}').scrollIntoView({behavior:'smooth'});return false">Schritt ${i + 2}</a>` : ''}.</p>
+      <div class="uinhalt">${(eigen[s.id] || std[s.id] || []).map(b => wegBlock(b, ctx)).join('')}
+        <p class="ufertig">Erledigt? Haken links setzen${i + 1 < W.schritte.length ? ` und weiter mit <a href="#/weg/${id}" onclick="${ankern(W.schritte[i + 1].id)}">Schritt ${i + 2}</a>` : ''}.</p>
       </div>
     </section>`).join('');
-  return `
-  <a class="zurueck" href="#/">← Übersicht</a>
-  <div class="kopf"><div><h1>${esc(U.titel)}</h1><p class="meta">${esc(U.untertitel)}</p></div>
+  const prot = alleAufgaben().find(a => a.id === `${id}-protokoll`);
+  const vorbereitet = [
+    ...(t.loesung ? [`<a href="#/loesung/${t.nr}">Lösungsseite Teil ${t.nr} (zum Abhaken)</a>`] : []),
+    ...(t.entwurf ? [`<a href="#/entwurf/${encodeURIComponent(t.entwurf)}">Entwurf Teil ${t.nr} (ausführlich)</a>`] : []),
+    ...(t.folien ? [`<a href="${encodeURI(t.folien)}">Folien PPTX</a> · <a href="${encodeURI(t.folien.replace(/\.pptx$/, '.pdf'))}" target="_blank" rel="noopener">PDF</a>`] : []),
+    ...(X.dateien || []).map(([tx, h]) => `<a href="${encodeURI(h)}" target="_blank" rel="noopener">${esc(tx)}</a>`),
+    prot && prot.entwurf ? `<a href="#/entwurf/${encodeURIComponent(prot.entwurf)}">Lernprotokoll</a>` : 'Lernprotokoll: noch kein Entwurf'];
+  app.innerHTML = `
+  <a class="zurueck" href="#/weg">← Alle Personen</a>
+  <div class="kopf"><div><h1>Schritt für Schritt: ${esc(p.name)}</h1><p class="meta">${esc(p.funktion)} · Teil ${t.nr} „${esc(t.titel)}“ · Von oben nach unten durchgehen, jeden Schritt abhaken.</p></div>
     <div class="pzahl klein"><b>${tage}</b><span>Tage bis zur Abgabe</span></div></div>
-  <div class="ukasten gross">${inline(U.kurz)}</div>
+  <div class="ukasten gross">${inline(X.kurz || `**Teil ${t.nr}:** ${t.fragen[0]}` + (t.loesung ? ` **Ergebnis:** ${t.loesung.ergebnis}` : ''))}</div>
   <div class="karte ufortschritt"><b id="ustand"></b><div class="balken"><i id="ubalken" style="width:0;background:var(--akzent)"></i></div>
-    <div class="pnav">${U.schritte.map((s, i) => `<a href="#/ute" data-z="${s.id}" onclick="document.getElementById('u-${s.id}').scrollIntoView({behavior:'smooth'});return false">${i + 1}. ${esc(s.h)}</a>`).join('')}</div>
-    <p style="margin:.6rem 0 0;font-size:.85rem;color:var(--grau)">Stand Teil 4: ${chip(plSt)} · Bis zur Frist der Option sind es noch ${bisFrist} Tage. Haken werden nur in deinem Browser gespeichert.</p></div>
+    <div class="pnav">${W.schritte.map((s, i) => `<a href="#/weg/${id}" data-z="${s.id}" onclick="${ankern(s.id)}">${i + 1}. ${esc(titelVon(s))}</a>`).join('')}</div>
+    <p style="margin:.6rem 0 0;font-size:.85rem;color:var(--grau)">${entw ? `Stand Teil ${t.nr}: ${chip(stOf(entw))} · ` : ''}Haken werden nur in deinem Browser gespeichert.</p></div>
   ${schritte}
-  <h2>Alle Dateien für deinen Teil</h2>
+  <h2>Alle Dateien für Teil ${t.nr}</h2>
   <div class="raster2">
     <div class="karte"><h3>Originale (für Folie und Vortrag)</h3><ul class="knapp">
-      <li><a href="q_00_Pruefungsleistung_Signalsteg.pdf" target="_blank" rel="noopener">Auftrag Prüfungsleistung</a></li>
-      ${P ? P.teile[3].unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('') : ''}</ul></div>
-    <div class="karte"><h3>Von Claude vorbereitet</h3><ul class="knapp">
-      <li><a href="m_Teil4_Mietvertrag_03.04.018.pdf#page=1" target="_blank" rel="noopener">Mietvertrag, markiert</a> · <a href="m_Teil4_Uebergabeprotokoll_03.13.02.025.pdf#page=1" target="_blank" rel="noopener">Protokoll, markiert</a> · <a href="m_Teil4_Firmenbriefing_S9.pdf#page=9" target="_blank" rel="noopener">Briefing S. 9, markiert</a></li>
-      <li><a href="#/loesung/4">Lösungsseite (8 Punkte zum Abhaken)</a></li>
-      <li><a href="#/entwurf/pl_teil4.md">Entwurf Teil 4 (ausführlich, mit Sprechtext)</a></li>
-      <li><a href="PL_05_Signalsteg_Teil4_Ute.pptx">Folien PPTX</a> · <a href="PL_05_Signalsteg_Teil4_Ute.pdf" target="_blank" rel="noopener">PDF</a></li>
-      <li><a href="#/entwurf/protokoll_ute.md">Ute-Protokoll</a></li></ul></div>
+      <li><a href="${encodeURI(P.auftrag)}" target="_blank" rel="noopener">Auftrag Prüfungsleistung</a></li>
+      ${t.unterlagen.map(u => `<li>${unterlageLink(u)}</li>`).join('')}</ul></div>
+    <div class="karte"><h3>Vorbereitet</h3><ul class="knapp">${vorbereitet.map(x => `<li>${x}</li>`).join('')}</ul></div>
   </div>
-  <h2>Deine Termine</h2>
-  <div class="karte scroll"><table><tbody>${U.termine.map(([d, w]) => `<tr><td style="width:170px"><b>${esc(d)}</b></td><td>${esc(w)}</td></tr>`).join('')}</tbody></table></div>
-  <div class="hinweis"><b>Deine anderen Aufgaben</b> (Aufgabenblätter A002, A007, A011, Skript, Startfrage) sind für die Prüfung nicht nötig. Sie liegen in deinem <a href="#/person/ute">Ordner Ute</a>.</div>`;
+  <h2>Termine</h2>
+  <div class="karte scroll"><table><tbody>${(X.termine || P.termine).map(([d, w]) => `<tr><td style="width:170px"><b>${esc(d)}</b></td><td>${esc(w)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="hinweis">Die übrigen Aufgaben von ${esc(p.name.split(' ')[0])} (Aufgabenblätter, Skript, Startfrage) liegen im <a href="#/person/${esc(id)}">Ordner ${esc(p.name.split(' ')[0])}</a>.</div>`;
+  wegHaken(id);
 }
 
-function uteHaken() {
-  const key = 'ute_schritte';
-  let st = {}; try { st = JSON.parse(localStorage.getItem(key) || '{}'); } catch {}
+function wegHaken(id) {
+  const st = wegStand(id);
   const boxes = [...document.querySelectorAll('.uschritt input[type=checkbox]')];
   const zeigen = () => {
     const n = boxes.filter(b => b.checked).length;
@@ -593,6 +665,17 @@ function uteHaken() {
     boxes.forEach(b => { b.closest('.uschritt').classList.toggle('ok', b.checked); const z = document.querySelector(`.ufortschritt a[data-z="${b.dataset.u}"]`); if (z) z.classList.toggle('ok', b.checked); });
   };
   boxes.forEach(b => { b.checked = !!st[b.dataset.u];
-    b.addEventListener('change', () => { st[b.dataset.u] = b.checked; try { localStorage.setItem(key, JSON.stringify(st)); } catch {} zeigen(); }); });
+    b.addEventListener('change', () => { st[b.dataset.u] = b.checked; try { localStorage.setItem('weg_' + id, JSON.stringify(st)); } catch {} zeigen(); }); });
   zeigen();
+}
+
+/* ---------- Lernprotokolle aller Personen ---------- */
+function seiteProtokolle() {
+  return `
+  <a class="zurueck" href="#/">← Übersicht</a>
+  <div class="kopf"><div><h1>Lernprotokolle</h1><p class="meta">Ein Protokoll pro Person: Was die KI gemacht hat, was du geprüft hast, was du gelernt hast.</p></div></div>
+  <div class="ordner">${D.personen.map(p => { const a = alleAufgaben().find(x => x.id === `${p.id}-protokoll`);
+    const href = a && a.entwurf ? `#/entwurf/${encodeURIComponent(a.entwurf)}` : `#/person/${p.id}`;
+    return `<a class="mappe" href="${href}"><div class="nr">Person ${p.nr}</div><h3>${esc(p.name)}</h3><p>${esc(p.funktion)}</p>
+      <div class="chips">${a ? chip(stOf(a)) : ''}</div><p style="font-size:.8rem;margin:.3rem 0 0">${a && a.entwurf ? 'Protokoll öffnen →' : 'Noch kein Entwurf – im Ordner ansehen →'}</p></a>`; }).join('')}</div>`;
 }

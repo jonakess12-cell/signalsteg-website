@@ -219,9 +219,10 @@ tr.fehltz { background: #fdecea; }
 
 .einstieg { margin: 1rem 0; } .einstieg summary { cursor: pointer; font-size: 1.05rem; } .einstieg h3 { margin: 1rem 0 .3rem; } .einstieg p { margin: .3rem 0; }
 
-/* Reiter Ute: Schritt für Schritt (07.12.2026) */
-.pbanner.ute { border-color: #b86a00; } .pbanner.ute .pzahl { background: #b86a00; } .pbanner.ute:hover { background: #fff8ee; }
-.pbanner.klein.ute { border-color: #b86a00; margin-bottom: .5rem; }
+/* Schritt für Schritt (#/weg) – für alle Personen gleich */
+.pbanner.ohnelink:hover { background: #fff; }
+.pbanner.klein.weg { margin-bottom: .5rem; }
+.mappe .balken { margin-top: .6rem; }
 .ukasten { background: #f0f7f6; border-left: 4px solid var(--akzent); border-radius: 8px; padding: .7rem .9rem; margin: .8rem 0; }
 .ukasten.warn { background: var(--offen-bg); border-left-color: var(--offen); }
 .ukasten.gross { font-size: 1.08rem; }

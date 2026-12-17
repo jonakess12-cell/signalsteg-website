@@ -1,0 +1,102 @@
+{
+ "_anleitung": "Gemeinsame Inhalte für „Schritt für Schritt“ (#/weg). Pro Person kann eine Datei weg_<id>.json einzelne Schritte ersetzen (z. B. weg_ute.json). Fehlt sie, baut die Seite die Schritte aus pruefung.json. Text darf **fett** und [Links](datei.pdf) enthalten.",
+ "titel": "Schritt für Schritt durch die Prüfung",
+ "intro": "Für jede Person gleich aufgebaut: erst die Gruppenaufgabe, dann der eigene Teil, der Zusammenhang mit den anderen, die Lösung, die eigene Prüfung, Folien und Abgabe. Wähle deine Person.",
+ "schritte": [
+  {
+   "id": "gruppe",
+   "h": "Die Gruppenaufgabe verstehen",
+   "ziel": "Du weißt, welche Frage die ganze Gruppe beantworten soll und wer welchen Teil macht."
+  },
+  {
+   "id": "teil",
+   "h": "Deine Aufgabe: Teil {nr} „{titel}“",
+   "ziel": "Du kannst die Fragen deines Teils in eigenen Worten sagen."
+  },
+  {
+   "id": "zusammenhang",
+   "h": "Was dein Teil mit den anderen zu tun hat",
+   "ziel": "Du kannst erklären, warum dein Teil für die Entscheidung der Gruppe wichtig ist."
+  },
+  {
+   "id": "loesung",
+   "h": "Die Lösung verstehen",
+   "ziel": "Du kannst das Ergebnis und den Rechenweg ohne Zettel erklären."
+  },
+  {
+   "id": "pruefen",
+   "h": "Die Lösung selbst prüfen",
+   "ziel": "Du hast jede Stelle mit eigenen Augen im Original gesehen. Erst dann darfst du auf der Folie „stimmt“ schreiben."
+  },
+  {
+   "id": "folien",
+   "h": "Folien und Vortrag vorbereiten",
+   "ziel": "Du kannst deine Folien in 3–5 Minuten frei vortragen und Fragen zu deinem Teil allein beantworten."
+  },
+  {
+   "id": "abgeben",
+   "h": "Freigeben und an die Gruppe geben",
+   "ziel": "Dein Teil ist freigegeben und liegt bei der Person, die die Gesamtdatei baut."
+  }
+ ],
+ "gruppe": [
+  {
+   "typ": "p",
+   "t": "Signalsteg mietet ein Büro im Haus am Bogenfeld. Vermieterin ist **Kantbogen**, die Verwaltung macht **Raumlot**. Der Mietvertrag läuft 10 Jahre fest (bis Ende 2029). Danach darf Signalsteg **einmal um 5 Jahre verlängern** – das heißt „Option“."
+  },
+  {
+   "typ": "p",
+   "t": "Am **03.11.2026** schreibt Raumlot: „Wir gehen davon aus, dass ihr verlängert.“ Gleichzeitig ist die Miete seit 2021 mehrmals gestiegen, und es ist unklar, ob der Vertrag das erlaubt."
+  },
+  {
+   "typ": "kasten",
+   "t": "**Die Frage an die Gruppe:** Waren die Mieterhöhungen 2021–2025 erlaubt? Wie viel wurde zu viel gezahlt? Und soll Signalsteg die Verlängerung **jetzt zusagen (A)** oder **offenlassen (B)**?"
+  },
+  {
+   "typ": "teile"
+  },
+  {
+   "typ": "li",
+   "items": [
+    "**Abgabe:** 17.12.2026 bis 18:00 Uhr, höchstens 12 Folien für alle zusammen, als PDF und PPTX.",
+    "**Vortrag:** 18.12.2026, jede Person rund 4 Minuten. Danach bekommt jede Person **eine Frage zu ihrem Teil** und antwortet allein.",
+    "**Bewertung:** 30 Punkte, davon hängen 5 an deinem Teil (Ergebnis, Fundstellen, Prüfung der KI, Antwort auf die Frage, Zeit)."
+   ]
+  },
+  {
+   "typ": "links",
+   "items": [
+    [
+     "Auftrag als PDF (Original)",
+     "q_00_Pruefungsleistung_Signalsteg.pdf",
+     1
+    ],
+    [
+     "Alle Teile auf der Prüfungsseite",
+     "#/pruefung",
+     0
+    ]
+   ]
+  }
+ ],
+ "fluss": [
+  [
+   "Teil 1–3: Geld",
+   "Ismail, Petra und Konrad klären, ob die Erhöhungen erlaubt waren und wie viel zu viel gezahlt wurde."
+  ],
+  [
+   "Teil 4: Zeit",
+   "Ute klärt, wie lange Signalsteg mit der Antwort warten darf."
+  ],
+  [
+   "Teil 5: Entscheidung",
+   "Marco nimmt alles zusammen und empfiehlt: jetzt zusagen (A) oder offenlassen (B)."
+  ]
+ ],
+ "abgeben": [
+  "Im eigenen **Lernprotokoll** die persönlichen Felder ausfüllen (Menü „Lernprotokolle“).",
+  "Den Entwurf deines Teils öffnen, oben auf **„Freigeben“** klicken und auf GitHub **„Commit changes“**.",
+  "Deine Folien und deine Zeile für die KI-Tabelle an die Person schicken, die die Gesamtdatei **PL_05_Signalsteg** baut (höchstens 12 Folien für alle).",
+  "Mit Stoppuhr üben: 3–5 Minuten für deinen Teil."
+ ]
+}
