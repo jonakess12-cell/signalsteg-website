@@ -50,33 +50,33 @@
     },
     "konrad-skript": {
       "status": "erledigt",
-      "von": "Konrad (Statusabschluss auf eigenen Wunsch)",
       "datum": "17.12.2026",
-      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Zusammenfassung liegt vor, persönliche Felder sind noch offen."
+      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Zusammenfassung liegt vor, persönliche Felder sind noch offen.",
+      "zustaendig": "Konrad"
     },
     "konrad-protokoll": {
       "status": "erledigt",
-      "von": "Konrad (Statusabschluss auf eigenen Wunsch)",
       "datum": "17.12.2026",
-      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Protokoll liegt vor, persönliche Einschätzungen sind noch offen."
+      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Protokoll liegt vor, persönliche Einschätzungen sind noch offen.",
+      "zustaendig": "Konrad"
     },
     "konrad-a001": {
       "status": "erledigt",
-      "von": "Konrad (Statusabschluss; Aufgabe ruht)",
       "datum": "17.12.2026",
-      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet."
+      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet.",
+      "zustaendig": "Konrad"
     },
     "konrad-a014": {
       "status": "erledigt",
-      "von": "Konrad (Statusabschluss; Aufgabe ruht)",
       "datum": "17.12.2026",
-      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet."
+      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet.",
+      "zustaendig": "Konrad"
     },
     "konrad-a152": {
       "status": "erledigt",
-      "von": "Konrad (Statusabschluss; Aufgabe ruht)",
       "datum": "17.12.2026",
-      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet."
+      "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet.",
+      "zustaendig": "Konrad"
     },
     "g-folien": {
       "status": "erledigt",
