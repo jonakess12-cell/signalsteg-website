@@ -77,6 +77,12 @@
       "von": "Konrad (Statusabschluss; Aufgabe ruht)",
       "datum": "17.12.2026",
       "hinweis": "Abgehakt auf ausdrücklichen Wunsch. Aufgabe ruht, Entwurf vorbereitet und KI-seitig mit den Originalen abgeglichen; keine persönliche Originalprüfung behauptet."
+    },
+    "g-folien": {
+      "status": "erledigt",
+      "zustaendig": "Petra",
+      "datum": "17.12.2026",
+      "hinweis": "Auf ausdrücklichen Wunsch administrativ abgehakt. Upload bzw. Prüfung im SharePoint übernimmt Patrick selbst; Ablage noch nicht bestätigt."
     }
   }
 }
