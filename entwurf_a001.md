@@ -48,8 +48,9 @@ Signalsteg_Projektmappe/
 | 2.12. | alle | nächste Sitzung | 00_Bis_zum_2_12 |
 
 ## Stand unklar
-- Ben Hecht, Nora Wendel, Jannik Vogler (Torwinkel) und Farid Mertens, Svenja Riedel, Jonas Heller (Raumlot) fehlen in der Ansprechpartnerliste von Torwinkel vom 04.11.2026 (11.13.02.022).
-- Raumlot-GF: Briefing und Flächenspiegel nennen Uwe Pohl, der Vertragsscan 2019 im Fuß „Matthias Möller“.
+- Nora Wendel (Torwinkel) steht nicht in der Tabelle der Ansprechpartnerliste vom 04.11.2026, hat die Liste aber selbst gezeichnet (11.13.02.022, S. 2). Sie war also am 04.11.2026 im Amt.
+- Ben Hecht, Jannik Vogler (Torwinkel) und Farid Mertens, Svenja Riedel, Jonas Heller (Raumlot) fehlen in der Ansprechpartnerliste von Torwinkel vom 04.11.2026 (11.13.02.022).
+- Raumlot-GF: Briefing und Flächenspiegel nennen Uwe Pohl, der Mietvertrag 2019 im Fuß „Matthias Möller“ (03.04.018, DOCX, Fußzeile).
 - Benedikt Bremer / Dennis Prange (frühere Haustechniker) – laut Briefing nicht unbedingt noch im Haus.
 
 ## Für die Prüfung (bitte abhaken)

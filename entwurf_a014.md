@@ -21,10 +21,12 @@ Ablage bis 30.11. in Uebergaben/K12, Dateiname beginnt mit Signalsteg; Vorlage v
 - Büroname: Briefkopf „**Ahlring Architekten** PartGmbB“, im Text „**Ahlring Brauer Architekten** PartGmbB“ (05.07.01.030, 05.07.02.005, 05.09.010).
 - 05.02.013 heißt im Datenraum „Planervertrag“, ist aber eine „Vereinbarung Vermessungsleistungen“ zum bestehenden Architektenvertrag.
 - Treppenkerne: Baubesprechung 2017 „Kern A“; Tickets/Mieterpost „Kern 1/Kern 2“; Plan 2026 nur Treppen 1000–1002.
+- Behinderungen im selben Protokoll (05.07.02.005, S. 1): TOP 8 nennt für BEH07 „Ende 13.01.2017“. Unter „Offene Punkte“ steht am 24.01.2017: „Behinderungen BEH06 und BEH07 bleiben offen.“
 - Firmenbriefing Abschn. 7: Haus „fertig 2017“ – passt zur Abnahme Heizung/Sanitär 02.03.2017; ein Datum der Gesamtfertigstellung fehlt in den Akten.
 
 ## 3. Nicht aufgenommen / nicht datierbar
 - Seite 2 der Baubesprechung Nr. 40 (Fortsetzung, keine neuen Ereignisse im Auszug)
+- Seite 2 der Vereinbarung 05.02.013: Die Fußzeile nennt „Seite 1 von 2“, die Datei enthält nur Seite 1. Der Text bricht in § 5 ab, Unterschriften sind nicht belegt.
 - Nachprobe Förderwasser „nach drei Tagen“ – Ergebnis nicht im Auszug, daher nicht datierbar
 - Mängelfristen 31.03.–02.06.2017 – Mängelliste nicht im Auszug, Erledigung nicht belegt
 - Datum des Architektenvertrags selbst – nur erwähnt, nicht vorhanden

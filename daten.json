@@ -875,14 +875,16 @@
         {
           "id": "konrad-skript",
           "titel": "Skript „Arbeitsplatz mit KI“ durcharbeiten",
-          "info": "Skript kommt vom Dozenten im Kurschat",
+          "info": "Zusammenfassung mit Bezug zu Teil 3 liegt als Entwurf bereit. Persönliche Felder ergänzt Konrad selbst.",
+          "entwurf": "skript_konrad.md",
           "status": "offen",
           "braucht": "Das Skript „Arbeitsplatz mit KI“ (PDF aus dem Kurschat) – dann macht Claude eine Zusammenfassung mit den wichtigsten Punkten."
         },
         {
           "id": "konrad-protokoll",
           "titel": "Lernprotokoll protokoll_Person4 führen",
-          "info": "Eintrag 1: was ich übernehme, was ich bis wann liefere, eine offene Frage",
+          "info": "Drei Einträge nach Vorlage (19.11., 06./07.12., 17.12.2026). Persönliche Einschätzungen ergänzt Konrad selbst.",
+          "entwurf": "protokoll_konrad.md",
           "status": "offen",
           "braucht": "Ein paar Stichworte, was du mit der KI gemacht hast – Claude füllt die Vorlage, du ergänzt nur deine Einschätzung."
         },
