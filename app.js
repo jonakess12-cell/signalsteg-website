@@ -215,7 +215,7 @@ function aufgabeKarte(a) {
       ${a.entwurf ? `<a class="knopf ${kannFreigeben ? '' : 'voll'}" href="#/entwurf/${encodeURIComponent(a.entwurf)}">Entwurf öffnen</a>` : ''}
       ${kannFreigeben ? `<a class="knopf voll" href="${freigabeLink(a)}" target="_blank" rel="noopener" title="Öffnet GitHub mit fertig ausgefüllter Freigabe – nur noch Commit changes klicken">✔ Freigeben</a>` : ''}
       ${wer ? `<span>federführend: <a href="#/person/${wer.id}">${esc(wer.name)}</a></span>` : ''}
-      ${s && s.von ? `<span class="ok">✔ freigegeben von ${esc(s.von)}${s.datum ? ', ' + esc(s.datum) : ''}</span>` : ''}
+      ${s && s.von ? `<span class="ok">✔ freigegeben von ${esc(s.von)}${s.datum ? ', ' + esc(s.datum) : ''}</span>` : s && s.zustaendig ? `<span class="ok">✔ Erledigt · zuständig: ${esc(s.zustaendig)}${s.datum ? ', ' + esc(s.datum) : ''}</span>` : ''}
     </div>
     ${pruefHinweis(a)}
     ${quellenListe(a.quellen)}
