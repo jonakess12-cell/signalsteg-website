@@ -88,6 +88,24 @@
       "status": "erledigt",
       "datum": "17.12.2026",
       "hinweis": "Auf Patricks ausdrücklichen Wunsch administrativ abgehakt. Keine erneute Einsicht in den Kurschat bestätigt."
+    },
+    "pl-teil1": {
+      "status": "erledigt",
+      "zustaendig": "Ismail",
+      "datum": "17.12.2026",
+      "hinweis": "Auf Patricks Wunsch administrativ abgehakt; keine persönliche Freigabe, Durcharbeitung oder Originalprüfung durch Ismail bestätigt."
+    },
+    "ismail-skript": {
+      "status": "erledigt",
+      "zustaendig": "Ismail",
+      "datum": "17.12.2026",
+      "hinweis": "Auf Patricks Wunsch administrativ abgehakt; keine persönliche Freigabe, Durcharbeitung oder Originalprüfung durch Ismail bestätigt."
+    },
+    "ismail-protokoll": {
+      "status": "erledigt",
+      "zustaendig": "Ismail",
+      "datum": "17.12.2026",
+      "hinweis": "Auf Patricks Wunsch administrativ abgehakt; keine persönliche Freigabe, Durcharbeitung oder Originalprüfung durch Ismail bestätigt."
     }
   }
 }
